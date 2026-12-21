@@ -1,6 +1,393 @@
 {
-  "generated_at": "2026-12-21T10:21:28+08:00",
+  "generated_at": "2026-12-22T05:14:35+08:00",
   "issues": [
+    {
+      "key": "jama_network",
+      "journal": "JAMA Network",
+      "issn": "",
+      "volume": "2026",
+      "issue": "51",
+      "batch": {
+        "kind": "iso_week",
+        "label": "2026-W51",
+        "from": "2026-12-14",
+        "to": "2026-12-20"
+      },
+      "archived_at": "2026-12-22T05:14:35+08:00",
+      "articles": [
+        {
+          "title": "Iron Deficiency and Related Anemia in Females Under 2026 American Society of Hematology Guidelines.",
+          "authors": [
+            "S Abohashem",
+            "MM Achebe"
+          ],
+          "journal": "JAMA",
+          "journal_abbr": "JAMA",
+          "issn": "1538-3598",
+          "volume": "",
+          "issue": "",
+          "issue_year": "2026",
+          "authors_struct": [
+            {
+              "family": "Abohashem",
+              "given": "Shady"
+            },
+            {
+              "family": "Achebe",
+              "given": "Maureen M"
+            }
+          ],
+          "doi": "10.1001/jama.2026.26764",
+          "pmid": "43185806",
+          "url": "https://doi.org/10.1001/jama.2026.26764",
+          "page": "",
+          "published": "2026-12-14",
+          "date": "2026-12-14",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Iron Deficiency Prevalence and the Research Opportunities Ahead.",
+          "authors": [
+            "G Goshua",
+            "T Lieu",
+            "L Brubaker"
+          ],
+          "journal": "JAMA",
+          "journal_abbr": "JAMA",
+          "issn": "1538-3598",
+          "volume": "",
+          "issue": "",
+          "issue_year": "2026",
+          "authors_struct": [
+            {
+              "family": "Goshua",
+              "given": "George"
+            },
+            {
+              "family": "Lieu",
+              "given": "Tracy"
+            },
+            {
+              "family": "Brubaker",
+              "given": "Linda"
+            }
+          ],
+          "doi": "10.1001/jama.2026.27173",
+          "pmid": "43185814",
+          "url": "https://doi.org/10.1001/jama.2026.27173",
+          "page": "",
+          "published": "2026-12-14",
+          "date": "2026-12-14",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Pregnant Adults With Acute Pulmonary Embolism Selected for Early Discharge.",
+          "authors": [
+            "DR Vinson",
+            "MJ Somers",
+            "JH Akkad",
+            "A Mvemba",
+            "N Gupta",
+            "IB Wolfkind",
+            "SG Rouleau",
+            "DD DiLena",
+            "AS Rauchwerger",
+            "ME Reed",
+            "AP Pai",
+            "JD Sperling",
+            "NH Roubinian"
+          ],
+          "journal": "JAMA Network Open",
+          "journal_abbr": "JAMA Netw Open",
+          "issn": "2574-3805",
+          "volume": "9",
+          "issue": "12",
+          "issue_year": "2026",
+          "authors_struct": [
+            {
+              "family": "Vinson",
+              "given": "David R"
+            },
+            {
+              "family": "Somers",
+              "given": "Madeline J"
+            },
+            {
+              "family": "Akkad",
+              "given": "Jemma H"
+            },
+            {
+              "family": "Mvemba",
+              "given": "Audrey"
+            },
+            {
+              "family": "Gupta",
+              "given": "Nachiketa"
+            },
+            {
+              "family": "Wolfkind",
+              "given": "Isaac B"
+            },
+            {
+              "family": "Rouleau",
+              "given": "Samuel G"
+            },
+            {
+              "family": "DiLena",
+              "given": "Daniel D"
+            },
+            {
+              "family": "Rauchwerger",
+              "given": "Adina S"
+            },
+            {
+              "family": "Reed",
+              "given": "Mary E"
+            },
+            {
+              "family": "Pai",
+              "given": "Ashok P"
+            },
+            {
+              "family": "Sperling",
+              "given": "Jeffrey D"
+            },
+            {
+              "family": "Roubinian",
+              "given": "Nareg H"
+            }
+          ],
+          "doi": "10.1001/jamanetworkopen.2026.48998",
+          "pmid": "43185228",
+          "url": "https://doi.org/10.1001/jamanetworkopen.2026.48998",
+          "page": "e2648998",
+          "published": "2026-12-01",
+          "date": "2026-12-01",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Observational study",
+          "tldr": "以 cohort study 分析 2011 至 2024 年 Kaiser Permanente Northern California 21 家社區醫院資料，納入 77 位 acute PE 懷孕成人，其中 24 位（31.2%）於 24 小時內 early discharge。校正後僅 distal PE 與 early discharge 獨立相關（ARR 3.94；95% CI 1.43-14.10；P = .006），early discharge 組未見嚴重不良事件，90 天亦無 major adverse outcomes。對 distal PE 的懷孕病人，早期出院初步看似安全，但樣本數有限，仍需更多研究確認。",
+          "tags": [
+            "Pulmonary embolism",
+            "Pregnancy",
+            "Early discharge",
+            "Low-molecular-weight heparin",
+            "Outpatient management"
+          ],
+          "key_findings": [
+            "distal PE（segmental 或 subsegmental）在 early discharge 組占 87.5%（21 of 24），longer stay 組占 59.6%（31 of 52），P = .02；校正後 distal PE 仍是唯一與 early discharge 獨立相關的變項（ARR 3.94；95% CI 1.43-14.10；P = .006）。臨床上，血栓位置可能是判斷懷孕 PE 病人能否早期出院的關鍵條件。",
+            "early discharge 組的初始抗凝以 low-molecular-weight heparin 為主，占 100.0%（24 of 24），longer stay 組為 62.3%（33 of 53）。這代表早期出院的前提是能穩定使用 LMWH，並確保病人居家注射與追蹤，門診處置路徑需要完整的衛教與資源。",
+            "初始以 IV unfractionated heparin 治療的病人占 26.0%（20 位），但其中僅 3 位符合 guideline 建議的適應症。這提示部分病人可能不必要地接受住院期間的靜脈抗凝，應依指引調整初始治療策略。",
+            "early discharge 組未發生嚴重不良事件，90 天內也無 major adverse outcomes；僅 2 位病人出現較輕微的 7-day PE-related hospitalization。若未來研究證實結果一致，早期出院可望納入懷孕病人的門診處置選項，但目前證據仍限於單一醫療體系的觀察性研究。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Pulmonary Embolism in Pregnancy-Time for Data.",
+          "authors": [
+            "LM Westafer",
+            "AF Jarman"
+          ],
+          "journal": "JAMA Network Open",
+          "journal_abbr": "JAMA Netw Open",
+          "issn": "2574-3805",
+          "volume": "9",
+          "issue": "12",
+          "issue_year": "2026",
+          "authors_struct": [
+            {
+              "family": "Westafer",
+              "given": "Lauren M"
+            },
+            {
+              "family": "Jarman",
+              "given": "Angela F"
+            }
+          ],
+          "doi": "10.1001/jamanetworkopen.2026.49004",
+          "pmid": "43185234",
+          "url": "https://doi.org/10.1001/jamanetworkopen.2026.49004",
+          "page": "e2649004",
+          "published": "2026-12-01",
+          "date": "2026-12-01",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Transplant Attrition in a Bicistronic Chimeric Antigen Receptor T-Cell Therapy Trial-Reply.",
+          "authors": [
+            "CH Pui",
+            "J Cai",
+            "B Li"
+          ],
+          "journal": "JAMA Oncology",
+          "journal_abbr": "JAMA Oncol",
+          "issn": "2374-2445",
+          "volume": "",
+          "issue": "",
+          "issue_year": "2026",
+          "authors_struct": [
+            {
+              "family": "Pui",
+              "given": "Ching-Hon"
+            },
+            {
+              "family": "Cai",
+              "given": "Jiaoyang"
+            },
+            {
+              "family": "Li",
+              "given": "Benshang"
+            }
+          ],
+          "doi": "10.1001/jamaoncol.2026.5445",
+          "pmid": "43203469",
+          "url": "https://doi.org/10.1001/jamaoncol.2026.5445",
+          "page": "",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Transplant Attrition in a Bicistronic Chimeric Antigen Receptor T-Cell Therapy Trial.",
+          "authors": [
+            "CH Yu"
+          ],
+          "journal": "JAMA Oncology",
+          "journal_abbr": "JAMA Oncol",
+          "issn": "2374-2445",
+          "volume": "",
+          "issue": "",
+          "issue_year": "2026",
+          "authors_struct": [
+            {
+              "family": "Yu",
+              "given": "Chun-Hsien"
+            }
+          ],
+          "doi": "10.1001/jamaoncol.2026.5442",
+          "pmid": "43203487",
+          "url": "https://doi.org/10.1001/jamaoncol.2026.5442",
+          "page": "",
+          "published": "2026-12-17",
+          "date": "2026-12-17",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Metabolic and Bariatric Surgery and Obesity-Related Cancer Risk in Adults With Obesity and Diabetes.",
+          "authors": [
+            "O Abdelgadir",
+            "JG Hernández-Pérez",
+            "S Mayberry",
+            "S Neti",
+            "JP Almandoz",
+            "LG Cowell",
+            "SE Messiah",
+            "DS Lopez"
+          ],
+          "journal": "JAMA Surgery",
+          "journal_abbr": "JAMA Surg",
+          "issn": "2168-6262",
+          "volume": "",
+          "issue": "",
+          "issue_year": "2026",
+          "authors_struct": [
+            {
+              "family": "Abdelgadir",
+              "given": "Omer"
+            },
+            {
+              "family": "Hernández-Pérez",
+              "given": "Jesus Gibran"
+            },
+            {
+              "family": "Mayberry",
+              "given": "Sarah"
+            },
+            {
+              "family": "Neti",
+              "given": "Sitapriya"
+            },
+            {
+              "family": "Almandoz",
+              "given": "Jaime P"
+            },
+            {
+              "family": "Cowell",
+              "given": "Lindsay G"
+            },
+            {
+              "family": "Messiah",
+              "given": "Sarah E"
+            },
+            {
+              "family": "Lopez",
+              "given": "David S"
+            }
+          ],
+          "doi": "10.1001/jamasurg.2026.5935",
+          "pmid": "43197435",
+          "url": "https://doi.org/10.1001/jamasurg.2026.5935",
+          "page": "",
+          "published": "2026-12-16",
+          "date": "2026-12-16",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Observational study",
+          "tldr": "以 target trial emulation 設計的 cohort study，利用 PCORnet UTSW 電子病歷資料，納入 27 083 位 obesity 合併 diabetes 且符合 MBS 條件的成人。MBS completers（1212 位）的加權 CIR 為 8.4%（95% CI 4.1%-12.8%），noncompleters（25 871 位）為 12.4%（95% CI 11.0%-13.8%），sHR 0.67（95% CI 0.47-0.96）。結果提示 MBS completion 可能與 adiposity 及血糖控制改善之外的 ORCa 風險下降有關，值得納入高風險族群癌症預防策略的評估。",
+          "tags": [
+            "bariatric surgery",
+            "obesity-related cancer",
+            "target trial emulation",
+            "diabetes",
+            "cancer prevention"
+          ],
+          "key_findings": [
+            "MBS completers 的加權 CIR 為 8.4%（95% CI 4.1%-12.8%），noncompleters 為 12.4%（95% CI 11.0%-13.8%），Gray test P = .02；RD% 為 -1.62（95% CI -2.94 to -0.28）。組間差距具統計意義，但 MBS completers 僅 1212 位、區間寬，解讀時須保守。臨床上可作為 obesity 合併 diabetes 病人討論 MBS 時的額外考量，但不宜直接視為因果效果。",
+            "5 年 CIR 在 MBS completers 為 2.1%（95% CI 1.1%-3.0%），在 noncompleters 為 3.2%（95% CI 2.9%-3.4%）。風險差異在長期追蹤中持續可見，提示 MBS 後的癌症監測與追蹤規劃值得納入照護流程。",
+            "IPTW 加權後，MBS completion 的 sHR 為 0.67（95% CI 0.47-0.96），且此結果在多項 sensitivity 與 subgroup analyses 中持續存在。結果一致性提高可信度，但仍屬觀察性研究，應作為前瞻性試驗與機轉研究的假說來源。",
+            "ORCa 事件共 1207 例，其中 36 例發生於 MBS completers，1171 例發生於 noncompleters。兩組事件數與樣本數差距極大，未來若要驗證此關聯，需要納入更多 MBS 病人的前瞻性研究。"
+          ],
+          "has_abstract": true
+        }
+      ]
+    },
     {
       "key": "blood",
       "journal": "Blood",
