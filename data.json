@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:03:52+08:00",
+  "generated_at": "2026-12-23T03:40:40+08:00",
   "issues": [
     {
       "key": "blood_advances",
@@ -148,9 +148,21 @@
             "Observational Study"
           ],
           "article_type": "Observational study",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "tldr": "多中心 retrospective cohort 收錄 399 位 t-MN 病人，並以 latency 配對出 220 位比較。配對後中位 OS 為 CAR-T 組 9.1 個月、auto-HCT 組 16.9 個月、standard therapy 組 18.7 個月；多變項分析中，CAR-T 組相對 standard therapy 的 HR 為 1.98（95% CI 1.33-2.94），auto-HCT 組則為 0.99（95% CI 0.74-1.32）。CAR-T 後 t-MN 存活較差，且無法只用 TP53 clone burden 解釋。",
+          "tags": [
+            "t-MN after CAR-T",
+            "CAR-T",
+            "therapy-related myeloid neoplasm",
+            "TP53",
+            "overall survival"
+          ],
+          "key_findings": [
+            "CAR-T 組的 latency 中位數為 15.2 個月，短於 auto-HCT 組的 38.0 個月與 standard therapy 組的 30.0 個月（P< .001），提示 CAR-T 後的 t-MN 多在較早期出現，臨床上需要更早、更積極地監測血球與骨髓變化。",
+            "auto-HCT 組相對 standard therapy 的 HR 為 0.99（95% CI 0.74-1.32），未見存活劣勢；因此 auto-HCT 後的 t-MN 不宜與 CAR-T 後的 t-MN 一併解讀，兩者在 risk counseling 上應分開看待。",
+            "校正 TP53 狀態後，CAR-T 組的 HR 為 1.85（95% CI 1.21-2.82）；在分子資料幾乎完整的 era-restricted cohort 中，HR 升至 2.15（95% CI 1.23-3.76），顯示 TP53 無法解釋 CAR-T 的存活劣勢，未來的風險分層與試驗設計需另外納入 CAR-T 暴露。",
+            "TP53 variant allele frequency 每增加 10% 的 HR 為 1.14（95% CI 1.03-1.26），是獨立的預後指標；臨床上可用來判讀高風險病人，但它並非 CAR-T 效應的全部解釋。",
+            "allogeneic HCT 以 time-varying covariate 分析，HR 為 0.74（95% CI 0.52-1.06），未達統計顯著；臨床上仍應把 allogeneic HCT 列為唯一可能根治的選項，並儘早評估移植條件。"
+          ],
           "has_abstract": true
         },
         {
@@ -256,9 +268,21 @@
             "Review"
           ],
           "article_type": "Review / Guideline",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "tldr": "本文是 allogeneic HCT 病人 pulmonary function tests 判讀的 review。Pulmonary complications 是 nonrelapse mortality 的重要原因，PFTs 能及早偵測症狀出現前的肺功能下降。作者以 case vignettes 說明三項原則：比較 pretransplant 與 routine posttransplant 的 PFTs、重視 longitudinal assessments，並納入 HCT survivor 的臨床背景判讀。",
+          "tags": [
+            "pulmonary function tests",
+            "allogeneic HCT",
+            "pulmonary complications",
+            "nonrelapse mortality",
+            "longitudinal assessment"
+          ],
+          "key_findings": [
+            "Pulmonary complications 是 allogeneic HCT 病人 nonrelapse mortality 的重要原因，PFTs 可在症狀出現前偵測肺功能下降。臨床上 HCT 團隊應把 PFTs 納入例行追蹤，不宜等到有呼吸症狀才評估。",
+            "判讀時應將術後 PFTs 與 pretransplant 的結果比較，這是文章列出的核心原則之一。臨床意義在於移植前的肺功能資料需妥善保存，才能判斷術後下降是否具有意義。",
+            "Longitudinal assessments 比單次檢查更能反映肺功能的變化方向。臨床上應定期重複 PFTs 並觀察趨勢，以便在功能明顯下降前及時介入。",
+            "同樣的 PFTs 結果，其意義需依 HCT survivor 的移植情境與臨床狀況解讀，文章以 case vignettes 示範此原則。臨床上判讀應結合病人整體病況，而不只看數字本身。",
+            "文章指出 PFTs 用於移植後仍有基本問題待釐清，並提出改善實作與臨床決策應用的方向。這對機構建立標準化追蹤流程與未來研究設計具有參考價值。"
+          ],
           "has_abstract": true
         },
         {
@@ -296,10 +320,21 @@
           "publication_types": [
             "Journal Article"
           ],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "article_type": "Review / Guideline",
+          "tldr": "研究團隊回顧文獻，整理出全球病人中報告的 385 個 ADAMTS13 variants，建立可線上查詢的資料庫，收錄基因變化、變異型態與功能效應、臨床特徵及族群 allele frequency。編碼區變異以多種 in silico 工具評估，noncoding variants 則以 AlphaGenome 預測效應。變異分布於整個基因，但在 metalloprotease domain 明顯富集；N-terminal 變異與較早的症狀發作年齡及較低的殘餘 ADAMTS13 activity 相關。此資源有助於 cTTP 的變異判讀與後續研究，也顯示其分子異質性。",
+          "tags": [
+            "ADAMTS13",
+            "congenital TTP",
+            "variant database",
+            "genotype-phenotype",
+            "noncoding variants"
+          ],
+          "key_findings": [
+            "文獻回顧整理出 385 個 ADAMTS13 variants，建立可線上查詢的資料庫，收錄變異型態與效應、臨床特徵及族群 allele frequency。臨床上可用來判讀 cTTP 基因檢測結果，研究者也多了一個共同參考資源。",
+            "變異分布於整個基因，但在 metalloprotease domain 明顯富集，提示此區域的變異在判讀時值得優先考量。",
+            "N-terminal 變異組的症狀發作年齡較早、殘餘 ADAMTS13 activity 較低，與其他位置的變異組相比，此基因型與表現型關聯在更大且更多元的變異集中得到延伸。實務上可協助評估病程風險，但仍需與臨床表現併同判斷。",
+            "編碼區變異以多種 in silico 工具評估，noncoding variants 則以 AlphaGenome 預測效應，為過去較難解讀的非編碼區變異提供計算依據。這類預測仍需功能實驗驗證，才能用於臨床判讀。"
+          ],
           "has_abstract": true
         },
         {
@@ -428,10 +463,22 @@
             "Journal Article",
             "Multicenter Study"
           ],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "article_type": "Clinical trial",
+          "tldr": "這是一項前瞻性多中心研究，納入 80 位 ATL 病人，其中 74 位接受以 CHOEP 為主的 frontline chemotherapy，39 位在一線以上 chemotherapy 後接受 thiotepa-busulfan-fludarabine conditioning 的 allo-SCT。First-line therapy 起算的 2-year OS 為 45%，time-dependent analysis 顯示 allo-SCT 的 HR 為 0.32，存活獲益明顯。結論是 eligible 的 aggressive ATL 病人可考慮 allo-SCT，而移植時的疾病緩解狀態是預後的主要因素。",
+          "tags": [
+            "adult T-cell leukemia/lymphoma",
+            "allogeneic stem cell transplantation",
+            "haploidentical donor",
+            "graft-versus-ATL effect",
+            "CHOEP chemotherapy"
+          ],
+          "key_findings": [
+            "本研究 39 位接受 allo-SCT 的病人，allo-SCT 的 time-dependent HR 為 0.32，存活獲益達統計顯著。對 eligible 的 ATL 病人，frontline chemotherapy 後應及早評估 allo-SCT 的可行性。",
+            "捐贈者來源為 haploidentical 56%、matched sibling 26%、unrelated 18%。haploidentical donor 是多數病人的主要選擇，讓缺乏 matched donor 的 ATL 病人仍有機會接受 allo-SCT。",
+            "移植時的疾病狀態是主要風險因子：27 位為 CR、5 位為 PR、7 位為 stable disease 或 progressive disease，缺乏 CR 與 PR 者預後較差。這提示移植時機應以達到 CR 或 PR 為目標，uncontrolled disease 則是無法移植的主要原因。",
+            "移植後 3-year OS 與 PFS 皆為 52%；1-year nonrelapse mortality 為 15%，1-year cumulative relapse incidence 為 35%。復發仍是主要失敗模式，未來試驗需針對移植後的復發預防與處理。",
+            "可評估的緩解病人在 allo-SCT 後，tumor clones 經 HTLV-1 molecular 與 flow cytometry 監測已無法偵測，提示 graft-versus-ATL effect 可能很強。這類監測可作為未來移植後 MRD 追蹤的參考。"
+          ],
           "has_abstract": true
         },
         {
@@ -535,10 +582,20 @@
           "publication_types": [
             "Journal Article"
           ],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "article_type": "Observational study",
+          "tldr": "這是一項回溯性研究，納入 131 位新診斷 PCNSL 病人，依一線誘導治療分為 BTKi-based 組（n = 85）與 conventional 組（n = 46），以 multiple imputation 搭配 IPTW 平衡基線特徵。BTKi-based 組的 PFS 較佳（HR 0.57；95% CI 0.32-1.00；P = .048），CR 率也較高（OR 5.50；95% CI 2.25-13.47；P < .001）。overall survival 差異未達統計顯著，目前能支持的是一線納入 BTKi 與較好的 PFS 及反應相關。",
+          "tags": [
+            "primary CNS lymphoma",
+            "Bruton tyrosine kinase inhibitor",
+            "frontline therapy",
+            "inverse probability weighting"
+          ],
+          "key_findings": [
+            "BTKi-based 組相較 conventional 組，PFS 的 HR 為 0.57（95% CI 0.32-1.00；P = .048），CR 率的 OR 為 5.50（95% CI 2.25-13.47；P < .001）。顯示一線加入 BTKi 可能延後復發並提高深度反應，值得在方案選擇時納入考量。",
+            "ORR 的 OR 為 2.59（95% CI 1.05-6.36；P = .038），BTKi-based 組的整體反應也較高。意味 BTKi 的效果不只侷限於完全反應，但信賴區間下限接近 1，仍需前瞻性試驗確認效益幅度。",
+            "overall survival 的 HR 為 0.65（95% CI 0.31-1.38；P = .263），BTKi-based 組未見統計顯著差異。作者認為可能受多因子混淆影響，故目前不宜據此宣稱 BTKi 能改善整體存活，臨床仍應以 PFS 與反應作為主要參考。",
+            "研究以 multiple imputation（m = 50）搭配 IPTW 平衡基線，但回溯性設計仍有殘餘混淆風險。實務上這些結果可支持在 PCNSL 一線治療中進一步評估 BTKi 的角色，後續需以前瞻性或隨機化研究確認。"
+          ],
           "has_abstract": true
         },
         {
@@ -601,10 +658,21 @@
           "publication_types": [
             "Journal Article"
           ],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "article_type": "Observational study",
+          "tldr": "回顧性研究，使用 SEER-Medicare 資料庫，納入 1153 位 66 歲以上、合併 DM 的 PV 或 ET 病人，其中 37.4% 使用 MET。以 competing risk 模型校正後，MET 與較低血栓風險相關，HR 0.78（95% CI, 0.64-0.95; P = .02）；在嚴重 DM 病人中 HR 為 0.58（95% CI, 0.38-0.89; P = .01）。結果提示 MET 可能是此族群血栓預防的潛在輔助選擇，但需前瞻性試驗證實。",
+          "tags": [
+            "metformin",
+            "polycythemia vera",
+            "essential thrombocythemia",
+            "thrombosis",
+            "diabetes"
+          ],
+          "key_findings": [
+            "MET 使用者血栓風險較低：MET 組與非 MET 組相比，校正後 HR 為 0.78（95% CI, 0.64-0.95; P = .02），但這是回顧性資料的關聯，不代表因果。臨床上提示 DM 合併 MPN 病人可考慮 MET 的潛在血栓保護效果，應在前瞻性試驗中驗證。",
+            "嚴重 DM 病人獲益較明顯：severe DM 中 HR 為 0.58（95% CI, 0.38-0.89; P = .01），mild DM 中 HR 為 0.87（95% CI, 0.68-1.11; P = .27），未達統計顯著。這提示未來若要評估 MET 的抗血栓效果，應考慮把 DM 嚴重度列為分層或選擇條件。",
+            "獲益主要見於動脈血栓：摘要指出此效果在 arterial thrombosis 而非 venous thrombosis 中可見，且在既往無血栓病史的病人中 HR 為 0.78（95% CI, 0.62-0.97; P = .02）。這支持 MET 對 cardiovascular 風險的潛在保護，但仍需更大規模研究確認。",
+            "研究限制：SEER-Medicare 為回顧性資料庫，未能完全排除confounding by indication與 immortal time bias，且 MPN 的 JAK2 突變、風險分層等資訊不足。因此目前證據只能作為假說生成，不宜直接改變治療決策。"
+          ],
           "has_abstract": true
         },
         {
@@ -707,10 +775,21 @@
           "publication_types": [
             "Journal Article"
           ],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "article_type": "Basic / translational",
+          "tldr": "以 primary PTPN11-mutated JMML 病人檢體與 MxCre;Ptpn11D61Y/+ 小鼠進行的基礎研究顯示，oncogenic PTPN11/SHP2 會促進 immune escape。JMML 細胞與 Ptpn11 突變小鼠的 myeloid cells 會抑制 T cell 功能，並上調 PD-1、PD-L1、PD-L2、VISTA、CD39 與 CD73。CD39 抑制劑 POM-1 可逆轉此抑制並誘導 apoptosis，在小鼠體內亦縮小脾臟，提示 adenosine pathway 是值得探討的免疫調節標的。",
+          "tags": [
+            "PTPN11-mutated JMML",
+            "immune escape",
+            "adenosine pathway",
+            "CD39 and CD73",
+            "T-cell suppression"
+          ],
+          "key_findings": [
+            "JMML 細胞對人類 T cell 具有直接免疫抑制作用，Ptpn11 突變小鼠的 myeloid cells 對小鼠 T cell 也有相同效果，並伴隨 PD-1、PD-L1、PD-L2、VISTA、CD39 與 CD73 表現增加。意義在於 PTPN11-mutated JMML 可能存在超出 RAS 路徑本身的免疫逃脫機制，未來可納入檢查點與 adenosine pathway 的評估。",
+            "GM-CSF 刺激可誘導小鼠 granulocytes 與 monocytes 表現 CD39 與 CD73，而 SHP2 下游的 MEK 抑制可降低二者表現。意義在於 SHP2-MEK 訊號可能同時驅動 JMML 增生與腺苷相關的免疫抑制，MEK 抑制劑的效益可能不只來自抑制增生。",
+            "POM-1 同時逆轉 Ptpn11 突變小鼠 myeloid cells 對 T cell 的抑制，並誘導 myeloid cells apoptosis，顯示雙重作用機轉。意義在於 CD39 可作為 JMML 併用治療的候選標的，但目前證據來自小鼠與體外實驗，仍需進一步確認。",
+            "POM-1 治療可縮小小鼠脾臟並部分改善免疫抑制微環境。意義在於 adenosine pathway 可能是增強 T cell 功能的免疫調節策略，後續需評估其在人類 JMML 與 HSCT 情境中的可轉譯性。"
+          ],
           "has_abstract": true
         },
         {
@@ -1088,9 +1167,20 @@
             "Clinical Trial, Phase II"
           ],
           "article_type": "Clinical trial",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "tldr": "這是 randomized, double-blind, placebo-controlled phase 2 trial，40 位 oral cGVHD 病人隨機分組。35 位進入 open label phase 的病人中，CR 7 位（20%）、PR 25 位（71%），ORR 為 32/35（91%）。安慰劑對照期間，clobetasol 組的臨床疾病與口腔疼痛改善較 placebo 組明顯。0.05% clobetasol oral rinse 對口腔 GVHD 有臨床療效，包括軟膏治療失敗的病人。",
+          "tags": [
+            "oral cGVHD",
+            "clobetasol",
+            "topical corticosteroid",
+            "randomized phase 2 trial",
+            "adrenal insufficiency"
+          ],
+          "key_findings": [
+            "35 位進入 open label phase 的病人中，ORR 為 32/35（91%），CR 7 位（20%）、PR 25 位（71%）、SD 3 位（9%）。clobetasol solution 在口腔 cGVHD 的反應率高，對於軟膏療效不佳的病人，可考慮列為局部治療選項。",
+            "安慰劑對照的 14 天期間，clobetasol 組在臨床疾病與口腔疼痛的改善都大於 placebo 組。口腔疼痛是 oral cGVHD 常見的主要困擾，未來試驗可同時納入疼痛指標作為療效評估。",
+            "第 28 天 cosyntropin test 顯示血清 peak cortisol 明顯受抑制，14 位原本未使用 supraphysiologic glucocorticoids 的病人出現新發 adrenal insufficiency。即使是口腔局部用藥，也應在治療期間追蹤 HPA axis 功能，長期使用前評估腎上腺風險。",
+            "配對的 baseline 與第 28 天口腔黏膜切片顯示，所有 T cells（包括 effector 與 proliferating T cells）及細胞質 IL-17 陽性的 non-T cells 頻率下降；唾液 IL-6 與 CXCL10 濃度也降低。這提供局部免疫變化的組織層級證據，可作為後續口腔 cGVHD 機轉與生物標記研究的依據。"
+          ],
           "has_abstract": true
         },
         {
@@ -1285,10 +1375,20 @@
             "Journal Article",
             "Multicenter Study"
           ],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "article_type": "Observational study",
+          "tldr": "回顧性多中心研究納入 81 位 blinatumomab consolidation 後達 MRD- CR1 的 Ph+ B-ALL 成人病人，中位追蹤 31.0 個月。依 pre-blinatumomab flow MRD 分組，flow MRD- 組（n = 56）相較 flow MRD+ 組（n = 25），DFS 與 OS 較佳，multivariable HR 分別為 0.27 與 0.17。Pre-blinatumomab flow MRD+ 即使之後清除，仍與較差存活相關。",
+          "tags": [
+            "Ph+ B-ALL",
+            "blinatumomab consolidation",
+            "flow MRD",
+            "Hematopoietic cell transplantation"
+          ],
+          "key_findings": [
+            "flow MRD- 組（n = 56）相較 flow MRD+ 組（n = 25），univariate 分析的 DFS（P = .049）與 OS（P = .045）較佳；multivariable 分析中，flow MRD- 組的 DFS HR 0.27（95% CI 0.08-0.87）、OS HR 0.17（95% CI 0.03-0.90）。臨床意義：blinatumomab 前的 flow MRD 即使 CR1 後已達 MRD-，仍可作為風險分層依據，MRD+ 病人宜加強追蹤，未來試驗可考慮將其列為分層因子。",
+            "IKZF1+ genotype 與較差 DFS 相關（HR 3.51；95% CI 1.08-11.44），診斷時 extramedullary disease 亦與較差 DFS 相關（HR 3.90；95% CI 1.19-12.73）。臨床意義：IKZF1+ 與髓外病灶可作為額外的高風險指標，應納入 CR1 後的風險評估，協助判斷是否需要更積極的治療。",
+            "探索性分析中，未接受 HCT 的病人，flow MRD+ 與較差 DFS（P = .0005）及 OS（P < .0001）相關；接受 HCT 的病人中，DFS（P = .55）與 OS（P = .99）未見此關聯。臨床意義：consolidative HCT 可能減弱 MRD+ 的預後影響，但因屬探索性分析，尚不足以單獨改變 HCT 的決策，需前瞻性試驗驗證。",
+            "flow MRD- 組與 flow MRD+ 組的基線特徵相近，有助於將兩組的預後差異歸因於 pre-blinatumomab MRD 狀態。但本研究為回顧性設計，結果仍需前瞻性研究確認。"
+          ],
           "has_abstract": true
         },
         {
@@ -1357,10 +1457,20 @@
           "publication_types": [
             "Journal Article"
           ],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "article_type": "Basic / translational",
+          "tldr": "在 tick 唾液蛋白 ixolaris 結合 FX／FXa 的研究中，以 AlphaFold 3 建立 TF/FVIIa-ixolaris-FX 複合體模型，並以 cryo-EM 重建驗證。模型顯示 K1 結合 FX 的 heparin-binding exosite，K2 以 reactive center loop 嵌入 FVIIa 活性位點。SPR 顯示 ixolaris 對 FX 與 FXa 具高親和力、對 FVIIa 較低，且 calcium ion 會增強 FX 結合。這是首個完整 TF/FVIIa-ixolaris-FX 結構模型，可作為新抗血栓藥物開發的結構基礎。",
+          "tags": [
+            "extrinsic Xase complex",
+            "ixolaris",
+            "tissue factor pathway",
+            "factor X structure",
+            "antithrombotic development"
+          ],
+          "key_findings": [
+            "AlphaFold 3 模型經 cryo-EM 重建驗證，可放入有無 calcium chloride 條件下的 3D 重建中，顯示 K1 結合 FX 的 heparin-binding exosite，K2 以類受質方式結合 FVIIa 活性位點，提供 FXase 抑制機轉的結構層次證據。",
+            "SPR 顯示 ixolaris 對 FX 與 FXa 具高親和力，對 FVIIa 親和力較低；FX 結合在 calcium ion 存在下增強，意味著鈣離子條件可能影響抑制效能，臨床前藥效評估時需納入。",
+            "ixolaris 與 TFPI 不同，可結合未活化 FX，並形成 TF/FVIIa-ixolaris-FX(a) 抑制複合體，這提供了以 FX 為標靶的抗凝設計思路，可用於評估新型 FXase 抑制劑的選擇性與安全性。"
+          ],
           "has_abstract": true
         },
         {
@@ -1433,10 +1543,20 @@
           "publication_types": [
             "Journal Article"
           ],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "article_type": "Basic / translational",
+          "tldr": "荷蘭 DRAIHA 登錄研究中，作者以 bromelain 處理的 donor RBC 建立流式細胞術檢測 Flow IAT，分析 48 位 AIHA 病人與 21 位對照者血清中的 IgG、IgM 結合及補體活化。IgM 結合與 C4 及 C3 沉積呈強相關，IgG 結合與補體沉積相關性差。Flow IAT 能找出具補體活化能力的自體抗體，且 IgM 與補體活化的強相關在 cold AIHA 與 warm AIHA 中皆成立。",
+          "tags": [
+            "autoimmune hemolytic anemia",
+            "complement activation",
+            "IgM autoantibody",
+            "flow cytometry assay"
+          ],
+          "key_findings": [
+            "IgM 結合與 C4 及 C3 沉積呈強相關，IgG 結合與補體沉積相關性差，因此只看 IgG 的檢測可能低估補體參與，評估補體活化時應同時檢視 IgM 結合。",
+            "依 AIHA 亞型分析後，IgM 與 C4 的強相關仍然維持，顯示 IgM 驅動補體活化的關係不侷限於單一亞型，可支持以 IgM 作為補體參與的生物標記，供病人分層與補體抑制劑相關研究使用。",
+            "Flow IAT 對 IgM 抗體的偵測敏感度高於傳統診斷方法，但對 IgG 的敏感度較低，代表 IgM 型自體抗體可能在常規檢測中被遺漏，Flow IAT 可作為補充檢測，但目前不宜取代既有 IgG 檢測。",
+            "Flow IAT 能量化抗 RBC 抗體結合與抗體介導的補體活化，並辨識出具補體活化能力的自體抗體，此功能性指標有助於判斷補體參與程度，對補體抑制劑的治療決策具參考價值。"
+          ],
           "has_abstract": true
         },
         {
@@ -1522,9 +1642,20 @@
             "Consensus Statement"
           ],
           "article_type": "Review / Guideline",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "tldr": "美國 National Alliance of Sickle Cell Centers 以 modified Delphi consensus 邀集 64 個 SCD 中心，評估 gene therapy 的照護與中心基礎建設要素。以 ≥70% 同意為門檻，24 項被列為 essential，4 項列為 recommended。內容涵蓋臨床基礎建設、多專科照護、治療執行與長期追蹤，可作為 SCD gene therapy program 的實務框架。",
+          "tags": [
+            "gene therapy",
+            "sickle cell disease",
+            "Delphi consensus",
+            "care delivery",
+            "center infrastructure"
+          ],
+          "key_findings": [
+            "24 項 elements 達 ≥70% 同意而被列為 essential，涵蓋 clinical infrastructure、multidisciplinary care、treatment delivery 與 longitudinal follow-up 四大面向。這些是中心在提供 gene therapy 前應具備的基本條件，可直接用來檢核中心的準備度。",
+            "另有 4 項 elements 被列為 recommended，屬於最佳化實施的建議，不是啟動的必要條件。中心可依人力與資源分階段導入，並把這些項目當作提升照護品質的目標。",
+            "此規範由 64 個 SCD 中心參與的 modified Delphi consensus 產生，共識門檻於研究前即定為 ≥70% 同意，使各中心的建議有一致的依據。對尚在規劃的中心而言，可作為建立標準化 program 的起點。",
+            "共識涵蓋治療後的 longitudinal follow-up，顯示 gene therapy 的照護責任延伸到長期病人管理，而不只在治療執行的當下。中心需事先安排長期追蹤與多專科協作的人力與流程。"
+          ],
           "has_abstract": true
         },
         {
@@ -1570,9 +1701,19 @@
             "Systematic Review"
           ],
           "article_type": "Review / Guideline",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "tldr": "以 MEDLINE、Embase、Web of Science 及 ClinicalTrials.gov 檢索至 2026 年 3 月 15 日的 ropegIFN 研究，進行 systematic review 與 meta-analysis，比較 HIDAT 方案（起始 250 μg、4 週內升至 500 μg）與 slow titration 方案（起始 50 至 100 μg 逐步加量）治療 PV 的療效與安全性。HIDAT 組在 3、6、12 個月的 complete hematologic response rate 均顯著較高，6 與 12 個月的 molecular response 及 JAK2V617F variant allele frequency 下降幅度也優於 slow titration 組。兩組的 adverse events、serious adverse events 與 trial discontinuation 無顯著差異，結論是 HIDAT 有助加速血液學與分子層面的疾病控制，但仍需 prospective randomized trials 確認。",
+          "tags": [
+            "polycythemia vera",
+            "ropeginterferon alfa-2b",
+            "HIDAT regimen",
+            "meta-analysis"
+          ],
+          "key_findings": [
+            "HIDAT 組的 complete hematologic response rate 在 3、6、12 個月均顯著高於 slow titration 組，顯示高起始劑量加上快速加量能更快達到血液學控制。若病人能耐受起始劑量，可考慮以 HIDAT 作為加速血液學控制的策略。",
+            "6 與 12 個月時，HIDAT 組的 molecular response 與 JAK2V617F variant allele frequency 下降幅度均優於 slow titration 組，顯示 HIDAT 也可能加深分子層面的反應。未來評估 PV 治療效果時，molecular response 與 JAK2V617F variant allele frequency 值得納入 endpoint 考量。",
+            "HIDAT 組與 slow titration 組在 adverse events、serious adverse events 與 trial discontinuation 上均無顯著差異，目前證據未顯示 HIDAT 會增加安全性風險。臨床上仍應依個別病人的耐受度調整劑量與追蹤頻率。",
+            "本研究為 pooled 估計的 meta-analysis，作者指出仍需 prospective randomized trials 加以確認。在證據確立前，現行藥品仿單建議的 low initial dose with slow titration 仍是標準依據，HIDAT 目前較適合作為有條件的選擇。"
+          ],
           "has_abstract": true
         },
         {
@@ -1650,10 +1791,21 @@
           "publication_types": [
             "Journal Article"
           ],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "article_type": "Observational study",
+          "tldr": "回顧分析 2 家學術中心 17 位 relapsed/refractory CLL 病人，他們在 BTKi 治療中獲得 BTK T474 突變，以 T474I 最常見（14/17，82%）。全部病人在 T474 偵測後皆進展，偵測後中位 time to progression 為 4 個月，偵測後 PFS 為 6 個月，自首次 T474 記錄起算的中位 OS 為 44 個月。T474 突變代表高風險族群，凸顯 post-BTKi 治療策略的急迫需求。",
+          "tags": [
+            "CLL",
+            "BTK T474 mutation",
+            "BTK inhibitor resistance",
+            "post-BTKi therapy",
+            "venetoclax"
+          ],
+          "key_findings": [
+            "病人已接受多線治療且風險高：7/17（42%）有 del(17p) 及/或 TP53 突變，14/17（82%）同時有 BTK C481 突變，14/17（82%）有非 BTK 突變，以 TP53 和 SF3B1 最常見。提示 T474 常見於多重治療失敗的病人，後續治療選擇應納入 TP53 等基因狀態。",
+            "全部病人在 T474 偵測後皆進展，偵測後中位 time to progression 僅 4 個月。提示一旦偵測到 T474 應視為治療轉折點，宜及早評估更換策略，不宜續用原 BTKi。",
+            "進展後接受 venetoclax-based therapy 的中位 PFS 最長，為 18 個月。提示 venetoclax-based therapy 可能是 post-BTKi 後的候選策略，但樣本數少且為回顧性設計，仍需前瞻性研究確認。",
+            "中位 OS 為 44 個月（自首次 T474 記錄起算，95% CI 20-62），但 T474 偵測後 PFS 僅 6 個月，預後落差大。臨床上應與病人討論偵測後的風險，並將 T474 納入高風險分層的考量。"
+          ],
           "has_abstract": true
         },
         {
@@ -1718,9 +1870,20 @@
             "Clinical Trial, Phase II"
           ],
           "article_type": "Clinical trial",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "tldr": "以 prospective phase 2 trial 納入 132 位 2006 至 2022 年間接受 UCBT 的病人，多數為 acute leukemia，比較 high-intensity 與 intermediate-intensity MAC。整體族群 1 年 OS 為 78%（95% CI, 70-85），RFS 為 72%（95% CI, 64-79）；兩組療效相近，intermediate-intensity 組 NRM 偏低，兒童族群亦然。結論是 intermediate-intensity MAC 後接受 UCBT 可行，有望降低毒性並維持疾病控制。",
+          "tags": [
+            "cord blood transplantation",
+            "myeloablative conditioning",
+            "acute leukemia",
+            "measurable residual disease",
+            "nonrelapse mortality"
+          ],
+          "key_findings": [
+            "整體族群 1 年 OS 為 78%（95% CI, 70-85），RFS 為 72%（95% CI, 64-79），顯示 UCBT 仍是高風險白血病有效的 donor 替代來源。",
+            "high-intensity 組與 intermediate-intensity 組的 OS 與 RFS 相近；intermediate-intensity 組的 NRM 偏低，兒童族群亦然。這代表在適當病人中，intermediate-intensity MAC 可能降低 toxicity，同時保留 antileukemic 效果。",
+            "Acute leukemia 病人移植時 measurable residual disease 陽性，並未增加復發，提示 UCBT 可能有較強的 graft-versus-leukemia 效應。這讓 MRD 陽性不必然是排除 UCBT 的理由，但仍需前瞻性研究確認。",
+            "AML 病人的結果特別突出，提示 intermediate-intensity MAC 後的 UCBT 值得在更大型的前瞻性研究中，針對 AML 進一步評估。"
+          ],
           "has_abstract": true
         },
         {
@@ -1793,10 +1956,21 @@
           "publication_types": [
             "Journal Article"
           ],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "article_type": "Case report",
+          "tldr": "回顧性單中心研究納入 9 位 R/R CNSL 病人，包含 chemotherapy-refractory Burkitt lymphoma 與 TP53-mutant MCL 等高風險亞型，接受 glofitamab 加 polatuzumab vedotin 治療。ORR 為 100%，CR 為 89%；brain parenchymal 與 leptomeningeal 病灶皆有反應，CSF 中的淋巴瘤細胞於數日內快速清除。安全性與全身性淋巴瘤的已知毒性相符，支持此方案用於難治性 CNSL 的前瞻性評估。",
+          "tags": [
+            "CNS lymphoma",
+            "glofitamab",
+            "polatuzumab vedotin",
+            "bispecific antibody",
+            "CSF clearance"
+          ],
+          "key_findings": [
+            "9 位病人的 ORR 為 100%、CR 為 89%，其中包含 chemotherapy-refractory Burkitt lymphoma 與 TP53-mutant MCL 等高風險亞型。作者指出深度緩解亦見於高風險組織型與分子亞型，對這類病人的救援選擇具參考價值。",
+            "brain parenchymal 與 leptomeningeal 受侵犯的病人皆有反應，CSF 中的淋巴瘤細胞於數日內以 flow cytometry 測得快速清除。這支持 bispecific antibody 與 antibody-drug conjugate 可穿透 blood-brain barrier 的早期報告，也可能讓 CSF 流式細胞術用於追蹤早期療效。",
+            "安全性與全身性淋巴瘤的已知毒性譜相符，臨床上可沿用既有的毒性監測與處置經驗。",
+            "本研究為回顧性且僅 9 位病人，作者認為 glofitamab 加 polatuzumab vedotin 可誘導 R/R CNSL 深度且快速的緩解，但仍需前瞻性試驗確認。"
+          ],
           "has_abstract": true
         },
         {
@@ -1991,10 +2165,21 @@
           "publication_types": [
             "Journal Article"
           ],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "article_type": "Basic / translational",
+          "tldr": "以 NSG 小鼠模型測試 CAR T 細胞時，若供體 T 細胞在製程中改為 memory phenotype，CAR T 雖能清除腫瘤，致死性 xenoGVHD 卻延後出現，部分供體最長達輸注後 200 天。此疾病以 profound scleroderma 與多器官病理為主，表現接近 chronic GVHD，且在缺乏 B cells 時仍會發生。TCR repertoire 收縮，且 MHC class I/II 雙剔除小鼠不發病，證實是人類 TCR 與小鼠 MHC 交互作用所致，提示 xenograft 模型的長期 CAR 療效與毒性評估可能失真。",
+          "tags": [
+            "CAR T-cell therapy",
+            "Xenogeneic GVHD",
+            "NSG mouse model",
+            "Chronic GVHD",
+            "TCR repertoire"
+          ],
+          "key_findings": [
+            "供體 T 細胞改為 memory phenotype 後，xenoGVHD 的病程明顯改變，部分供體的致死性疾病延後至輸注後 200 天才出現，與既往 naive T 細胞快速發病的報告不同。意涵是 xenograft 模型的毒性觀察時程必須延長，不能只看早期 acute GVHD 的指標。",
+            "疾病以 profound scleroderma 與多器官病理為特徵，符合 chronic GVHD 而非 acute GVHD，且在缺乏 B cells 的小鼠中仍會發生。意涵是 xenoGVHD 的組織病理判讀需謹慎，不能直接套用臨床 chronic GVHD 的機轉假設。",
+            "TCR repertoire 在疾病期間收縮，MHC class I/II 雙剔除 NSG 小鼠則未發病，證實病理來自人類 TCR 與小鼠 MHC 的交互作用。意涵是這屬於 xenoreactivity 造成的假象，不代表自體 CAR T 在病人身上的長期風險，不宜直接外推至臨床。",
+            "早期腫瘤清除時 CAR+ T 細胞明顯擴增，但 xenoGVHD 後期 CAR- 族群也會出現。意涵是在異種移植模型中，若只以 CAR+ 比例判讀持續性或毒性，可能因 xenoGVHD 而失真，需要同時分析 CAR- 族群與 TCR 變化。"
+          ],
           "has_abstract": true
         },
         {
@@ -2123,10 +2308,22 @@
           "publication_types": [
             "Journal Article"
           ],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "article_type": "Observational study",
+          "tldr": "85 位 high-risk TA-TMA 兒童與年輕成人接受 PK/PD-guided eculizumab 治療，responders 為 55 位，nonresponders 為 30 位。nonresponders 的器官損傷較嚴重，survival 明顯較差，且需加強 eculizumab 劑量才能壓制 sC5b-9。即使 sC5b-9 已受抑制，nonresponders 的 proteinuria、ST2 與 CXCL9 仍持續升高，提示 endothelial injury 未完全由 terminal complement 解釋，值得探討 interferon signaling 的角色。",
+          "tags": [
+            "TA-TMA",
+            "eculizumab response",
+            "complement C5 blockade",
+            "interferon signaling",
+            "endothelial injury"
+          ],
+          "key_findings": [
+            "nonresponders（n = 30）相較 responders（n = 55）有更嚴重的 systemic organ injury，survival 明顯較差；反應不佳者預後差，初始治療時就應密切評估病程並規劃後續處置。",
+            "nonresponders 需要加強 eculizumab 劑量才能壓制 terminal complement 活性（sC5b-9）；達到 durable complement control（sC5b-9 持續正常化）的中位時間為 35 days（IQR 21.5-55）。PK/PD 監測可指引劑量調整，完全的補體控制需要數週療程，不宜過早判定無效。",
+            "nonresponders 在 sC5b-9 持續受抑制的情況下，proteinuria 仍持續升高，ST2 與 CXCL9 等 endothelial stress 與 interferon signaling 指標也仍升高。這顯示 endothelial injury 不只來自循環中的 terminal complement 活性，單靠加強 C5 blockade 可能無法完全處理，值得進一步研究。",
+            "在 eculizumab 合併 interferon gamma blocker emapalumab 的部分病人中，儘管基線補體活化較明顯，complement PDs 仍獲改善。這支持 interferon signaling 與補體介導的內皮損傷之間可能存在致病交互作用；未來可探討聯合策略，但仍需前瞻性研究驗證。",
+            "sC5b-9 仍是唯一與疾病風險及預後持續相關的臨床相關補體生物標記，其他 complement components 的濃度無法區分 responders 與 nonresponders。臨床上追蹤 sC5b-9 仍具實用價值，不宜以其他 complement components 濃度作為反應預測指標。"
+          ],
           "has_abstract": true
         },
         {
@@ -2321,10 +2518,20 @@
             "Multicenter Study",
             "Comparative Study"
           ],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "article_type": "Observational study",
+          "tldr": "以 228 位 R/R FL 病人的多中心回溯性研究，比較 17 間美國學術中心中 CAR-T（n = 141）與 BsAb（n = 87）的真實世界結果，並依既往治療線數分為 LOT2 與 LOT3+ 兩層。PFS 中位數：LOT2 組 CAR-T 為 NR、BsAb 為 581 天（P< .0001）；LOT3+ 組 CAR-T 為 NR、BsAb 為 584 天（P = .0064）。CAR-T 的 PFS 較佳，OS 無差異，但 time toxicity 明顯較高。",
+          "tags": [
+            "R/R follicular lymphoma",
+            "CAR-T",
+            "Bispecific antibody",
+            "Time toxicity"
+          ],
+          "key_findings": [
+            "LOT2 組中 CAR-T 組 PFS 未達中位數（NR），BsAb 組為 581 天（P< .0001）；LOT3+ 組中 CAR-T 組為 NR，BsAb 組為 584 天（P = .0064）。CAR-T 的 PFS 優勢在兩層都出現，作者指出此關聯獨立於兩組的基線差異，可作為療效面的重要參考。",
+            "CAR-T 組較年輕（P< .0001）、PS 較佳（P = .007），但對既往治療的 refractoriness 較高（P = .017）。兩組病人特徵不同，真實世界比較存在選擇偏差，解讀 PFS 差異時須一併考量這些基線差異。",
+            "兩組 OS 無差異，PFS 的優勢並未轉換為總生存的差異。目前證據不足以主張 CAR-T 延長總生存，治療選擇應與毒性一併權衡。",
+            "CAR-T 組的 time toxicity 明顯較高：第一年平均 physical health care contact days 在 LOT2 組為 CAR-T 58 天、BsAb 44 天，LOT3+ 組為 CAR-T 69 天、BsAb 49 天。這些數值可作為門診與住院照護負荷的基準，納入治療前的病人衛教與資源規劃。"
+          ],
           "has_abstract": true
         },
         {
@@ -2484,9 +2691,20 @@
             "Clinical Trial, Phase I"
           ],
           "article_type": "Clinical trial",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "tldr": "這項 phase 1 研究探討 GPRC5D×CD3 TCB forimtamig 於 RRMM 病人的作用機制與抗藥性。機器學習模型發現，血液與骨髓中的 T-cell-to-NK ratio 是強力的反應預測因子。單細胞轉錄體分析顯示，DNA repair 與 proliferation 等腫瘤特性與抗藥性相關，T 細胞功能失能特徵則無預測力。未來可提高 T 細胞相對 NK 細胞的數量、針對腫瘤內在抗藥機制，或採個人化給藥，以最佳化 forimtamig 療效。",
+          "tags": [
+            "GPRC5D",
+            "T-cell bispecific",
+            "Multiple myeloma",
+            "Biomarker",
+            "Drug resistance"
+          ],
+          "key_findings": [
+            "機器學習模型顯示，血液與骨髓中的 T-cell-to-NK ratio 是反應的強力預測因子。臨床上可把此比值當作反應預測的生物標記，後續試驗也可評估提高 T 細胞相對 NK 細胞數量的策略。",
+            "單細胞轉錄體分析中，DNA repair 與 proliferation 是與抗藥性相關的主要腫瘤特徵，T 細胞功能失能特徵則無預測力。抗藥性可能主要來自腫瘤本身而非 T 細胞功能不良，值得探索針對腫瘤內在機制的併用策略。",
+            "無反應組的 T 細胞在較高 forimtamig 濃度下，細胞激素釋放增加；有反應組與無反應組的 T 細胞殺傷腫瘤細胞的能力相當。臨床意義是，單純加高劑量可能增加與 CRS 相關的細胞激素釋放，反應差異未必來自 T 細胞殺傷能力本身。",
+            "生物標記分析評估皮下注射與靜脈注射、weekly 與 every-4-day step-up 給藥，以及低與高 target dose 對 T 細胞殺傷腫瘤動態的影響。作者認為個人化給藥方式是最佳化 forimtamig 治療的可行方向。"
+          ],
           "has_abstract": true
         },
         {
@@ -2666,9 +2884,20 @@
             "Clinical Trial, Phase I"
           ],
           "article_type": "Clinical trial",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
+          "tldr": "Phase 1 試驗納入 171 位 R/R MM 病人，評估 SC forimtamig（GPRC5D×CD3 bispecific antibody，2:1 format）的安全性與劑量。MTD 未定，劑量遞增因毒性累積停在 target dose 7.2 mg，CRS 為最常見 AE（75.4%）。最佳化劑量（0.75 mg/1.5 mg）下，condensed 給藥組 ORR 為 71.7%（n = 46），weekly 給藥組為 47.1%（n = 34）。",
+          "tags": [
+            "GPRC5D",
+            "bispecific antibody",
+            "multiple myeloma",
+            "step-up dosing",
+            "phase 1 trial"
+          ],
+          "key_findings": [
+            "全體 171 位病人 ORR 為 59.6%；最佳化劑量下，condensed 給藥組 ORR 71.7%（n = 46）高於 weekly 給藥組的 47.1%（n = 34）。兩組為不同 cohort 的比較，宜視為假說，但提示 condensed step-up 值得在 phase 3 試驗中驗證。",
+            "DLT 發生於 20 位病人（11.7%），MTD 未定；劑量遞增停在 target dose 7.2 mg，顯示 GPRC5D×CD3 bispecific antibody 的治療窗狹窄，未來劑量選擇須兼顧毒性與療效。",
+            "CRS 為最常見 AE（75.4%）；Grade 5 AE 發生於 11 位病人（6.4%），其中 2 件被認為與治療相關。臨床上需以住院觀察與早期處理 CRS 為基本配套，並留意 on-target, off-tumor 毒性。",
+            "早期 sBCMA 下降與 MRD negativity 與較佳的 PFS 相關，提示這兩項指標可作為早期反應評估與未來試驗的探索性生物標記。"
+          ],
           "has_abstract": true
         }
       ]
