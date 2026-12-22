@@ -1,0 +1,2672 @@
+{
+  "key": "blood_advances",
+  "journal": "Blood Advances",
+  "issn": "2473-9529",
+  "volume": "10",
+  "issue": "24",
+  "issue_year": "2026",
+  "archived_at": "2026-12-22T12:03:52+08:00",
+  "articles": [
+    {
+      "title": "Clinical features and outcomes of therapy-related myeloid neoplasms after CAR T-cell therapy",
+      "authors": [
+        "Michael D. Jain",
+        "Alaa Ali",
+        "Jaime Roman Diaz",
+        "Showkat Hamid",
+        "Peter Cheng",
+        "Saurabh Dahiya",
+        "Francesca Sillito",
+        "Maeve O'Reilly",
+        "Kai Rejeski",
+        "Marion Subklewe",
+        "Gloria Iacoboni",
+        "Pere Barba",
+        "Ana Benzaquen",
+        "Javier Delgado Serrano",
+        "Claire Roddie",
+        "David Sallman",
+        "Eric Padron",
+        "Frederick L. Locke",
+        "Jay Y. Spiegel",
+        "Najla Al-Ali",
+        "Zachary Thompson",
+        "Jongphil Kim",
+        "Zhuoer Xie",
+        "Rami Komrokji"
+      ],
+      "authors_struct": [
+        {
+          "family": "Jain",
+          "given": "Michael D."
+        },
+        {
+          "family": "Ali",
+          "given": "Alaa"
+        },
+        {
+          "family": "Diaz",
+          "given": "Jaime Roman"
+        },
+        {
+          "family": "Hamid",
+          "given": "Showkat"
+        },
+        {
+          "family": "Cheng",
+          "given": "Peter"
+        },
+        {
+          "family": "Dahiya",
+          "given": "Saurabh"
+        },
+        {
+          "family": "Sillito",
+          "given": "Francesca"
+        },
+        {
+          "family": "O'Reilly",
+          "given": "Maeve"
+        },
+        {
+          "family": "Rejeski",
+          "given": "Kai"
+        },
+        {
+          "family": "Subklewe",
+          "given": "Marion"
+        },
+        {
+          "family": "Iacoboni",
+          "given": "Gloria"
+        },
+        {
+          "family": "Barba",
+          "given": "Pere"
+        },
+        {
+          "family": "Benzaquen",
+          "given": "Ana"
+        },
+        {
+          "family": "Serrano",
+          "given": "Javier Delgado"
+        },
+        {
+          "family": "Roddie",
+          "given": "Claire"
+        },
+        {
+          "family": "Sallman",
+          "given": "David"
+        },
+        {
+          "family": "Padron",
+          "given": "Eric"
+        },
+        {
+          "family": "Locke",
+          "given": "Frederick L."
+        },
+        {
+          "family": "Spiegel",
+          "given": "Jay Y."
+        },
+        {
+          "family": "Al-Ali",
+          "given": "Najla"
+        },
+        {
+          "family": "Thompson",
+          "given": "Zachary"
+        },
+        {
+          "family": "Kim",
+          "given": "Jongphil"
+        },
+        {
+          "family": "Xie",
+          "given": "Zhuoer"
+        },
+        {
+          "family": "Komrokji",
+          "given": "Rami"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021831",
+      "pmid": "42842872",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021831",
+      "page": "8328-8337",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Observational Study"
+      ],
+      "article_type": "Observational study",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "Immunogenicity of CpG-adjuvanted hepatitis B vaccine in hematopoietic cell transplant recipients",
+      "authors": [
+        "Sigrun Einarsdottir",
+        "Judy Yan",
+        "Ilan Goldstein",
+        "Shauna Usiak",
+        "Meighan Palazzo",
+        "Doris Ponce",
+        "Miguel-Angel Perales",
+        "Gunjan Shah",
+        "Mini Kamboj"
+      ],
+      "authors_struct": [
+        {
+          "family": "Einarsdottir",
+          "given": "Sigrun"
+        },
+        {
+          "family": "Yan",
+          "given": "Judy"
+        },
+        {
+          "family": "Goldstein",
+          "given": "Ilan"
+        },
+        {
+          "family": "Usiak",
+          "given": "Shauna"
+        },
+        {
+          "family": "Palazzo",
+          "given": "Meighan"
+        },
+        {
+          "family": "Ponce",
+          "given": "Doris"
+        },
+        {
+          "family": "Perales",
+          "given": "Miguel-Angel"
+        },
+        {
+          "family": "Shah",
+          "given": "Gunjan"
+        },
+        {
+          "family": "Kamboj",
+          "given": "Mini"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021625",
+      "pmid": "42962267",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021625",
+      "page": "8286-8290",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Interpreting pulmonary function tests in allogeneic hematopoietic cell transplant recipients",
+      "authors": [
+        "Nicola A. Adderley",
+        "Jane Turner",
+        "Paul A. Carpenter",
+        "Guang-Shing Cheng"
+      ],
+      "authors_struct": [
+        {
+          "family": "Adderley",
+          "given": "Nicola A."
+        },
+        {
+          "family": "Turner",
+          "given": "Jane"
+        },
+        {
+          "family": "Carpenter",
+          "given": "Paul A."
+        },
+        {
+          "family": "Cheng",
+          "given": "Guang-Shing"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026022101",
+      "pmid": "42842874",
+      "url": "https://doi.org/10.1182/bloodadvances.2026022101",
+      "page": "8238-8248",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "article_type": "Review / Guideline",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "An interactive database of ADAMTS13 variants yields novel insight into thrombotic thrombocytopenic purpura",
+      "authors": [
+        "Matthew A. Carter",
+        "Imogen I. H. Buckle",
+        "Stephen J. Perkins",
+        "Marie Scully"
+      ],
+      "authors_struct": [
+        {
+          "family": "Carter",
+          "given": "Matthew A."
+        },
+        {
+          "family": "Buckle",
+          "given": "Imogen I. H."
+        },
+        {
+          "family": "Perkins",
+          "given": "Stephen J."
+        },
+        {
+          "family": "Scully",
+          "given": "Marie"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021926",
+      "pmid": "42789934",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021926",
+      "page": "8161-8173",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "Allogeneic stem cell transplantation in aggressive adult T-cell leukemia/lymphoma: a prospective multicenter study",
+      "authors": [
+        "Ambroise Marçais",
+        "Ludovic Lhermitte",
+        "Veronique Avettand-Fenoel",
+        "Amani Ouedrani",
+        "Clemence Loiseau",
+        "Clarisse Cazelles",
+        "Louise Naveau",
+        "Adrien Gilbert",
+        "Lucie Debus",
+        "Philippe Helias",
+        "Alice-Andrée Mariaggi",
+        "Viviane Gournay",
+        "Clara Caillon",
+        "Saskia Ingen-Housz-Oro",
+        "Emilie Corvillain",
+        "Gandhi Damaj",
+        "Stephanie Nguyen",
+        "Pierre Aubert",
+        "Michael Loschi",
+        "Vahid Asnafi",
+        "Felipe Suarez",
+        "Olivier Hermine"
+      ],
+      "authors_struct": [
+        {
+          "family": "Marçais",
+          "given": "Ambroise"
+        },
+        {
+          "family": "Lhermitte",
+          "given": "Ludovic"
+        },
+        {
+          "family": "Avettand-Fenoel",
+          "given": "Veronique"
+        },
+        {
+          "family": "Ouedrani",
+          "given": "Amani"
+        },
+        {
+          "family": "Loiseau",
+          "given": "Clemence"
+        },
+        {
+          "family": "Cazelles",
+          "given": "Clarisse"
+        },
+        {
+          "family": "Naveau",
+          "given": "Louise"
+        },
+        {
+          "family": "Gilbert",
+          "given": "Adrien"
+        },
+        {
+          "family": "Debus",
+          "given": "Lucie"
+        },
+        {
+          "family": "Helias",
+          "given": "Philippe"
+        },
+        {
+          "family": "Mariaggi",
+          "given": "Alice-Andrée"
+        },
+        {
+          "family": "Gournay",
+          "given": "Viviane"
+        },
+        {
+          "family": "Caillon",
+          "given": "Clara"
+        },
+        {
+          "family": "Ingen-Housz-Oro",
+          "given": "Saskia"
+        },
+        {
+          "family": "Corvillain",
+          "given": "Emilie"
+        },
+        {
+          "family": "Damaj",
+          "given": "Gandhi"
+        },
+        {
+          "family": "Nguyen",
+          "given": "Stephanie"
+        },
+        {
+          "family": "Aubert",
+          "given": "Pierre"
+        },
+        {
+          "family": "Loschi",
+          "given": "Michael"
+        },
+        {
+          "family": "Asnafi",
+          "given": "Vahid"
+        },
+        {
+          "family": "Suarez",
+          "given": "Felipe"
+        },
+        {
+          "family": "Hermine",
+          "given": "Olivier"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020323",
+      "pmid": "42843318",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020323",
+      "page": "8353-8367",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "Safety and feasibility of reduced-frequency dosing of axatilimab in patients treated in the AGAVE-201 study",
+      "authors": [
+        "Nosha Farhadfar",
+        "María Sola Soto",
+        "Saurabh Chhabra",
+        "Valkal Bhatt",
+        "Emily Andersen",
+        "Zhenyi Xue",
+        "Zachariah DeFilipp"
+      ],
+      "authors_struct": [
+        {
+          "family": "Farhadfar",
+          "given": "Nosha"
+        },
+        {
+          "family": "Sola Soto",
+          "given": "María"
+        },
+        {
+          "family": "Chhabra",
+          "given": "Saurabh"
+        },
+        {
+          "family": "Bhatt",
+          "given": "Valkal"
+        },
+        {
+          "family": "Andersen",
+          "given": "Emily"
+        },
+        {
+          "family": "Xue",
+          "given": "Zhenyi"
+        },
+        {
+          "family": "DeFilipp",
+          "given": "Zachariah"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021323",
+      "pmid": "42913434",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021323",
+      "page": "8220-8222",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Frontline Bruton tyrosine kinase inhibitors are associated with improved response and PFS in primary CNS lymphoma",
+      "authors": [
+        "Xiaoxiao Wang",
+        "Bing Bai",
+        "Shanshan Yu",
+        "Lei Wen",
+        "Xingyuan Shi",
+        "Huiqiang Huang"
+      ],
+      "authors_struct": [
+        {
+          "family": "Wang",
+          "given": "Xiaoxiao"
+        },
+        {
+          "family": "Bai",
+          "given": "Bing"
+        },
+        {
+          "family": "Yu",
+          "given": "Shanshan"
+        },
+        {
+          "family": "Wen",
+          "given": "Lei"
+        },
+        {
+          "family": "Shi",
+          "given": "Xingyuan"
+        },
+        {
+          "family": "Huang",
+          "given": "Huiqiang"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020093",
+      "pmid": "42913449",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020093",
+      "page": "8198-8208",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "Impact of metformin on the incidence of thrombosis in older adults with polycythemia vera or essential thrombocythemia and diabetes",
+      "authors": [
+        "Jessica M. Stempel",
+        "Rong Wang",
+        "Rory M. Shallis",
+        "Lourdes Mendez",
+        "Jan P. Bewersdorf",
+        "Maximilian Stahl",
+        "Amer M. Zeidan",
+        "Xiaomei Ma",
+        "Nikolai A. Podoltsev"
+      ],
+      "authors_struct": [
+        {
+          "family": "Stempel",
+          "given": "Jessica M."
+        },
+        {
+          "family": "Wang",
+          "given": "Rong"
+        },
+        {
+          "family": "Shallis",
+          "given": "Rory M."
+        },
+        {
+          "family": "Mendez",
+          "given": "Lourdes"
+        },
+        {
+          "family": "Bewersdorf",
+          "given": "Jan P."
+        },
+        {
+          "family": "Stahl",
+          "given": "Maximilian"
+        },
+        {
+          "family": "Zeidan",
+          "given": "Amer M."
+        },
+        {
+          "family": "Ma",
+          "given": "Xiaomei"
+        },
+        {
+          "family": "Podoltsev",
+          "given": "Nikolai A."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020767",
+      "pmid": "42837664",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020767",
+      "page": "8178-8185",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "Oncogenic PTPN11/SHP2 promotes immune escape in juvenile myelomonocytic leukemia",
+      "authors": [
+        "Jovana Rajak",
+        "Ke Meng",
+        "Anna Lena Stippel",
+        "Jun Wang",
+        "Naile Koleci",
+        "Sheila Bohler",
+        "Alexandra Emilia Schlaak",
+        "Hui Xiao",
+        "Lukas M. Braun",
+        "Riccardo Masetti",
+        "Robert Zeiser",
+        "Christian Flotho",
+        "Daniel B. Lipka",
+        "Charlotte M. Niemeyer",
+        "Luciana Hannibal",
+        "Bertram Bengsch",
+        "Miriam Erlacher"
+      ],
+      "authors_struct": [
+        {
+          "family": "Rajak",
+          "given": "Jovana"
+        },
+        {
+          "family": "Meng",
+          "given": "Ke"
+        },
+        {
+          "family": "Stippel",
+          "given": "Anna Lena"
+        },
+        {
+          "family": "Wang",
+          "given": "Jun"
+        },
+        {
+          "family": "Koleci",
+          "given": "Naile"
+        },
+        {
+          "family": "Bohler",
+          "given": "Sheila"
+        },
+        {
+          "family": "Schlaak",
+          "given": "Alexandra Emilia"
+        },
+        {
+          "family": "Xiao",
+          "given": "Hui"
+        },
+        {
+          "family": "Braun",
+          "given": "Lukas M."
+        },
+        {
+          "family": "Masetti",
+          "given": "Riccardo"
+        },
+        {
+          "family": "Zeiser",
+          "given": "Robert"
+        },
+        {
+          "family": "Flotho",
+          "given": "Christian"
+        },
+        {
+          "family": "Lipka",
+          "given": "Daniel B."
+        },
+        {
+          "family": "Niemeyer",
+          "given": "Charlotte M."
+        },
+        {
+          "family": "Hannibal",
+          "given": "Luciana"
+        },
+        {
+          "family": "Bengsch",
+          "given": "Bertram"
+        },
+        {
+          "family": "Erlacher",
+          "given": "Miriam"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020783",
+      "pmid": "43185815",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020783",
+      "page": "8368-8382",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "Progressive multifocal leukoencephalopathy in lymphoid malignancies: a multicenter GELTAMO case series",
+      "authors": [
+        "Anna Martín-Carrizosa",
+        "Cristina García-Herce",
+        "David Quintela-Vilchez",
+        "Juan Carlos Caballero Hernáez",
+        "Rocío Figueroa Mora",
+        "Olatz Olabarri-Etxebarria",
+        "David Alonso-Castronuño",
+        "Daniel Gil",
+        "Seila Cerdá-Rodríguez",
+        "Lucía Núñez Martín-Buitrago",
+        "Raquel del Campo",
+        "Raul Córdoba",
+        "Juan-Manuel Sancho",
+        "Mariana Bastos",
+        "Gloria Iacoboni",
+        "Francesc Bosch",
+        "Ana Jiménez-Ubieto",
+        "Laura Magnano",
+        "Adaia Albasanz-Puig",
+        "Pau Abrisqueta"
+      ],
+      "authors_struct": [
+        {
+          "family": "Martín-Carrizosa",
+          "given": "Anna"
+        },
+        {
+          "family": "García-Herce",
+          "given": "Cristina"
+        },
+        {
+          "family": "Quintela-Vilchez",
+          "given": "David"
+        },
+        {
+          "family": "Caballero Hernáez",
+          "given": "Juan Carlos"
+        },
+        {
+          "family": "Figueroa Mora",
+          "given": "Rocío"
+        },
+        {
+          "family": "Olabarri-Etxebarria",
+          "given": "Olatz"
+        },
+        {
+          "family": "Alonso-Castronuño",
+          "given": "David"
+        },
+        {
+          "family": "Gil",
+          "given": "Daniel"
+        },
+        {
+          "family": "Cerdá-Rodríguez",
+          "given": "Seila"
+        },
+        {
+          "family": "Núñez Martín-Buitrago",
+          "given": "Lucía"
+        },
+        {
+          "family": "del Campo",
+          "given": "Raquel"
+        },
+        {
+          "family": "Córdoba",
+          "given": "Raul"
+        },
+        {
+          "family": "Sancho",
+          "given": "Juan-Manuel"
+        },
+        {
+          "family": "Bastos",
+          "given": "Mariana"
+        },
+        {
+          "family": "Iacoboni",
+          "given": "Gloria"
+        },
+        {
+          "family": "Bosch",
+          "given": "Francesc"
+        },
+        {
+          "family": "Jiménez-Ubieto",
+          "given": "Ana"
+        },
+        {
+          "family": "Magnano",
+          "given": "Laura"
+        },
+        {
+          "family": "Albasanz-Puig",
+          "given": "Adaia"
+        },
+        {
+          "family": "Abrisqueta",
+          "given": "Pau"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021203",
+      "pmid": "42962271",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021203",
+      "page": "8348-8352",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "MRD-guided ibrutinib plus venetoclax improves quality of life in relapsed/refractory CLL: the HOVON 141/VISION trial results",
+      "authors": [
+        "Laura E. M. Eurelings",
+        "Emelie Curovic Rotbain",
+        "Sabina Kersting",
+        "Lina van der Straten",
+        "Lisbeth Enggaard",
+        "Gerrit J. Veldhuis",
+        "Rogier Mous",
+        "Christian B. Poulsen",
+        "Henrik Frederiksen",
+        "Ann Janssen",
+        "Ida Schjødt",
+        "Laurens Laterveer",
+        "Juha Ranti",
+        "Christian Brieghel",
+        "Mattias Mattsson",
+        "Mar Bellido",
+        "Hoa T. T. Tran",
+        "Claudia A. M. Stege",
+        "Kazem Nasserinejad",
+        "Arnon P. Kater",
+        "Carsten U. Niemann",
+        "Mark-David Levin"
+      ],
+      "authors_struct": [
+        {
+          "family": "Eurelings",
+          "given": "Laura E. M."
+        },
+        {
+          "family": "Rotbain",
+          "given": "Emelie Curovic"
+        },
+        {
+          "family": "Kersting",
+          "given": "Sabina"
+        },
+        {
+          "family": "van der Straten",
+          "given": "Lina"
+        },
+        {
+          "family": "Enggaard",
+          "given": "Lisbeth"
+        },
+        {
+          "family": "Veldhuis",
+          "given": "Gerrit J."
+        },
+        {
+          "family": "Mous",
+          "given": "Rogier"
+        },
+        {
+          "family": "Poulsen",
+          "given": "Christian B."
+        },
+        {
+          "family": "Frederiksen",
+          "given": "Henrik"
+        },
+        {
+          "family": "Janssen",
+          "given": "Ann"
+        },
+        {
+          "family": "Schjødt",
+          "given": "Ida"
+        },
+        {
+          "family": "Laterveer",
+          "given": "Laurens"
+        },
+        {
+          "family": "Ranti",
+          "given": "Juha"
+        },
+        {
+          "family": "Brieghel",
+          "given": "Christian"
+        },
+        {
+          "family": "Mattsson",
+          "given": "Mattias"
+        },
+        {
+          "family": "Bellido",
+          "given": "Mar"
+        },
+        {
+          "family": "Tran",
+          "given": "Hoa T. T."
+        },
+        {
+          "family": "Stege",
+          "given": "Claudia A. M."
+        },
+        {
+          "family": "Nasserinejad",
+          "given": "Kazem"
+        },
+        {
+          "family": "Kater",
+          "given": "Arnon P."
+        },
+        {
+          "family": "Niemann",
+          "given": "Carsten U."
+        },
+        {
+          "family": "Levin",
+          "given": "Mark-David"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2025019500",
+      "pmid": "42896583",
+      "url": "https://doi.org/10.1182/bloodadvances.2025019500",
+      "page": "8143-8147",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "A randomized phase 2 placebo-controlled trial of clobetasol solution for oral chronic graft-versus-host disease therapy",
+      "authors": [
+        "Najla El Jurdi",
+        "Leah I. Leinbach",
+        "Lauren M. Curtis",
+        "Joshua T. Dodge",
+        "Keith T. Schmidt",
+        "Jack A. Yanovski",
+        "Ana C. Costa-da-Silva",
+        "Cody J. Peer",
+        "Rubina Sharma",
+        "Jeremy J. Rose",
+        "Monica M. Cho",
+        "Haksong Jin",
+        "Judith Starling",
+        "Daniele Avila",
+        "Licia R. Masuch",
+        "William D. Figg",
+        "Carol W. Bassim",
+        "Christopher G. Kanakry",
+        "Frances T. Hakim",
+        "Steven Z. Pavletic",
+        "Jacqueline W. Mays"
+      ],
+      "authors_struct": [
+        {
+          "family": "El Jurdi",
+          "given": "Najla"
+        },
+        {
+          "family": "Leinbach",
+          "given": "Leah I."
+        },
+        {
+          "family": "Curtis",
+          "given": "Lauren M."
+        },
+        {
+          "family": "Dodge",
+          "given": "Joshua T."
+        },
+        {
+          "family": "Schmidt",
+          "given": "Keith T."
+        },
+        {
+          "family": "Yanovski",
+          "given": "Jack A."
+        },
+        {
+          "family": "Costa-da-Silva",
+          "given": "Ana C."
+        },
+        {
+          "family": "Peer",
+          "given": "Cody J."
+        },
+        {
+          "family": "Sharma",
+          "given": "Rubina"
+        },
+        {
+          "family": "Rose",
+          "given": "Jeremy J."
+        },
+        {
+          "family": "Cho",
+          "given": "Monica M."
+        },
+        {
+          "family": "Jin",
+          "given": "Haksong"
+        },
+        {
+          "family": "Starling",
+          "given": "Judith"
+        },
+        {
+          "family": "Avila",
+          "given": "Daniele"
+        },
+        {
+          "family": "Masuch",
+          "given": "Licia R."
+        },
+        {
+          "family": "Figg",
+          "given": "William D."
+        },
+        {
+          "family": "Bassim",
+          "given": "Carol W."
+        },
+        {
+          "family": "Kanakry",
+          "given": "Christopher G."
+        },
+        {
+          "family": "Hakim",
+          "given": "Frances T."
+        },
+        {
+          "family": "Pavletic",
+          "given": "Steven Z."
+        },
+        {
+          "family": "Mays",
+          "given": "Jacqueline W."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020880",
+      "pmid": "42790417",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020880",
+      "page": "8291-8304",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase II"
+      ],
+      "article_type": "Clinical trial",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "Treatment duration matters in frontline CLL comparisons",
+      "authors": [
+        "Guofu Mao",
+        "Haizhen Lan"
+      ],
+      "authors_struct": [
+        {
+          "family": "Mao",
+          "given": "Guofu"
+        },
+        {
+          "family": "Lan",
+          "given": "Haizhen"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021200",
+      "pmid": "42349014",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021200",
+      "page": "8174-8175",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Flow MRD before blinatumomab consolidation, despite subsequent clearance, is associated with inferior survival in Ph+ B-ALL",
+      "authors": [
+        "Benjamin F. Frost",
+        "Yannis K. Valtis",
+        "Yael Flamand",
+        "Emilie Baxter",
+        "Shai Shimony",
+        "Jacqueline S. Garcia",
+        "Martha Wadleigh",
+        "Eric S. Winer",
+        "Virginia Volpe",
+        "Maximilian Stahl",
+        "Richard M. Stone",
+        "Daniel J. DeAngelo",
+        "Christopher B. Hergott",
+        "David Nemirovsky",
+        "Andriy Derkach",
+        "Kuo-Kai Chin",
+        "Meira Yisraeli Salman",
+        "Leora Boussi",
+        "Natalia Tijaro Ovalle",
+        "Eytan Stein",
+        "Mark B. Geyer",
+        "Yanming Zhang",
+        "Andrew M. Brunner",
+        "Hanno Hock",
+        "Amir T. Fathi",
+        "Rupa Narayan",
+        "Jae H. Park",
+        "Marlise R. Luskin",
+        "Evan C. Chen"
+      ],
+      "authors_struct": [
+        {
+          "family": "Frost",
+          "given": "Benjamin F."
+        },
+        {
+          "family": "Valtis",
+          "given": "Yannis K."
+        },
+        {
+          "family": "Flamand",
+          "given": "Yael"
+        },
+        {
+          "family": "Baxter",
+          "given": "Emilie"
+        },
+        {
+          "family": "Shimony",
+          "given": "Shai"
+        },
+        {
+          "family": "Garcia",
+          "given": "Jacqueline S."
+        },
+        {
+          "family": "Wadleigh",
+          "given": "Martha"
+        },
+        {
+          "family": "Winer",
+          "given": "Eric S."
+        },
+        {
+          "family": "Volpe",
+          "given": "Virginia"
+        },
+        {
+          "family": "Stahl",
+          "given": "Maximilian"
+        },
+        {
+          "family": "Stone",
+          "given": "Richard M."
+        },
+        {
+          "family": "DeAngelo",
+          "given": "Daniel J."
+        },
+        {
+          "family": "Hergott",
+          "given": "Christopher B."
+        },
+        {
+          "family": "Nemirovsky",
+          "given": "David"
+        },
+        {
+          "family": "Derkach",
+          "given": "Andriy"
+        },
+        {
+          "family": "Chin",
+          "given": "Kuo-Kai"
+        },
+        {
+          "family": "Yisraeli Salman",
+          "given": "Meira"
+        },
+        {
+          "family": "Boussi",
+          "given": "Leora"
+        },
+        {
+          "family": "Tijaro Ovalle",
+          "given": "Natalia"
+        },
+        {
+          "family": "Stein",
+          "given": "Eytan"
+        },
+        {
+          "family": "Geyer",
+          "given": "Mark B."
+        },
+        {
+          "family": "Zhang",
+          "given": "Yanming"
+        },
+        {
+          "family": "Brunner",
+          "given": "Andrew M."
+        },
+        {
+          "family": "Hock",
+          "given": "Hanno"
+        },
+        {
+          "family": "Fathi",
+          "given": "Amir T."
+        },
+        {
+          "family": "Narayan",
+          "given": "Rupa"
+        },
+        {
+          "family": "Park",
+          "given": "Jae H."
+        },
+        {
+          "family": "Luskin",
+          "given": "Marlise R."
+        },
+        {
+          "family": "Chen",
+          "given": "Evan C."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020724",
+      "pmid": "42879740",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020724",
+      "page": "8113-8123",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "Cytoreduction in MPN-SVT: is the association causal?",
+      "authors": [
+        "Ufuk Demirci",
+        "Ahmet Emre Eşkazan"
+      ],
+      "authors_struct": [
+        {
+          "family": "Demirci",
+          "given": "Ufuk"
+        },
+        {
+          "family": "Eşkazan",
+          "given": "Ahmet Emre"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026022322",
+      "pmid": "42826703",
+      "url": "https://doi.org/10.1182/bloodadvances.2026022322",
+      "page": "8176-8177",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Structure of the extrinsic factor Xase substrate complex with the bi-Kunitz inhibitor ixolaris",
+      "authors": [
+        "John F. Andersen",
+        "Haotian Lei",
+        "Van Pham",
+        "Ivo M. B. Francischetti"
+      ],
+      "authors_struct": [
+        {
+          "family": "Andersen",
+          "given": "John F."
+        },
+        {
+          "family": "Lei",
+          "given": "Haotian"
+        },
+        {
+          "family": "Pham",
+          "given": "Van"
+        },
+        {
+          "family": "Francischetti",
+          "given": "Ivo M. B."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020317",
+      "pmid": "42913430",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020317",
+      "page": "8305-8314",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "Novel flow cytometric assay “Flow IAT” reveals hidden IgM driving complement activation in autoimmune hemolytic anemia",
+      "authors": [
+        "Femke V. M. Mulder",
+        "Esther C. W. de Boer",
+        "Angela M. Kamp",
+        "Marit Jalink",
+        "Mieke C. Brouwer",
+        "Theo Rispens",
+        "Kyra A. Gelderman",
+        "Claudia C. Folman",
+        "Masja de Haas",
+        "Josephine M. I. Vos",
+        "Richard B. Pouw"
+      ],
+      "authors_struct": [
+        {
+          "family": "Mulder",
+          "given": "Femke V. M."
+        },
+        {
+          "family": "de Boer",
+          "given": "Esther C. W."
+        },
+        {
+          "family": "Kamp",
+          "given": "Angela M."
+        },
+        {
+          "family": "Jalink",
+          "given": "Marit"
+        },
+        {
+          "family": "Brouwer",
+          "given": "Mieke C."
+        },
+        {
+          "family": "Rispens",
+          "given": "Theo"
+        },
+        {
+          "family": "Gelderman",
+          "given": "Kyra A."
+        },
+        {
+          "family": "Folman",
+          "given": "Claudia C."
+        },
+        {
+          "family": "de Haas",
+          "given": "Masja"
+        },
+        {
+          "family": "Vos",
+          "given": "Josephine M. I."
+        },
+        {
+          "family": "Pouw",
+          "given": "Richard B."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2025019072",
+      "pmid": "42962265",
+      "url": "https://doi.org/10.1182/bloodadvances.2025019072",
+      "page": "8188-8197",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "Ferritin screening in pregnancy",
+      "authors": [
+        "Mark H. Chaitowitz"
+      ],
+      "authors_struct": [
+        {
+          "family": "Chaitowitz",
+          "given": "Mark H."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026022263",
+      "pmid": "42906181",
+      "url": "https://doi.org/10.1182/bloodadvances.2026022263",
+      "page": "8150-8151",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "National Alliance of Sickle Cell Centers consensus recommendations for gene therapy implementation",
+      "authors": [
+        "Alexis Leonard",
+        "Sharl Azar",
+        "Christopher McKinney",
+        "Roy L. Kao",
+        "John Manis",
+        "Deepa Manwani",
+        "Sophie Lanzkron",
+        "Julie Kanter"
+      ],
+      "authors_struct": [
+        {
+          "family": "Leonard",
+          "given": "Alexis"
+        },
+        {
+          "family": "Azar",
+          "given": "Sharl"
+        },
+        {
+          "family": "McKinney",
+          "given": "Christopher"
+        },
+        {
+          "family": "Kao",
+          "given": "Roy L."
+        },
+        {
+          "family": "Manis",
+          "given": "John"
+        },
+        {
+          "family": "Manwani",
+          "given": "Deepa"
+        },
+        {
+          "family": "Lanzkron",
+          "given": "Sophie"
+        },
+        {
+          "family": "Kanter",
+          "given": "Julie"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021027",
+      "pmid": "42896182",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021027",
+      "page": "8152-8160",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article",
+        "Consensus Statement"
+      ],
+      "article_type": "Review / Guideline",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "High initial dose and accelerated vs slow titration ropeginterferon alfa-2b for polycythemia vera: a meta-analysis",
+      "authors": [
+        "Abdulraheem Yacoub",
+        "Chun-Ting Wu",
+        "Shinya Imada",
+        "Albert Qin",
+        "Anthony M. Hunter"
+      ],
+      "authors_struct": [
+        {
+          "family": "Yacoub",
+          "given": "Abdulraheem"
+        },
+        {
+          "family": "Wu",
+          "given": "Chun-Ting"
+        },
+        {
+          "family": "Imada",
+          "given": "Shinya"
+        },
+        {
+          "family": "Qin",
+          "given": "Albert"
+        },
+        {
+          "family": "Hunter",
+          "given": "Anthony M."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020729",
+      "pmid": "42907169",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020729",
+      "page": "8124-8134",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Systematic Review"
+      ],
+      "article_type": "Review / Guideline",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "Clinical characteristics and outcomes of a cohort of patients with CLL with BTK T474 gatekeeper mutation",
+      "authors": [
+        "Zulfa Omer",
+        "Kerry A. Rogers",
+        "Max Yano",
+        "Jayesh Rai",
+        "Joyce Chen",
+        "Jennifer A. Woyach",
+        "Seema Bhat",
+        "Daniel Jones",
+        "Michael R. Grever",
+        "Erin Hertlein",
+        "Sara Elgamal",
+        "John C. Byrd"
+      ],
+      "authors_struct": [
+        {
+          "family": "Omer",
+          "given": "Zulfa"
+        },
+        {
+          "family": "Rogers",
+          "given": "Kerry A."
+        },
+        {
+          "family": "Yano",
+          "given": "Max"
+        },
+        {
+          "family": "Rai",
+          "given": "Jayesh"
+        },
+        {
+          "family": "Chen",
+          "given": "Joyce"
+        },
+        {
+          "family": "Woyach",
+          "given": "Jennifer A."
+        },
+        {
+          "family": "Bhat",
+          "given": "Seema"
+        },
+        {
+          "family": "Jones",
+          "given": "Daniel"
+        },
+        {
+          "family": "Grever",
+          "given": "Michael R."
+        },
+        {
+          "family": "Hertlein",
+          "given": "Erin"
+        },
+        {
+          "family": "Elgamal",
+          "given": "Sara"
+        },
+        {
+          "family": "Byrd",
+          "given": "John C."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2025019251",
+      "pmid": "42887491",
+      "url": "https://doi.org/10.1182/bloodadvances.2025019251",
+      "page": "8135-8142",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "Prospective phase 2 trial of high- and intermediate-intensity myeloablative conditioning for cord blood transplantation",
+      "authors": [
+        "John N. Colgan",
+        "Ted A. Gooley",
+        "Jenna Pedersen",
+        "Brandon K. Hadland",
+        "Corinne Summers",
+        "Paul A. Carpenter",
+        "Colleen Delaney",
+        "Filippo Milano",
+        "Ann E. Dahlberg"
+      ],
+      "authors_struct": [
+        {
+          "family": "Colgan",
+          "given": "John N."
+        },
+        {
+          "family": "Gooley",
+          "given": "Ted A."
+        },
+        {
+          "family": "Pedersen",
+          "given": "Jenna"
+        },
+        {
+          "family": "Hadland",
+          "given": "Brandon K."
+        },
+        {
+          "family": "Summers",
+          "given": "Corinne"
+        },
+        {
+          "family": "Carpenter",
+          "given": "Paul A."
+        },
+        {
+          "family": "Delaney",
+          "given": "Colleen"
+        },
+        {
+          "family": "Milano",
+          "given": "Filippo"
+        },
+        {
+          "family": "Dahlberg",
+          "given": "Ann E."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021974",
+      "pmid": "42907159",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021974",
+      "page": "8338-8347",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase II"
+      ],
+      "article_type": "Clinical trial",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "Glofitamab with polatuzumab vedotin in relapsed/refractory central nervous system lymphomas",
+      "authors": [
+        "Paolo Lopedote",
+        "Avyakta Kallam",
+        "Alexey V. Danilov",
+        "Tycel J. Phillips",
+        "Geoffrey Shouse",
+        "Brian J. Sworder",
+        "Azra Borogovac",
+        "Yan Liu",
+        "Joo Y. Song",
+        "Alex F. Herrera",
+        "James K. Godfrey"
+      ],
+      "authors_struct": [
+        {
+          "family": "Lopedote",
+          "given": "Paolo"
+        },
+        {
+          "family": "Kallam",
+          "given": "Avyakta"
+        },
+        {
+          "family": "Danilov",
+          "given": "Alexey V."
+        },
+        {
+          "family": "Phillips",
+          "given": "Tycel J."
+        },
+        {
+          "family": "Shouse",
+          "given": "Geoffrey"
+        },
+        {
+          "family": "Sworder",
+          "given": "Brian J."
+        },
+        {
+          "family": "Borogovac",
+          "given": "Azra"
+        },
+        {
+          "family": "Liu",
+          "given": "Yan"
+        },
+        {
+          "family": "Song",
+          "given": "Joo Y."
+        },
+        {
+          "family": "Herrera",
+          "given": "Alex F."
+        },
+        {
+          "family": "Godfrey",
+          "given": "James K."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026022200",
+      "pmid": "42906182",
+      "url": "https://doi.org/10.1182/bloodadvances.2026022200",
+      "page": "8249-8254",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "The best attainable evidence for cytoreduction in MPN-SVT",
+      "authors": [
+        "Douglas Tremblay",
+        "Amica K. Ko",
+        "Pavlina Chrysafi",
+        "Joan How",
+        "Lisa Baumann Kreuziger",
+        "Rushad Patell",
+        "Joan Beckman",
+        "Mandy N. Lauw"
+      ],
+      "authors_struct": [
+        {
+          "family": "Tremblay",
+          "given": "Douglas"
+        },
+        {
+          "family": "Ko",
+          "given": "Amica K."
+        },
+        {
+          "family": "Chrysafi",
+          "given": "Pavlina"
+        },
+        {
+          "family": "How",
+          "given": "Joan"
+        },
+        {
+          "family": "Kreuziger",
+          "given": "Lisa Baumann"
+        },
+        {
+          "family": "Patell",
+          "given": "Rushad"
+        },
+        {
+          "family": "Beckman",
+          "given": "Joan"
+        },
+        {
+          "family": "Lauw",
+          "given": "Mandy N."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026022622",
+      "pmid": "42906183",
+      "url": "https://doi.org/10.1182/bloodadvances.2026022622",
+      "page": "8269-8270",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "PML with bispecific antibodies: an analysis of FAERS",
+      "authors": [
+        "Wing Fai Li",
+        "Adina Fagin",
+        "Ariel Galor"
+      ],
+      "authors_struct": [
+        {
+          "family": "Li",
+          "given": "Wing Fai"
+        },
+        {
+          "family": "Fagin",
+          "given": "Adina"
+        },
+        {
+          "family": "Galor",
+          "given": "Ariel"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026022641",
+      "pmid": "42906180",
+      "url": "https://doi.org/10.1182/bloodadvances.2026022641",
+      "page": "8186-8187",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Chronic xenogeneic GVHD after CAR T-cell therapy limits long-term safety assessment of CAR effects using NSG mouse model",
+      "authors": [
+        "Wahed A. Firoz",
+        "Michael K. Sheng",
+        "Pedro Ruivo",
+        "Logan V. Vick",
+        "Craig P. Collins",
+        "Ryan N. Nielsen",
+        "Ravi K. Shah",
+        "Lam T. Khuat",
+        "Ying Xiong",
+        "Maneesh Dave",
+        "Sean J. Judge",
+        "Robert J. Canter",
+        "Arta M. Monjazeb",
+        "Bruce R. Blazar",
+        "Anthony E. Zamora",
+        "William J. Murphy"
+      ],
+      "authors_struct": [
+        {
+          "family": "Firoz",
+          "given": "Wahed A."
+        },
+        {
+          "family": "Sheng",
+          "given": "Michael K."
+        },
+        {
+          "family": "Ruivo",
+          "given": "Pedro"
+        },
+        {
+          "family": "Vick",
+          "given": "Logan V."
+        },
+        {
+          "family": "Collins",
+          "given": "Craig P."
+        },
+        {
+          "family": "Nielsen",
+          "given": "Ryan N."
+        },
+        {
+          "family": "Shah",
+          "given": "Ravi K."
+        },
+        {
+          "family": "Khuat",
+          "given": "Lam T."
+        },
+        {
+          "family": "Xiong",
+          "given": "Ying"
+        },
+        {
+          "family": "Dave",
+          "given": "Maneesh"
+        },
+        {
+          "family": "Judge",
+          "given": "Sean J."
+        },
+        {
+          "family": "Canter",
+          "given": "Robert J."
+        },
+        {
+          "family": "Monjazeb",
+          "given": "Arta M."
+        },
+        {
+          "family": "Blazar",
+          "given": "Bruce R."
+        },
+        {
+          "family": "Zamora",
+          "given": "Anthony E."
+        },
+        {
+          "family": "Murphy",
+          "given": "William J."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2025019559",
+      "pmid": "42566762",
+      "url": "https://doi.org/10.1182/bloodadvances.2025019559",
+      "page": "8315-8327",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "Reflections on prevention in prognostic modeling research",
+      "authors": [
+        "Mengyao Li",
+        "Zhu Zhang",
+        "Zhenguo Zhai",
+        "Bingzhang Zou"
+      ],
+      "authors_struct": [
+        {
+          "family": "Li",
+          "given": "Mengyao"
+        },
+        {
+          "family": "Zhang",
+          "given": "Zhu"
+        },
+        {
+          "family": "Zhai",
+          "given": "Zhenguo"
+        },
+        {
+          "family": "Zou",
+          "given": "Bingzhang"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026022436",
+      "pmid": "42887490",
+      "url": "https://doi.org/10.1182/bloodadvances.2026022436",
+      "page": "8148-8149",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Patterns of response to eculizumab in high-risk transplant-associated thrombotic microangiopathy",
+      "authors": [
+        "Sonata Jodele",
+        "Kana Mizuno",
+        "Anthony Sabulski",
+        "Christopher E. Dandoy",
+        "Kristie N. Ramos",
+        "Tomoyuki Mizuno",
+        "Aaron Webster",
+        "Adam Lane",
+        "Stacie L. McLean",
+        "Lucy Langenberg",
+        "Nathan Luebbering",
+        "Kelly Lake",
+        "Ashely Teusink-Cross",
+        "Stella M. Davies"
+      ],
+      "authors_struct": [
+        {
+          "family": "Jodele",
+          "given": "Sonata"
+        },
+        {
+          "family": "Mizuno",
+          "given": "Kana"
+        },
+        {
+          "family": "Sabulski",
+          "given": "Anthony"
+        },
+        {
+          "family": "Dandoy",
+          "given": "Christopher E."
+        },
+        {
+          "family": "Ramos",
+          "given": "Kristie N."
+        },
+        {
+          "family": "Mizuno",
+          "given": "Tomoyuki"
+        },
+        {
+          "family": "Webster",
+          "given": "Aaron"
+        },
+        {
+          "family": "Lane",
+          "given": "Adam"
+        },
+        {
+          "family": "McLean",
+          "given": "Stacie L."
+        },
+        {
+          "family": "Langenberg",
+          "given": "Lucy"
+        },
+        {
+          "family": "Luebbering",
+          "given": "Nathan"
+        },
+        {
+          "family": "Lake",
+          "given": "Kelly"
+        },
+        {
+          "family": "Teusink-Cross",
+          "given": "Ashely"
+        },
+        {
+          "family": "Davies",
+          "given": "Stella M."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020911",
+      "pmid": "42954470",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020911",
+      "page": "8257-8268",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "Comparative survival and time toxicity outcomes of CAR-T vs bispecific antibody therapies in relapsed/refractory FL",
+      "authors": [
+        "Ajay Major",
+        "Diana Abbott",
+        "Jordan Snyder",
+        "Nausheen Ahmed",
+        "Alline Nogueira Serodio",
+        "José Caetano Villasboas-Bisneto",
+        "John Sharp",
+        "Timothy J Voorhees",
+        "Samin Houshyar",
+        "Danielle S. Wallace",
+        "Arjab Adhikari",
+        "Dilan Patel",
+        "Christopher M. Wanjiku",
+        "Charlotte B. Wagner",
+        "Allison M. Bock",
+        "Taylor R. Brooks",
+        "Haya Al Any",
+        "Mazie Tsang",
+        "Mohamed Rajab",
+        "Madiha Iqbal",
+        "Nidhi Desai",
+        "Supriya Gupta",
+        "Nicole Altomare",
+        "Reem Karmali",
+        "Daniel C. Trotier",
+        "Priyanka A. Pophali",
+        "Edd Ricker",
+        "Hua-Jay J. Cherng",
+        "Jessica A. Chicola",
+        "Pallawi Torka",
+        "Jennifer C. Keenan",
+        "Asaad Trabolsi",
+        "Jonathan H. Schatz",
+        "Arjun Gupta",
+        "Brian T. Hill"
+      ],
+      "authors_struct": [
+        {
+          "family": "Major",
+          "given": "Ajay"
+        },
+        {
+          "family": "Abbott",
+          "given": "Diana"
+        },
+        {
+          "family": "Snyder",
+          "given": "Jordan"
+        },
+        {
+          "family": "Ahmed",
+          "given": "Nausheen"
+        },
+        {
+          "family": "Serodio",
+          "given": "Alline Nogueira"
+        },
+        {
+          "family": "Villasboas-Bisneto",
+          "given": "José Caetano"
+        },
+        {
+          "family": "Sharp",
+          "given": "John"
+        },
+        {
+          "family": "Voorhees",
+          "given": "Timothy J"
+        },
+        {
+          "family": "Houshyar",
+          "given": "Samin"
+        },
+        {
+          "family": "Wallace",
+          "given": "Danielle S."
+        },
+        {
+          "family": "Adhikari",
+          "given": "Arjab"
+        },
+        {
+          "family": "Patel",
+          "given": "Dilan"
+        },
+        {
+          "family": "Wanjiku",
+          "given": "Christopher M."
+        },
+        {
+          "family": "Wagner",
+          "given": "Charlotte B."
+        },
+        {
+          "family": "Bock",
+          "given": "Allison M."
+        },
+        {
+          "family": "Brooks",
+          "given": "Taylor R."
+        },
+        {
+          "family": "Al Any",
+          "given": "Haya"
+        },
+        {
+          "family": "Tsang",
+          "given": "Mazie"
+        },
+        {
+          "family": "Rajab",
+          "given": "Mohamed"
+        },
+        {
+          "family": "Iqbal",
+          "given": "Madiha"
+        },
+        {
+          "family": "Desai",
+          "given": "Nidhi"
+        },
+        {
+          "family": "Gupta",
+          "given": "Supriya"
+        },
+        {
+          "family": "Altomare",
+          "given": "Nicole"
+        },
+        {
+          "family": "Karmali",
+          "given": "Reem"
+        },
+        {
+          "family": "Trotier",
+          "given": "Daniel C."
+        },
+        {
+          "family": "Pophali",
+          "given": "Priyanka A."
+        },
+        {
+          "family": "Ricker",
+          "given": "Edd"
+        },
+        {
+          "family": "Cherng",
+          "given": "Hua-Jay J."
+        },
+        {
+          "family": "Chicola",
+          "given": "Jessica A."
+        },
+        {
+          "family": "Torka",
+          "given": "Pallawi"
+        },
+        {
+          "family": "Keenan",
+          "given": "Jennifer C."
+        },
+        {
+          "family": "Trabolsi",
+          "given": "Asaad"
+        },
+        {
+          "family": "Schatz",
+          "given": "Jonathan H."
+        },
+        {
+          "family": "Gupta",
+          "given": "Arjun"
+        },
+        {
+          "family": "Hill",
+          "given": "Brian T."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020899",
+      "pmid": "42962270",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020899",
+      "page": "8209-8219",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Comparative Study"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "T-cell dynamics, CD8:NK ratio, and tumor survival hallmarks determine response to T-cell bispecific forimtamig in myeloma",
+      "authors": [
+        "Iryna Dekhtiarenko",
+        "Jan Attig",
+        "Iva Lelios",
+        "Stephan Schmeing",
+        "Carmen Yong",
+        "Wolfgang Jacob",
+        "Emilio Yángüez",
+        "Tamara Hüsser",
+        "Llucia Albertí Servera",
+        "Inga Clausen",
+        "Hans J. Grote",
+        "Cláudia S. Ferreira",
+        "Hans-Joachim Helms",
+        "Cristina Santini",
+        "Emilie Schindler",
+        "Sylvia Herter",
+        "Marina Bacac",
+        "Carmelo Carlo-Stella",
+        "Anna Caroline Hasselbalch",
+        "Salomon Manier",
+        "Antonio Pinto",
+        "Paolo Corradini",
+        "Cyrille Hulin",
+        "Sung-Soo Yoon",
+        "Rakesh Popat",
+        "Simon J. Harrison",
+        "Martin Weisser",
+        "Ann-Marie E. Bröske"
+      ],
+      "authors_struct": [
+        {
+          "family": "Dekhtiarenko",
+          "given": "Iryna"
+        },
+        {
+          "family": "Attig",
+          "given": "Jan"
+        },
+        {
+          "family": "Lelios",
+          "given": "Iva"
+        },
+        {
+          "family": "Schmeing",
+          "given": "Stephan"
+        },
+        {
+          "family": "Yong",
+          "given": "Carmen"
+        },
+        {
+          "family": "Jacob",
+          "given": "Wolfgang"
+        },
+        {
+          "family": "Yángüez",
+          "given": "Emilio"
+        },
+        {
+          "family": "Hüsser",
+          "given": "Tamara"
+        },
+        {
+          "family": "Servera",
+          "given": "Llucia Albertí"
+        },
+        {
+          "family": "Clausen",
+          "given": "Inga"
+        },
+        {
+          "family": "Grote",
+          "given": "Hans J."
+        },
+        {
+          "family": "Ferreira",
+          "given": "Cláudia S."
+        },
+        {
+          "family": "Helms",
+          "given": "Hans-Joachim"
+        },
+        {
+          "family": "Santini",
+          "given": "Cristina"
+        },
+        {
+          "family": "Schindler",
+          "given": "Emilie"
+        },
+        {
+          "family": "Herter",
+          "given": "Sylvia"
+        },
+        {
+          "family": "Bacac",
+          "given": "Marina"
+        },
+        {
+          "family": "Carlo-Stella",
+          "given": "Carmelo"
+        },
+        {
+          "family": "Hasselbalch",
+          "given": "Anna Caroline"
+        },
+        {
+          "family": "Manier",
+          "given": "Salomon"
+        },
+        {
+          "family": "Pinto",
+          "given": "Antonio"
+        },
+        {
+          "family": "Corradini",
+          "given": "Paolo"
+        },
+        {
+          "family": "Hulin",
+          "given": "Cyrille"
+        },
+        {
+          "family": "Yoon",
+          "given": "Sung-Soo"
+        },
+        {
+          "family": "Popat",
+          "given": "Rakesh"
+        },
+        {
+          "family": "Harrison",
+          "given": "Simon J."
+        },
+        {
+          "family": "Weisser",
+          "given": "Martin"
+        },
+        {
+          "family": "Bröske",
+          "given": "Ann-Marie E."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020503",
+      "pmid": "42747872",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020503",
+      "page": "8223-8237",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase I"
+      ],
+      "article_type": "Clinical trial",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    },
+    {
+      "title": "Forimtamig, a GPRC5D×CD3 bispecific antibody with a novel 2:1 format, in relapsed/refractory multiple myeloma",
+      "authors": [
+        "Anna Caroline Hasselbalch",
+        "Simon J. Harrison",
+        "Salomon Manier",
+        "Sung-Soo Yoon",
+        "Cyrille Hulin",
+        "Francesco Volzone",
+        "Rakesh Popat",
+        "Paolo Corradini",
+        "Cyrille Touzeau",
+        "Enrique M. Ocio",
+        "Fritz Offner",
+        "Elena Zamagni",
+        "Paula Rodríguez-Otero",
+        "Christopher Parrish",
+        "María-Victoria Mateos",
+        "Ida B. Kristensen",
+        "Rodger E. Tiedemann",
+        "Chang-Ki Min",
+        "Kihyun Kim",
+        "Wolfgang Jacob",
+        "Ann-Marie E. Bröske",
+        "Iryna Dekhtiarenko",
+        "Eva Rossmann",
+        "Georgina Meneses-Lorente",
+        "Emilie Schindler",
+        "Vu-Long Tran",
+        "Orwa Albitar",
+        "Hans-Joachim Helms",
+        "Nassim Sleimann",
+        "Natalie Dimier",
+        "Martin Weisser",
+        "Carmelo Carlo-Stella"
+      ],
+      "authors_struct": [
+        {
+          "family": "Hasselbalch",
+          "given": "Anna Caroline"
+        },
+        {
+          "family": "Harrison",
+          "given": "Simon J."
+        },
+        {
+          "family": "Manier",
+          "given": "Salomon"
+        },
+        {
+          "family": "Yoon",
+          "given": "Sung-Soo"
+        },
+        {
+          "family": "Hulin",
+          "given": "Cyrille"
+        },
+        {
+          "family": "Volzone",
+          "given": "Francesco"
+        },
+        {
+          "family": "Popat",
+          "given": "Rakesh"
+        },
+        {
+          "family": "Corradini",
+          "given": "Paolo"
+        },
+        {
+          "family": "Touzeau",
+          "given": "Cyrille"
+        },
+        {
+          "family": "Ocio",
+          "given": "Enrique M."
+        },
+        {
+          "family": "Offner",
+          "given": "Fritz"
+        },
+        {
+          "family": "Zamagni",
+          "given": "Elena"
+        },
+        {
+          "family": "Rodríguez-Otero",
+          "given": "Paula"
+        },
+        {
+          "family": "Parrish",
+          "given": "Christopher"
+        },
+        {
+          "family": "Mateos",
+          "given": "María-Victoria"
+        },
+        {
+          "family": "Kristensen",
+          "given": "Ida B."
+        },
+        {
+          "family": "Tiedemann",
+          "given": "Rodger E."
+        },
+        {
+          "family": "Min",
+          "given": "Chang-Ki"
+        },
+        {
+          "family": "Kim",
+          "given": "Kihyun"
+        },
+        {
+          "family": "Jacob",
+          "given": "Wolfgang"
+        },
+        {
+          "family": "Bröske",
+          "given": "Ann-Marie E."
+        },
+        {
+          "family": "Dekhtiarenko",
+          "given": "Iryna"
+        },
+        {
+          "family": "Rossmann",
+          "given": "Eva"
+        },
+        {
+          "family": "Meneses-Lorente",
+          "given": "Georgina"
+        },
+        {
+          "family": "Schindler",
+          "given": "Emilie"
+        },
+        {
+          "family": "Tran",
+          "given": "Vu-Long"
+        },
+        {
+          "family": "Albitar",
+          "given": "Orwa"
+        },
+        {
+          "family": "Helms",
+          "given": "Hans-Joachim"
+        },
+        {
+          "family": "Sleimann",
+          "given": "Nassim"
+        },
+        {
+          "family": "Dimier",
+          "given": "Natalie"
+        },
+        {
+          "family": "Weisser",
+          "given": "Martin"
+        },
+        {
+          "family": "Carlo-Stella",
+          "given": "Carmelo"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026020498",
+      "pmid": "42815880",
+      "url": "https://doi.org/10.1182/bloodadvances.2026020498",
+      "page": "8271-8283",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase I"
+      ],
+      "article_type": "Clinical trial",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true
+    }
+  ]
+}

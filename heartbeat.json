@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-22T05:14:35+08:00",
+  "run_at": "2026-12-22T12:03:52+08:00",
   "new_keys": [
-    "jama_network"
+    "blood_advances"
   ],
-  "status": "OK",
-  "detail": "archived 1 issue(s); data.json lists 14 issue(s)",
-  "started_at": "2026-12-22T05:11:41+08:00",
+  "status": "ERR",
+  "detail": "coverage check failed: blood_advances_v10_i24.json: 21 included article(s) have an abstract but 0 have a TL;DR (enrich step missing?) (archived 1 issue(s); data.json lists 15 issue(s))",
+  "started_at": "2026-12-22T11:57:59+08:00",
   "trigger": "schedule"
 }
