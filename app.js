@@ -28,6 +28,19 @@
   var COLLECTION_NAME = 'Journal digest';
   var STALE_HOURS = 36;
   var NO_SUMMARY = '（此篇沒有摘要）';
+  var SUMMARY_PENDING = '（中文摘要還沒產生，這一期還在更新的期間會自動補寫。可以先點標題看原文。）';
+  var SUMMARY_GIVEN_UP = '（Claude 試了幾次都沒有產生這篇的摘要，請點標題看原文。）';
+
+  /** What a card without a TL;DR says: no abstract to summarise, or a summary that is still missing. */
+  function noSummaryText(article) {
+    if (!article || !article.has_abstract) return NO_SUMMARY;
+    return article.summary_given_up ? SUMMARY_GIVEN_UP : SUMMARY_PENDING;
+  }
+
+  /** Does Enter belong to the element that has the focus? Tag name of a control reached with Tab. */
+  function keepsOwnEnter(tag) {
+    return tag === 'BUTTON' || tag === 'A' || tag === 'SUMMARY';  // SUMMARY: the Key findings heading
+  }
   var IPHONE_HINT = '若在 iPhone 上使用，請從主畫面圖示開啟本頁（Safari 分頁與主畫面 App 的儲存空間是分開的）。';
 
   /* ------------------------------------------------------------------ */
@@ -714,6 +727,8 @@
     formatCitation: formatCitation,
     biblio: biblio,
     tldrParts: tldrParts,
+    noSummaryText: noSummaryText,
+    keepsOwnEnter: keepsOwnEnter,
     swipeIntent: swipeIntent,
     collectionOptions: collectionOptions,
     SWIPE_DONE_PX: SWIPE_DONE_PX,
@@ -1158,8 +1173,8 @@
 
   var collectionPromise = null;  // shared in-flight lookup/creation
 
-  function ensureCollection() {
-    var pick = lsGet(LS_COLL_PICK);
+  /** pick: the collection chosen in 設定 when the article was saved ('' = the default one). */
+  function ensureCollection(pick) {
     if (pick === 'root') return Promise.resolve('');
     if (pick) return Promise.resolve(pick);
     var cached = lsGet(LS_COLL);
@@ -1173,6 +1188,13 @@
       throw err;
     });
     return collectionPromise;
+  }
+
+  /** Is this collection no longer in Zotero? Any other answer, or none, counts as "still there". */
+  function collectionGone(key) {
+    if (!key || key === 'root') return Promise.resolve(false);
+    return api('GET', '/users/' + encodeURIComponent(creds().uid) + '/collections/' + encodeURIComponent(key))
+      .then(function (r) { return r.status === 404; }, function () { return false; });
   }
 
   function lookupOrCreateCollection() {
@@ -1727,6 +1749,7 @@
     s.busy = true;
     s.msg = '';
     s.isError = false;
+    ctx.collPick = str(lsGet(LS_COLL_PICK));  // the folder set now, also when the write has to wait
     if (state.restoredId === ctx.id) state.restoredId = '';  // saved now: hidden like any other
     keepPending++;
     advanceFrom(ctx);
@@ -1834,7 +1857,7 @@
           return ensureNote(ctx, already);
         }
         setStatus(ctx, '寫入 Zotero 中…', false);
-        return ensureCollection().then(function (collKey) {
+        return ensureCollection(ctx.collPick).then(function (collKey) {
           var item = buildItem(ctx.article, ctx.issue, collKey);
           if (buildNoteHtml(ctx.article)) setNoteUnsure(ctx.id);  // until markKept or noteFailed
           return api('POST', '/users/' + encodeURIComponent(c.uid) + '/items', [item], tokenFor(tokKey))
@@ -1845,13 +1868,17 @@
               var pr = parseWriteResponse(r.json || r.text);
               if (!pr.ok) {
                 setPendingNote(ctx.id, null);  // refused: nothing stored
-                lsDel(LS_COLL);  // a stale cached collection is the usual per-object failure
-                if (lsGet(LS_COLL_PICK) && lsGet(LS_COLL_PICK) !== 'root') {
-                  lsDel(LS_COLL_PICK);  // the chosen collection may be gone: back to the default
-                  pr.message = '所選的 Zotero 資料夾可能已刪除，已改回「' + COLLECTION_NAME + '」，請再按一次。' + str(pr.message);
-                }
                 ssDel(tokKey);
-                throw new ApiError('object', pr.code, pr.message);
+                if (!ctx.collPick) lsDel(LS_COLL);  // a stale cached default: looked up again next time
+                // Only a chosen folder that is really gone is given up. Any other refusal leaves the
+                // setting as it is, and the card shows Zotero's own message.
+                return collectionGone(ctx.collPick).then(function (gone) {
+                  if (gone) {
+                    if (lsGet(LS_COLL_PICK) === ctx.collPick) lsDel(LS_COLL_PICK);
+                    pr.message = '所選的 Zotero 資料夾已不在 Zotero 中，這篇尚未存入。設定已改回「' + COLLECTION_NAME + '」，請再按一次，或先到設定另選資料夾。' + str(pr.message);
+                  }
+                  throw new ApiError('object', pr.code, pr.message);
+                });
               }
               ssDel(tokKey);
               sessionKept[ctx.id] = Date.now();  // its save time until the kept list shows dateAdded
@@ -2271,7 +2298,7 @@
       tb.appendChild(tp);
       body.appendChild(tb);
     } else {
-      body.appendChild(el('p', 'nosummary', NO_SUMMARY));
+      body.appendChild(el('p', 'nosummary', noSummaryText(article)));
     }
 
     var findings = (article.key_findings || []).map(str).filter(Boolean);
@@ -2620,8 +2647,9 @@
       if (e.key === 'ArrowRight') { goTo(currentIndex() + 1, true); e.preventDefault(); }
       else if (e.key === 'ArrowLeft') { goTo(currentIndex() - 1, true); e.preventDefault(); }
       else if (e.key === 'ArrowUp' || e.key === 'Enter') {
-        // A button or link reached with Tab (it shows the focus ring) keeps its own Enter.
-        if (e.key === 'Enter' && (t === 'BUTTON' || t === 'A') && focusRing(e.target)) return;
+        // A button, a link or the Key findings heading reached with Tab (it shows the focus ring)
+        // keeps its own Enter.
+        if (e.key === 'Enter' && keepsOwnEnter(t) && focusRing(e.target)) return;
         e.preventDefault();
         if (e.repeat) return;  // a key held down does not run through the list
         var c = state.cards[currentIndex()];
