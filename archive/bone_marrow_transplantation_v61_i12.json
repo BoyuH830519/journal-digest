@@ -1,0 +1,1215 @@
+{
+  "key": "bone_marrow_transplantation",
+  "journal": "Bone Marrow Transplantation",
+  "issn": "0268-3369",
+  "volume": "61",
+  "issue": "12",
+  "issue_year": "2026",
+  "archived_at": "2026-12-24T03:15:55+08:00",
+  "articles": [
+    {
+      "title": "Allogeneic hematopoietic cell transplantation for myelodysplastic syndrome in young adults: A retrospective study on behalf of the EBMT Chronic Malignancies Working Party.",
+      "authors": [
+        "AM Jimenez Jimenez",
+        "DJ Eikema",
+        "L Koster",
+        "J Tuffnell",
+        "A Kulagin",
+        "J Vydra",
+        "N Kröger",
+        "K Halahleh",
+        "E Parovichnikova",
+        "H Huang",
+        "V Potter",
+        "T Gedde-Dahl",
+        "P Reményi",
+        "J Passweg",
+        "M Koc",
+        "B Carpenter",
+        "W Rabitsch",
+        "R Cerretti",
+        "F Onida",
+        "C Gurnari",
+        "C Scheid",
+        "J Drozd-Sokolowska",
+        "K Raj",
+        "M Robin",
+        "DP McLornan",
+        "Chronic Malignancies Working Party of the EBMT"
+      ],
+      "authors_struct": [
+        {
+          "family": "Jimenez Jimenez",
+          "given": "Antonio Martin"
+        },
+        {
+          "family": "Eikema",
+          "given": "Diderik-Jan"
+        },
+        {
+          "family": "Koster",
+          "given": "Linda"
+        },
+        {
+          "family": "Tuffnell",
+          "given": "Joe"
+        },
+        {
+          "family": "Kulagin",
+          "given": "Alexander"
+        },
+        {
+          "family": "Vydra",
+          "given": "Jan"
+        },
+        {
+          "family": "Kröger",
+          "given": "Nicolaus"
+        },
+        {
+          "family": "Halahleh",
+          "given": "Khaled"
+        },
+        {
+          "family": "Parovichnikova",
+          "given": "Elena"
+        },
+        {
+          "family": "Huang",
+          "given": "He"
+        },
+        {
+          "family": "Potter",
+          "given": "Victoria"
+        },
+        {
+          "family": "Gedde-Dahl",
+          "given": "Tobias"
+        },
+        {
+          "family": "Reményi",
+          "given": "Péter"
+        },
+        {
+          "family": "Passweg",
+          "given": "Jakob"
+        },
+        {
+          "family": "Koc",
+          "given": "Mariya"
+        },
+        {
+          "family": "Carpenter",
+          "given": "Ben"
+        },
+        {
+          "family": "Rabitsch",
+          "given": "Werner"
+        },
+        {
+          "family": "Cerretti",
+          "given": "Raffaella"
+        },
+        {
+          "family": "Onida",
+          "given": "Francesco"
+        },
+        {
+          "family": "Gurnari",
+          "given": "Carmelo"
+        },
+        {
+          "family": "Scheid",
+          "given": "Christof"
+        },
+        {
+          "family": "Drozd-Sokolowska",
+          "given": "Joanna"
+        },
+        {
+          "family": "Raj",
+          "given": "Kavita"
+        },
+        {
+          "family": "Robin",
+          "given": "Marie"
+        },
+        {
+          "family": "McLornan",
+          "given": "Donal P"
+        },
+        {
+          "name": "Chronic Malignancies Working Party of the EBMT"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03036-3",
+      "pmid": "42816563",
+      "url": "https://doi.org/10.1038/s41409-026-03036-3",
+      "page": "1651-1658",
+      "published": "2026-09-30",
+      "date": "2026-09-30",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true,
+      "summary_tries": 1
+    },
+    {
+      "title": "Decentralized CAR-T production: clinical, economic, and regulatory perspectives. Worldwide Network for Blood & Marrow Transplantation (WBMT) special article.",
+      "authors": [
+        "A Nasiri",
+        "R El Fakih",
+        "C Chabannon",
+        "L Garderet",
+        "J Kuball",
+        "A Bazarbachi",
+        "A Sureda",
+        "M De Lima",
+        "MB Abid",
+        "F Syed",
+        "IN Muhsen",
+        "D Weisdorf",
+        "HT Greinix",
+        "A Ossami Saidy",
+        "M Alhomoud",
+        "A Albabtain",
+        "H Baldomero",
+        "S Hashmi",
+        "L Thurner",
+        "N Worel",
+        "A Seber",
+        "S Galeano",
+        "U Gergis",
+        "R Iftikhar",
+        "Y Kodera",
+        "M Pasquini",
+        "Y Atsuta",
+        "SO Ahmed",
+        "D Rondelli",
+        "M Mohty",
+        "JA Snowden",
+        "I Yakoub Agha",
+        "M Kharfan-Dabaja",
+        "D Niederwieser",
+        "M Koh",
+        "M Aljurf"
+      ],
+      "authors_struct": [
+        {
+          "family": "Nasiri",
+          "given": "Abdulrahman"
+        },
+        {
+          "family": "El Fakih",
+          "given": "Riad"
+        },
+        {
+          "family": "Chabannon",
+          "given": "Christian"
+        },
+        {
+          "family": "Garderet",
+          "given": "Laurent"
+        },
+        {
+          "family": "Kuball",
+          "given": "Jurgen"
+        },
+        {
+          "family": "Bazarbachi",
+          "given": "Ali"
+        },
+        {
+          "family": "Sureda",
+          "given": "Anna"
+        },
+        {
+          "family": "De Lima",
+          "given": "Marcos"
+        },
+        {
+          "family": "Abid",
+          "given": "Muhammad Bilal"
+        },
+        {
+          "family": "Syed",
+          "given": "Farhatullah"
+        },
+        {
+          "family": "Muhsen",
+          "given": "Ibrahim N"
+        },
+        {
+          "family": "Weisdorf",
+          "given": "Daniel"
+        },
+        {
+          "family": "Greinix",
+          "given": "Hildegard T"
+        },
+        {
+          "family": "Ossami Saidy",
+          "given": "Anna"
+        },
+        {
+          "family": "Alhomoud",
+          "given": "Mohammad"
+        },
+        {
+          "family": "Albabtain",
+          "given": "Abdulwahab"
+        },
+        {
+          "family": "Baldomero",
+          "given": "Helen"
+        },
+        {
+          "family": "Hashmi",
+          "given": "Shahrukh"
+        },
+        {
+          "family": "Thurner",
+          "given": "Lorenz"
+        },
+        {
+          "family": "Worel",
+          "given": "Nina"
+        },
+        {
+          "family": "Seber",
+          "given": "Adrian"
+        },
+        {
+          "family": "Galeano",
+          "given": "Sebastian"
+        },
+        {
+          "family": "Gergis",
+          "given": "Usama"
+        },
+        {
+          "family": "Iftikhar",
+          "given": "Raheel"
+        },
+        {
+          "family": "Kodera",
+          "given": "Yoshihisa"
+        },
+        {
+          "family": "Pasquini",
+          "given": "Marcelo"
+        },
+        {
+          "family": "Atsuta",
+          "given": "Yoshiko"
+        },
+        {
+          "family": "Ahmed",
+          "given": "Syed Osman"
+        },
+        {
+          "family": "Rondelli",
+          "given": "Damiano"
+        },
+        {
+          "family": "Mohty",
+          "given": "Mohamad"
+        },
+        {
+          "family": "Snowden",
+          "given": "John A"
+        },
+        {
+          "family": "Yakoub Agha",
+          "given": "Ibrahim"
+        },
+        {
+          "family": "Kharfan-Dabaja",
+          "given": "Mohamed"
+        },
+        {
+          "family": "Niederwieser",
+          "given": "Dietger"
+        },
+        {
+          "family": "Koh",
+          "given": "Mickey"
+        },
+        {
+          "family": "Aljurf",
+          "given": "Mahmoud"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03044-3",
+      "pmid": "42786225",
+      "url": "https://doi.org/10.1038/s41409-026-03044-3",
+      "page": "1589-1598",
+      "published": "2026-09-24",
+      "date": "2026-09-24",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "article_type": "Review / Guideline",
+      "tldr": "WBMT 的 review 整理各地 decentralized point-of-care（POC）CAR-T 製造經驗：製程可由數週縮短至最快 6-8 天；早期臨床研究報告安全性與療效和商業化產品相當，且成本大幅降低，部分模式目標生產費用約 USD 40,000／每次治療（不含設施建置與維護）。作者認為 POC 製造是擴大病人可近性的有潛力替代方案。",
+      "tags": [
+        "CAR-T therapy",
+        "Point-of-care manufacturing",
+        "Health economics",
+        "Regulatory pathways",
+        "WBMT"
+      ],
+      "key_findings": [
+        "作者指出 centralized manufacturing 的限制包括生產成本、物流複雜、vein-to-vein time 長、全球可近性有限，以及阻礙製程創新快速落地的法規架構。",
+        "North America、Europe、Asia 及其他地區的計畫經驗顯示，製造創新可將生產時間由數週縮短至最快 6-8 天。",
+        "早期臨床研究報告 POC CAR-T 的安全性與療效和商業化產品相當，成本大幅降低；部分模式以每次治療生產費用約 USD 40,000 為目標，此數字不含生產設施的建置與維護。",
+        "文中檢視支持性政策與法規路徑（含 hospital exemption 模式），以及製程異質性、quality assurance 與人力培育等執行挑戰。",
+        "作者認為 allogeneic CAR-T 平台、artificial intelligence 驅動的製造及 in vivo gene editing 等新興技術，可能促進全球可近性的普及。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "GVHD prophylaxis and incidence in contemporary alloHSCT: a large real-world GETH/TC analysis.",
+      "authors": [
+        "C Martínez",
+        "L Bento",
+        "MQ Salas",
+        "J Montoro",
+        "J Sanz",
+        "L López Corral",
+        "E Pérez López",
+        "MJ Pascual",
+        "I García-Cadenas",
+        "M Suarez-Lledó",
+        "A Bermúdez",
+        "F Peña",
+        "C Carretero",
+        "MJ Jiménez Lorenzo",
+        "PA González-Sierra",
+        "A Sampol",
+        "I Heras",
+        "T Zudaire",
+        "S Filaferro",
+        "Á Cedillo",
+        "P Balsalobre",
+        "C Solano",
+        "M Jurado"
+      ],
+      "authors_struct": [
+        {
+          "family": "Martínez",
+          "given": "Carmen"
+        },
+        {
+          "family": "Bento",
+          "given": "Leyre"
+        },
+        {
+          "family": "Salas",
+          "given": "María Queralt"
+        },
+        {
+          "family": "Montoro",
+          "given": "Juan"
+        },
+        {
+          "family": "Sanz",
+          "given": "Jaime"
+        },
+        {
+          "family": "López Corral",
+          "given": "Lucia"
+        },
+        {
+          "family": "Pérez López",
+          "given": "Estefanía"
+        },
+        {
+          "family": "Pascual",
+          "given": "María Jesús"
+        },
+        {
+          "family": "García-Cadenas",
+          "given": "Irene"
+        },
+        {
+          "family": "Suarez-Lledó",
+          "given": "María"
+        },
+        {
+          "family": "Bermúdez",
+          "given": "Arancha"
+        },
+        {
+          "family": "Peña",
+          "given": "Felipe"
+        },
+        {
+          "family": "Carretero",
+          "given": "Carlos"
+        },
+        {
+          "family": "Jiménez Lorenzo",
+          "given": "María-José"
+        },
+        {
+          "family": "González-Sierra",
+          "given": "Pedro Antonio"
+        },
+        {
+          "family": "Sampol",
+          "given": "Antonia"
+        },
+        {
+          "family": "Heras",
+          "given": "Inmaculada"
+        },
+        {
+          "family": "Zudaire",
+          "given": "Teresa"
+        },
+        {
+          "family": "Filaferro",
+          "given": "Silvia"
+        },
+        {
+          "family": "Cedillo",
+          "given": "Ángel"
+        },
+        {
+          "family": "Balsalobre",
+          "given": "Pascual"
+        },
+        {
+          "family": "Solano",
+          "given": "Carlos"
+        },
+        {
+          "family": "Jurado",
+          "given": "Manuel"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03035-4",
+      "pmid": "42754641",
+      "url": "https://doi.org/10.1038/s41409-026-03035-4",
+      "page": "1639-1650",
+      "published": "2026-09-17",
+      "date": "2026-09-17",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": true,
+      "summary_tries": 1
+    },
+    {
+      "title": "GVHD prophylaxis with PTCy, ATG, PTCy+ATG, or no in vivo T-cell depletion in RIC matched-donor PBSC transplantation for AML and MDS.",
+      "authors": [
+        "T Coman",
+        "S Morisset",
+        "R Devillier",
+        "M D'Aveni",
+        "F Baron",
+        "JO Bay",
+        "J El-Cheikh",
+        "K Bilger",
+        "CE Bulabois",
+        "C Castilla-Llorente",
+        "P Ceballos",
+        "Y Chalandon",
+        "S Chantepie",
+        "M Joris",
+        "P Chevallier",
+        "M Alani",
+        "J Cornillon",
+        "E Daguindeau",
+        "E Forcade",
+        "C Mokeddem",
+        "G Guillerm",
+        "H Labussiere",
+        "P Lewalle",
+        "M Loschi",
+        "J Maertens",
+        "F Malard",
+        "JV Malfuson",
+        "N Maillard",
+        "JB Mear",
+        "S Nguyen-Quoc",
+        "C Pivert",
+        "X Poire",
+        "MT Rubio",
+        "F Suarez",
+        "P Turlure",
+        "A Villate",
+        "I Yakoub-Agha",
+        "N Raus",
+        "M Robin",
+        "A Huynh",
+        "M Michallet"
+      ],
+      "authors_struct": [
+        {
+          "family": "Coman",
+          "given": "Tereza"
+        },
+        {
+          "family": "Morisset",
+          "given": "Stéphane"
+        },
+        {
+          "family": "Devillier",
+          "given": "Raynier"
+        },
+        {
+          "family": "D'Aveni",
+          "given": "Maud"
+        },
+        {
+          "family": "Baron",
+          "given": "Frederic"
+        },
+        {
+          "family": "Bay",
+          "given": "Jacques Olivier"
+        },
+        {
+          "family": "El-Cheikh",
+          "given": "Jean"
+        },
+        {
+          "family": "Bilger",
+          "given": "Karine"
+        },
+        {
+          "family": "Bulabois",
+          "given": "Claude-Eric"
+        },
+        {
+          "family": "Castilla-Llorente",
+          "given": "Cristina"
+        },
+        {
+          "family": "Ceballos",
+          "given": "Patrice"
+        },
+        {
+          "family": "Chalandon",
+          "given": "Yves"
+        },
+        {
+          "family": "Chantepie",
+          "given": "Sylvain"
+        },
+        {
+          "family": "Joris",
+          "given": "Magalie"
+        },
+        {
+          "family": "Chevallier",
+          "given": "Patrice"
+        },
+        {
+          "family": "Alani",
+          "given": "Mustafa"
+        },
+        {
+          "family": "Cornillon",
+          "given": "Jerôme"
+        },
+        {
+          "family": "Daguindeau",
+          "given": "Etienne"
+        },
+        {
+          "family": "Forcade",
+          "given": "Edouard"
+        },
+        {
+          "family": "Mokeddem",
+          "given": "Chama"
+        },
+        {
+          "family": "Guillerm",
+          "given": "Gaelle"
+        },
+        {
+          "family": "Labussiere",
+          "given": "Hélène"
+        },
+        {
+          "family": "Lewalle",
+          "given": "Philippe"
+        },
+        {
+          "family": "Loschi",
+          "given": "Mikael"
+        },
+        {
+          "family": "Maertens",
+          "given": "Johan"
+        },
+        {
+          "family": "Malard",
+          "given": "Florent"
+        },
+        {
+          "family": "Malfuson",
+          "given": "Jean-Valère"
+        },
+        {
+          "family": "Maillard",
+          "given": "Natacha"
+        },
+        {
+          "family": "Mear",
+          "given": "Jean Baptiste"
+        },
+        {
+          "family": "Nguyen-Quoc",
+          "given": "Stéphanie"
+        },
+        {
+          "family": "Pivert",
+          "given": "Cécile"
+        },
+        {
+          "family": "Poire",
+          "given": "Xavier"
+        },
+        {
+          "family": "Rubio",
+          "given": "Marie-Thérèse"
+        },
+        {
+          "family": "Suarez",
+          "given": "Felipe"
+        },
+        {
+          "family": "Turlure",
+          "given": "Pascal"
+        },
+        {
+          "family": "Villate",
+          "given": "Alban"
+        },
+        {
+          "family": "Yakoub-Agha",
+          "given": "Ibrahim"
+        },
+        {
+          "family": "Raus",
+          "given": "Nicole"
+        },
+        {
+          "family": "Robin",
+          "given": "Marie"
+        },
+        {
+          "family": "Huynh",
+          "given": "Anne"
+        },
+        {
+          "family": "Michallet",
+          "given": "Mauricette"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03033-6",
+      "pmid": "42732012",
+      "url": "https://doi.org/10.1038/s41409-026-03033-6",
+      "page": "1629-1638",
+      "published": "2026-09-12",
+      "date": "2026-09-12",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Observational study",
+      "tldr": "French-Belgian-Swiss registry 回溯性分析 3624 位接受 RIC、MRD/MUD PBSC allo-HCT 的 AML/MDS 成人。Multivariable 分析中，PTCy 組 grade III-IV aGVHD 顯著低於 ATG 組（HR 0.44，p = 0.026）。作者認為資料支持 PTCy 可作為 ATG 的有效替代方案。",
+      "tags": [
+        "GVHD prophylaxis",
+        "PTCy",
+        "ATG",
+        "RIC allo-HCT",
+        "AML/MDS"
+      ],
+      "key_findings": [
+        "納入 2014 至 2022 年首次 allo-HCT 的病人：ATG±immunosuppression 組 3 286 位、無 in vivo T-cell depletion 的 NONE 組 213 位、PTCy±immunosuppression 組 97 位、PTCy+ATG±immunosuppression 組 28 位。",
+        "Multivariable competing-risk models 顯示，PTCy 組相較 ATG 組的 grade III-IV aGVHD 風險顯著較低（HR 0.44，p = 0.026）。",
+        "PTCy 組與 ATG 組的 extensive cGVHD 發生率均低於 NONE 組，且未見影響 NRM 或 relapse 風險。",
+        "中位追蹤 16.6 個月，1-year OS 69.92%、PFS 62.46%、GRFS 48.39%；作者指出此結果不因 donor type 或 GVHD prophylaxis 組別而異。",
+        "作者結論：這批大型、同質性高的 registry 資料支持 PTCy 用於 AML/MDS 的 RIC MRD/MUD allo-HCT，並可在進行中的 randomized trials 結果成熟前作為 benchmark。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Comparison of GvHD prophylaxis regimens based on in vivo T-cell depletion (ATG vs. alemtuzumab) in patients with AML undergoing allo-HCT from unrelated donors with intermediate transplant conditioning intensity protocols: a registry study on behalf of the EBMT acute leukemia working party.",
+      "authors": [
+        "J Duque-Afonso",
+        "J Finke",
+        "AT Ferhat",
+        "JE Galimard",
+        "F Kinsella",
+        "D Richardson",
+        "F Stölzel",
+        "E Tholouli",
+        "C Besley",
+        "M Eder",
+        "E Nicholson",
+        "R Zeiser",
+        "A Bloor",
+        "C Crawley",
+        "K Clesham",
+        "J Byrne",
+        "P Medd",
+        "E Sala",
+        "C Pabst",
+        "J Vydra",
+        "EM Wagner-Drouet",
+        "A Gadisseur",
+        "A Spyridonidis",
+        "E Brissot",
+        "A Nagler",
+        "M Mohty",
+        "F Ciceri"
+      ],
+      "authors_struct": [
+        {
+          "family": "Duque-Afonso",
+          "given": "Jesús"
+        },
+        {
+          "family": "Finke",
+          "given": "Jürgen"
+        },
+        {
+          "family": "Ferhat",
+          "given": "Allain-Thibeault"
+        },
+        {
+          "family": "Galimard",
+          "given": "Jacques-Emmanuel"
+        },
+        {
+          "family": "Kinsella",
+          "given": "Francesca"
+        },
+        {
+          "family": "Richardson",
+          "given": "Deborah"
+        },
+        {
+          "family": "Stölzel",
+          "given": "Friedrich"
+        },
+        {
+          "family": "Tholouli",
+          "given": "Eleni"
+        },
+        {
+          "family": "Besley",
+          "given": "Caroline"
+        },
+        {
+          "family": "Eder",
+          "given": "Matthias"
+        },
+        {
+          "family": "Nicholson",
+          "given": "Emma"
+        },
+        {
+          "family": "Zeiser",
+          "given": "Robert"
+        },
+        {
+          "family": "Bloor",
+          "given": "Adrian"
+        },
+        {
+          "family": "Crawley",
+          "given": "Charles"
+        },
+        {
+          "family": "Clesham",
+          "given": "Katherine"
+        },
+        {
+          "family": "Byrne",
+          "given": "Jennifer"
+        },
+        {
+          "family": "Medd",
+          "given": "Patrick"
+        },
+        {
+          "family": "Sala",
+          "given": "Elisa"
+        },
+        {
+          "family": "Pabst",
+          "given": "Caroline"
+        },
+        {
+          "family": "Vydra",
+          "given": "Jan"
+        },
+        {
+          "family": "Wagner-Drouet",
+          "given": "Eva Maria"
+        },
+        {
+          "family": "Gadisseur",
+          "given": "Alain"
+        },
+        {
+          "family": "Spyridonidis",
+          "given": "Alexandros"
+        },
+        {
+          "family": "Brissot",
+          "given": "Eolia"
+        },
+        {
+          "family": "Nagler",
+          "given": "Arnon"
+        },
+        {
+          "family": "Mohty",
+          "given": "Mohamad"
+        },
+        {
+          "family": "Ciceri",
+          "given": "Fabio"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03016-7",
+      "pmid": "42722785",
+      "url": "https://doi.org/10.1038/s41409-026-03016-7",
+      "page": "1620-1628",
+      "published": "2026-09-10",
+      "date": "2026-09-10",
+      "publication_types": [
+        "Journal Article",
+        "Comparative Study"
+      ],
+      "article_type": "Observational study",
+      "tldr": "EBMT registry study：1545 位 AML（CR1/CR2）成人接受 unrelated-donor allo-HCT 合併 intermediate-intensity conditioning。3 年 OS 為 ATG 組 58.3%、alemtuzumab 組 50.4%（p = 0.03），relapse 也以 ATG 組較低。作者認為 ATG 是此情境下有效的 GvHD prophylaxis 選項。",
+      "tags": [
+        "AML",
+        "allo-HCT",
+        "GvHD prophylaxis",
+        "ATG vs alemtuzumab",
+        "EBMT registry"
+      ],
+      "key_findings": [
+        "納入 1545 位（ATG 組 710 位、alemtuzumab 組 835 位）；ATG 組年齡稍大、comorbidity score 較高，其餘組間特徵相近。",
+        "3 年 LFS：ATG 組 52.1%、alemtuzumab 組 45.7%（p = 0.014）；3 年 OS 亦以 ATG 組較佳（ATG 組 58.3%、alemtuzumab 組 50.4%，p = 0.03）。",
+        "Relapse incidence：ATG 組 21.9%、alemtuzumab 組 28.1%（p = 0.006）；NRM 未見顯著差異（ATG 組 26%、alemtuzumab 組 26.3%，p = 0.46）。",
+        "ATG 組 acute GvHD 發生率較高，chronic GvHD 則未見顯著差異。",
+        "作者結論：對 CR 中接受 intermediate-intensity conditioning 的 AML 病人，相較 alemtuzumab，ATG 雖增加 acute GvHD，仍改善長期存活並降低 relapse risk。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Characterisation of TP53 mutational features and outcomes of acute myeloid leukaemia after allogeneic haematopoietic cell transplantation.",
+      "authors": [
+        "M Reuss",
+        "T Meyer",
+        "F Ingelfinger",
+        "R Hoefflin",
+        "MM Jovein",
+        "H Baniadam",
+        "D Pfeifer",
+        "J Duyster",
+        "J Duque-Afonso",
+        "K Maas-Bauer",
+        "R Wäsch",
+        "A Zebisch",
+        "A Heine",
+        "T Holderried",
+        "J Finke",
+        "C Wehr",
+        "R Zeiser",
+        "T Wertheimer"
+      ],
+      "authors_struct": [
+        {
+          "family": "Reuss",
+          "given": "Martina"
+        },
+        {
+          "family": "Meyer",
+          "given": "Thomas"
+        },
+        {
+          "family": "Ingelfinger",
+          "given": "Florian"
+        },
+        {
+          "family": "Hoefflin",
+          "given": "Rouven"
+        },
+        {
+          "family": "Jovein",
+          "given": "Miriam Mozaffari"
+        },
+        {
+          "family": "Baniadam",
+          "given": "Hosna"
+        },
+        {
+          "family": "Pfeifer",
+          "given": "Dietmar"
+        },
+        {
+          "family": "Duyster",
+          "given": "Justus"
+        },
+        {
+          "family": "Duque-Afonso",
+          "given": "Jesus"
+        },
+        {
+          "family": "Maas-Bauer",
+          "given": "Kristina"
+        },
+        {
+          "family": "Wäsch",
+          "given": "Ralph"
+        },
+        {
+          "family": "Zebisch",
+          "given": "Armin"
+        },
+        {
+          "family": "Heine",
+          "given": "Annkristin"
+        },
+        {
+          "family": "Holderried",
+          "given": "Tobias"
+        },
+        {
+          "family": "Finke",
+          "given": "Jürgen"
+        },
+        {
+          "family": "Wehr",
+          "given": "Claudia"
+        },
+        {
+          "family": "Zeiser",
+          "given": "Robert"
+        },
+        {
+          "family": "Wertheimer",
+          "given": "Tobias"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03029-2",
+      "pmid": "42697934",
+      "url": "https://doi.org/10.1038/s41409-026-03029-2",
+      "page": "1609-1619",
+      "published": "2026-09-04",
+      "date": "2026-09-04",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Observational study",
+      "tldr": "單中心 retrospective 分析，61 位接受首次 allo-HCT 的 TP53-altered AML 對照 636 位 TP53-wild-type。5-year OS 在 TP53-altered 組 18%、wild-type 組 50%（p < 0.001）。作者結論：TP53 alteration 是 allo-HCT 後最強的獨立不良預後因子，其分子異質性可能有助於試驗分層及移植後標靶介入。",
+      "tags": [
+        "TP53-altered AML",
+        "allo-HCT",
+        "Relapse",
+        "Prognostic factors",
+        "Molecular heterogeneity"
+      ],
+      "key_findings": [
+        "Medical Center Freiburg（2007-2025）連續病人：median OS 在 TP53-altered 組 379 天、TP53-wild-type 組 1694 天（p < 0.001）。",
+        "OS 較差主要由 relapse 增加驅動：5-year cumulative incidence of relapse 在 TP53-altered 組 55%、wild-type 組 33%（p < 0.001）；NRM 在 TP53-altered 組 28.5%、wild-type 組 23%，未見顯著差異（p = 0.426）。",
+        "Multivariable Cox analysis 中，TP53 alteration 是預測 OS 較差的最強獨立因子（HR 2.54，95% CI 1.77-3.64；p < 0.001），校正 cytogenetic risk 及 refined Disease Risk Index 後關聯仍存在。",
+        "Exploratory hierarchical clustering（另加入第二中心 7 位病人）分出兩群：del(17p)-enriched cluster（n = 12）median OS 5.7 個月，TP53 point mutation-enriched cluster（n = 56）median OS 15.1 個月。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Allogeneic stem cell transplantation with post-transplantation cyclophosphamide in patients with acute myeloid leukemia achieving first complete remission after one versus two inductions: a study from the ALWP/EBMT.",
+      "authors": [
+        "A Nagler",
+        "R Swoboda",
+        "AT Ferhat",
+        "D Blaise",
+        "J Versluis",
+        "G Van Gorkom",
+        "M Itala-Remes",
+        "M Colorado Araujo",
+        "H Labussiere-Wallet",
+        "I Yakoub-Agha",
+        "R Peffault de Latour",
+        "T Gedde-Dahl",
+        "MWH Roeven",
+        "E Forcade",
+        "M Carré",
+        "P Chevallier",
+        "D Desmier",
+        "M Musso",
+        "J Sanz",
+        "E Brissot",
+        "A Bazarbachi",
+        "M Mohty",
+        "F Ciceri"
+      ],
+      "authors_struct": [
+        {
+          "family": "Nagler",
+          "given": "Arnon"
+        },
+        {
+          "family": "Swoboda",
+          "given": "Ryszard"
+        },
+        {
+          "family": "Ferhat",
+          "given": "Allain Thibeault"
+        },
+        {
+          "family": "Blaise",
+          "given": "Didier"
+        },
+        {
+          "family": "Versluis",
+          "given": "Jurjen"
+        },
+        {
+          "family": "Van Gorkom",
+          "given": "Gwendolyn"
+        },
+        {
+          "family": "Itala-Remes",
+          "given": "Maija"
+        },
+        {
+          "family": "Colorado Araujo",
+          "given": "Mercedes"
+        },
+        {
+          "family": "Labussiere-Wallet",
+          "given": "Helene"
+        },
+        {
+          "family": "Yakoub-Agha",
+          "given": "Ibrahim"
+        },
+        {
+          "family": "Peffault de Latour",
+          "given": "Regis"
+        },
+        {
+          "family": "Gedde-Dahl",
+          "given": "Tobias"
+        },
+        {
+          "family": "Roeven",
+          "given": "Mieke W H"
+        },
+        {
+          "family": "Forcade",
+          "given": "Edouard"
+        },
+        {
+          "family": "Carré",
+          "given": "Martin"
+        },
+        {
+          "family": "Chevallier",
+          "given": "Patrice"
+        },
+        {
+          "family": "Desmier",
+          "given": "Deborah"
+        },
+        {
+          "family": "Musso",
+          "given": "Maurizio"
+        },
+        {
+          "family": "Sanz",
+          "given": "Jaime"
+        },
+        {
+          "family": "Brissot",
+          "given": "Eolia"
+        },
+        {
+          "family": "Bazarbachi",
+          "given": "Ali"
+        },
+        {
+          "family": "Mohty",
+          "given": "Mohamad"
+        },
+        {
+          "family": "Ciceri",
+          "given": "Fabio"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03012-x",
+      "pmid": "42686993",
+      "url": "https://doi.org/10.1038/s41409-026-03012-x",
+      "page": "1599-1608",
+      "published": "2026-09-02",
+      "date": "2026-09-02",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Observational study",
+      "tldr": "Retrospective ALWP/EBMT 分析：677 位以 PTCy 預防 GVHD、於 CR1 接受 alloHSCT 的 adult AML 病人，兩次 induction 組相較一次組，2-year relapse 較高（兩次組 27%、一次組 19.3%；HR 1.75，p = 0.003），但 OS、LFS、GRFS、NRM 無顯著差異。作者結論：兩組 outcomes 大致相似，惟兩次組 relapse 較高。",
+      "tags": [
+        "AML",
+        "alloHSCT",
+        "PTCy",
+        "Induction courses",
+        "EBMT"
+      ],
+      "key_findings": [
+        "納入 2012 至 2022 年 677 位 adult AML 病人，一次 induction 達 CR1 組 518 位、兩次組 159 位；兩組 baseline characteristics、donor type、conditioning intensity、graft source、engraftment、acute 與 chronic GVHD 發生率相近。",
+        "2-year cumulative incidence of relapse：兩次 induction 組 27%、一次組 19.3%（HR 1.75，p = 0.003）。",
+        "2-year OS（兩次組 62.8%、一次組 69%）與 LFS（兩次組 61.1%、一次組 65%）未見顯著差異。",
+        "2-year GRFS（兩次組 46.3%、一次組 50.4%）與 NRM（兩次組 11.9%、一次組 15.7%）亦未見顯著差異。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "PTCy-based GVHD prophylaxis helps navigate donor selection in secondary AML undergoing alternative donor transplantation.",
+      "authors": [
+        "P Jain"
+      ],
+      "authors_struct": [
+        {
+          "family": "Jain",
+          "given": "Punit"
+        }
+      ],
+      "doi": "10.1038/s41409-026-03023-8",
+      "pmid": "42642652",
+      "url": "https://doi.org/10.1038/s41409-026-03023-8",
+      "page": "1587-1588",
+      "published": "2026-08-25",
+      "date": "2026-08-25",
+      "publication_types": [
+        "Editorial"
+      ],
+      "article_type": "Letter / Commentary",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    }
+  ]
+}

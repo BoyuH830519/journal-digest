@@ -199,17 +199,33 @@
         }
       ],
       "doi": "10.1056/nejmoa2612603",
-      "pmid": "",
+      "pmid": "43198042",
       "url": "https://doi.org/10.1056/nejmoa2612603",
       "page": "2424-2435",
       "published": "2026-12-17",
       "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
+      "publication_types": [
+        "Journal Article",
+        "Clinical Trial, Phase II",
+        "Clinical Trial, Phase I",
+        "Multicenter Study"
+      ],
+      "article_type": "Clinical trial",
+      "tldr": "Open-label、multicohort phase 1-2 study 評估 sevabertinib 20 mg twice daily 用於 advanced／metastatic HER2-mutant NSCLC。Previously untreated 的 cohort F（73 位）經 BICR 評估 objective response 為 75%（95% CI 64–85），median PFS 13.5 個月。作者結論：在此族群具 antitumor activity。",
+      "tags": [
+        "HER2-mutant NSCLC",
+        "Sevabertinib",
+        "Acquired resistance",
+        "ctDNA",
+        "Brain metastases"
+      ],
+      "key_findings": [
+        "Cohort F（73 位，median follow-up 17.4 個月）：median DoR 15.1 個月（95% CI 9.1 至無法估計），median PFS 13.5 個月（95% CI 10.0 至無法估計）；其中 69 位具 HER2 tyrosine kinase domain mutation 且 nonsquamous histology 者，median PFS 16.4 個月（95% CI 10.0 至無法估計）。",
+        "Cohort G（31 位 previously treated、有 active brain metastases 的病人，94% 曾接受 systemic anticancer therapy，median follow-up 13.2 個月）：intracranial response 26%（95% CI 12–45），median DoR 6.9 個月（95% CI 2.9–10.4），median PFS 4.0 個月（95% CI 2.7–5.6）。",
+        "最常見 adverse event 為 diarrhea：grade 1 占 48%、grade 2 占 34%、grade 3 占 5%。",
+        "92 位有 paired ctDNA 檢體的病人中，29% 出現 acquired resistance，包括 HER2 T862A（16%）以及 RAS-MAPK 與 PI3K-PTEN bypass alterations（17%）；作者指出 acquired HER2 T862A 是所發現最常見的抗藥機轉。"
+      ],
+      "has_abstract": true
     },
     {
       "title": "Medicaid Work Requirements — A Catch-22 for Patients with Cancer",
@@ -400,7 +416,10 @@
       "published": "2026-12-17",
       "date": "2026-12-17",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
       ],
       "article_type": "Clinical trial",
       "tldr": "Phase 3 double-blind 試驗隨機分派 1137 位完全切除 stage IIB 至 IV cutaneous melanoma 病人，按 2:1 分為 intismeran-pembrolizumab 組（757 位）與 placebo-pembrolizumab 組（380 位）。24 個月 RFS 在 intismeran-pembrolizumab 組為 82.2%，placebo-pembrolizumab 組為 70.0%（P<0.001），6 個月後 HR 為 0.42（95% CI 0.30 to 0.58）。可見術後加入 intismeran 能顯著延長高風險 melanoma 的 RFS 與 DMFS。",
@@ -666,7 +685,10 @@
       "published": "2026-12-17",
       "date": "2026-12-17",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Clinical Trial, Phase III"
       ],
       "article_type": "Clinical trial",
       "tldr": "ACACIA-HCM 是 phase 3 雙盲隨機試驗，對象為 symptomatic nonobstructive HCM 病人，分派 aficamten 組 258 位、placebo 組 259 位。第 36 週時 aficamten 組 KCCQ-CSS 變化 11.4 分，placebo 組 8.4 分（LS mean difference 3.0 分，95% CI 0.5 to 5.5，P = 0.02）；peak oxygen uptake 的 LS mean difference 為 0.67 ml per kilogram per minute（P = 0.003）。結論是 aficamten 同時改善運動能力與病人自覺健康狀態，而此類病人目前尚無已證實的藥物治療。",
@@ -712,37 +734,16 @@
         }
       ],
       "doi": "10.1056/nejmcpc2603187",
-      "pmid": "",
+      "pmid": "43198046",
       "url": "https://doi.org/10.1056/nejmcpc2603187",
       "page": "2462-2471",
       "published": "2026-12-17",
       "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
-      "title": "Interpreting Aficamten in Nonobstructive Hypertrophic Cardiomyopathy — Should the “P” in P Value Stand for “Patient”?",
-      "authors": [
-        "Milind Y. Desai"
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
       ],
-      "authors_struct": [
-        {
-          "family": "Desai",
-          "given": "Milind Y."
-        }
-      ],
-      "doi": "10.1056/nejme2610380",
-      "pmid": "",
-      "url": "https://doi.org/10.1056/nejme2610380",
-      "page": "2478-2480",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
+      "article_type": "Case report",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -765,29 +766,16 @@
         }
       ],
       "doi": "10.1056/nejmicm2608494",
-      "pmid": "",
+      "pmid": "43198045",
       "url": "https://doi.org/10.1056/nejmicm2608494",
       "page": "",
       "published": "2026-12-17",
       "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
-      "title": "Weekly Survodutide Treatment of Adults with Obesity",
-      "authors": [],
-      "doi": "10.1056/nejmc2612296",
-      "pmid": "",
-      "url": "https://doi.org/10.1056/nejmc2612296",
-      "page": "2490-2492",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "article_type": "Case report",
       "tldr": "",
       "tags": [],
       "key_findings": [],
@@ -926,7 +914,10 @@
       "published": "2026-12-17",
       "date": "2026-12-17",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
       ],
       "article_type": "Clinical trial",
       "tldr": "ORIGIN 3 randomized phase 3 trial 最終分析，431 位 biopsy-confirmed IgA nephropathy 病人隨機分配，每週皮下注射 atacicept 150 mg 或 placebo。第 52 週 atacicept 組 eGFR 變化為 -0.11 ml per minute per 1.73 m2，placebo 組為 -5.69 ml per minute per 1.73 m2，mean difference 5.58 ml per minute per 1.73 m2（95% CI, 3.68 to 7.48；P<0.001）。Atacicept 能減緩並穩定 eGFR 下降，支持其用於 IgAN 的疾病修飾治療。",
@@ -946,261 +937,6 @@
       "has_abstract": true
     },
     {
-      "title": "Five-Year Results of a Randomized Trial of Vaccines for Zaire Ebola Virus Disease",
-      "authors": [
-        "Abdoul Habib Beavogui",
-        "Seydou Doumbia",
-        "Mark Kieh",
-        "Bailah Leigh",
-        "Samba Sow",
-        "Edouard Lhomme",
-        "Safaa Ben-Farhat",
-        "Natasha Dubois-Cauwelaert",
-        "Céline Roy",
-        "Waly Diouf",
-        "Sesay Idrissa",
-        "Samba Diarra",
-        "Niouma Pascal Millimouno",
-        "Fatoumata Abdoulaye Diallo",
-        "Michael Kamara",
-        "Ilo Dicko",
-        "Stephen B. Kennedy",
-        "Hélène Espérou",
-        "Edward M. Choi",
-        "Ange-Marie D. Kpetigo",
-        "Eric D’Ortenzio",
-        "Alpha Diallo",
-        "Solange Lancrey-Javal",
-        "Benjamin Hamzé",
-        "Christine Schwimmer",
-        "Aurélie Wiedemann",
-        "Ahidjo Ayouba",
-        "Martine Peeters",
-        "H. Clifford Lane",
-        "Elisabeth Higgs",
-        "Deborah Watson-Jones",
-        "Yazdan Yazdanpanah",
-        "Brian Greenwood",
-        "Laura Richert",
-        "Yves Levy"
-      ],
-      "authors_struct": [
-        {
-          "family": "Beavogui",
-          "given": "Abdoul Habib"
-        },
-        {
-          "family": "Doumbia",
-          "given": "Seydou"
-        },
-        {
-          "family": "Kieh",
-          "given": "Mark"
-        },
-        {
-          "family": "Leigh",
-          "given": "Bailah"
-        },
-        {
-          "family": "Sow",
-          "given": "Samba"
-        },
-        {
-          "family": "Lhomme",
-          "given": "Edouard"
-        },
-        {
-          "family": "Ben-Farhat",
-          "given": "Safaa"
-        },
-        {
-          "family": "Dubois-Cauwelaert",
-          "given": "Natasha"
-        },
-        {
-          "family": "Roy",
-          "given": "Céline"
-        },
-        {
-          "family": "Diouf",
-          "given": "Waly"
-        },
-        {
-          "family": "Idrissa",
-          "given": "Sesay"
-        },
-        {
-          "family": "Diarra",
-          "given": "Samba"
-        },
-        {
-          "family": "Millimouno",
-          "given": "Niouma Pascal"
-        },
-        {
-          "family": "Diallo",
-          "given": "Fatoumata Abdoulaye"
-        },
-        {
-          "family": "Kamara",
-          "given": "Michael"
-        },
-        {
-          "family": "Dicko",
-          "given": "Ilo"
-        },
-        {
-          "family": "Kennedy",
-          "given": "Stephen B."
-        },
-        {
-          "family": "Espérou",
-          "given": "Hélène"
-        },
-        {
-          "family": "Choi",
-          "given": "Edward M."
-        },
-        {
-          "family": "Kpetigo",
-          "given": "Ange-Marie D."
-        },
-        {
-          "family": "D’Ortenzio",
-          "given": "Eric"
-        },
-        {
-          "family": "Diallo",
-          "given": "Alpha"
-        },
-        {
-          "family": "Lancrey-Javal",
-          "given": "Solange"
-        },
-        {
-          "family": "Hamzé",
-          "given": "Benjamin"
-        },
-        {
-          "family": "Schwimmer",
-          "given": "Christine"
-        },
-        {
-          "family": "Wiedemann",
-          "given": "Aurélie"
-        },
-        {
-          "family": "Ayouba",
-          "given": "Ahidjo"
-        },
-        {
-          "family": "Peeters",
-          "given": "Martine"
-        },
-        {
-          "family": "Lane",
-          "given": "H. Clifford"
-        },
-        {
-          "family": "Higgs",
-          "given": "Elisabeth"
-        },
-        {
-          "family": "Watson-Jones",
-          "given": "Deborah"
-        },
-        {
-          "family": "Yazdanpanah",
-          "given": "Yazdan"
-        },
-        {
-          "family": "Greenwood",
-          "given": "Brian"
-        },
-        {
-          "family": "Richert",
-          "given": "Laura"
-        },
-        {
-          "family": "Levy",
-          "given": "Yves"
-        }
-      ],
-      "doi": "10.1056/nejmc2609139",
-      "pmid": "",
-      "url": "https://doi.org/10.1056/nejmc2609139",
-      "page": "2481-2483",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
-      "title": "Personal Neoantigens and Cancer",
-      "authors": [
-        "Edward F. Fritsch",
-        "Catherine J. Wu"
-      ],
-      "authors_struct": [
-        {
-          "family": "Fritsch",
-          "given": "Edward F."
-        },
-        {
-          "family": "Wu",
-          "given": "Catherine J."
-        }
-      ],
-      "doi": "10.1056/nejme2613049",
-      "pmid": "",
-      "url": "https://doi.org/10.1056/nejme2613049",
-      "page": "2475-2478",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
-      "title": "Blinatumomab in Pediatric Acute Lymphoblastic Leukemia",
-      "authors": [],
-      "doi": "10.1056/nejmc2613618",
-      "pmid": "",
-      "url": "https://doi.org/10.1056/nejmc2613618",
-      "page": "2488-2490",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
-      "title": "Finerenone in Persons with Chronic Kidney Disease without Diabetes",
-      "authors": [],
-      "doi": "10.1056/nejmc2612076",
-      "pmid": "",
-      "url": "https://doi.org/10.1056/nejmc2612076",
-      "page": "2486-2488",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
       "title": "Polyendocrine Metabolic Ovarian Syndrome",
       "authors": [
         "Helena J. Teede"
@@ -1212,101 +948,31 @@
         }
       ],
       "doi": "10.1056/nejmcp2609888",
-      "pmid": "",
+      "pmid": "43198043",
       "url": "https://doi.org/10.1056/nejmcp2609888",
       "page": "2448-2460",
       "published": "2026-12-17",
       "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
-      "title": "Hepatopathic Brain Arteriovenous Malformations",
-      "authors": [
-        "Kevin Akeret",
-        "Benjamin Beyersdorf",
-        "Eric M. Cohen",
-        "Mohammad Hassan A. Noureldine",
-        "Faizan Kareem",
-        "Maxim Mokin",
-        "Zsolt Kulcsar",
-        "Waldo R. Guerrero",
-        "Menno R. Germans",
-        "Kunal Vakharia",
-        "Harry van Loveren",
-        "Luca Regli",
-        "Siviero Agazzi"
+      "publication_types": [
+        "Journal Article",
+        "Review"
       ],
-      "authors_struct": [
-        {
-          "family": "Akeret",
-          "given": "Kevin"
-        },
-        {
-          "family": "Beyersdorf",
-          "given": "Benjamin"
-        },
-        {
-          "family": "Cohen",
-          "given": "Eric M."
-        },
-        {
-          "family": "Noureldine",
-          "given": "Mohammad Hassan A."
-        },
-        {
-          "family": "Kareem",
-          "given": "Faizan"
-        },
-        {
-          "family": "Mokin",
-          "given": "Maxim"
-        },
-        {
-          "family": "Kulcsar",
-          "given": "Zsolt"
-        },
-        {
-          "family": "Guerrero",
-          "given": "Waldo R."
-        },
-        {
-          "family": "Germans",
-          "given": "Menno R."
-        },
-        {
-          "family": "Vakharia",
-          "given": "Kunal"
-        },
-        {
-          "family": "van Loveren",
-          "given": "Harry"
-        },
-        {
-          "family": "Regli",
-          "given": "Luca"
-        },
-        {
-          "family": "Agazzi",
-          "given": "Siviero"
-        }
+      "article_type": "Review / Guideline",
+      "tldr": "PMOS（舊名 PCOS）的 review：屬 endocrine 與 metabolic 驅動的異質性疾病，影響全球 10 至 15% 女性，臨床表現橫跨 reproductive、cardiometabolic、psychological 與 dermatologic 面向。治療依病人主要訴求處理各項表現；目前尚無獲核准的 PMOS 專屬療法，許多 generic therapies 在此族群的證據仍稀少。",
+      "tags": [
+        "PMOS",
+        "PCOS",
+        "Diagnostic criteria",
+        "Metabolic risk screening",
+        "Women's health"
       ],
-      "doi": "10.1056/nejmc2610882",
-      "pmid": "",
-      "url": "https://doi.org/10.1056/nejmc2610882",
-      "page": "2484-2486",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
+      "key_findings": [
+        "International guideline-based 診斷標準依據 endocrine 指標與臨床表現，包括 hyperandrogenism、ovulatory dysfunction，以及 follicular arrest 或 anti-Müllerian hormone 濃度。",
+        "確診後建議進一步篩檢 metabolic risk factors、sleep apnea、depression、anxiety 與 eating disorders。",
+        "治療包括提供疾病資訊、健康生活型態措施，以及針對主要 reproductive、metabolic、psychological 與 dermatologic 表現的常用療法，並配合病人最在意的問題。",
+        "重大缺口仍在：至今沒有開發並獲核准的 PMOS 專屬療法，許多 generic therapies 用於 PMOS 患者的證據稀少。"
+      ],
+      "has_abstract": true
     },
     {
       "title": "Metoclopramide-Induced Parkinsonism",
@@ -1409,17 +1075,21 @@
         }
       ],
       "doi": "10.1056/nejmicm2607708",
-      "pmid": "",
+      "pmid": "43198044",
       "url": "https://doi.org/10.1056/nejmicm2607708",
       "page": "2461-2461",
       "published": "2026-12-17",
       "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "article_type": "Case report",
       "tldr": "",
       "tags": [],
       "key_findings": [],
       "has_abstract": false
     }
-  ]
+  ],
+  "issue_year": "2026"
 }

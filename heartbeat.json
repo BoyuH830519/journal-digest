@@ -1,8 +1,10 @@
 {
-  "run_at": "2026-12-23T11:26:19+08:00",
-  "new_keys": [],
+  "run_at": "2026-12-24T03:15:55+08:00",
+  "new_keys": [
+    "bone_marrow_transplantation"
+  ],
   "status": "OK",
-  "detail": "archived 0 issue(s); data.json lists 15 issue(s)",
-  "started_at": "2026-12-23T11:23:32+08:00",
+  "detail": "archived 1 issue(s); data.json lists 16 issue(s)",
+  "started_at": "2026-12-24T03:11:25+08:00",
   "trigger": "schedule"
 }

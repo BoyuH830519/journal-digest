@@ -794,7 +794,7 @@
       "doi": "10.1056/nejmicm2609707",
       "pmid": "43147033",
       "url": "https://doi.org/10.1056/nejmicm2609707",
-      "page": "",
+      "page": "e37",
       "published": "2026-12-10",
       "date": "2026-12-10",
       "publication_types": [
@@ -1009,5 +1009,6 @@
       ],
       "has_abstract": true
     }
-  ]
+  ],
+  "issue_year": "2026"
 }

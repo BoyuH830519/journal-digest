@@ -385,112 +385,6 @@
       "has_abstract": true
     },
     {
-      "title": "Vitamin C licenses red cell recovery",
-      "authors": [
-        "Pedro Gonzalez-Menendez",
-        "Naomi Taylor"
-      ],
-      "authors_struct": [
-        {
-          "family": "Gonzalez-Menendez",
-          "given": "Pedro"
-        },
-        {
-          "family": "Taylor",
-          "given": "Naomi"
-        }
-      ],
-      "doi": "10.1182/blood.2026036166",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036166",
-      "page": "3041-3043",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
-      "title": "ALL change for genetic risk factors in the blinatumomab era",
-      "authors": [
-        "Anthony V. Moorman"
-      ],
-      "authors_struct": [
-        {
-          "family": "Moorman",
-          "given": "Anthony V."
-        }
-      ],
-      "doi": "10.1182/blood.2026036455",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036455",
-      "page": "3032-3033",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
-      "title": "A Warburg metabolic switch for platelet hyperactivation",
-      "authors": [
-        "Tarun Tyagi",
-        "John Hwa"
-      ],
-      "authors_struct": [
-        {
-          "family": "Tyagi",
-          "given": "Tarun"
-        },
-        {
-          "family": "Hwa",
-          "given": "John"
-        }
-      ],
-      "doi": "10.1182/blood.2026036208",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036208",
-      "page": "3039-3041",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
-      "title": "Unveiling the multifaceted phenotype of B-cell lymphomas",
-      "authors": [
-        "Katia Basso"
-      ],
-      "authors_struct": [
-        {
-          "family": "Basso",
-          "given": "Katia"
-        }
-      ],
-      "doi": "10.1182/blood.2026036194",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036194",
-      "page": "3031-3032",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
       "title": "MAP3K14 (NIK) synonymous variants drive altered splicing to activate NF-κB in mature B-cell neoplasms",
       "authors": [
         "Eric W. Li",
@@ -814,7 +708,8 @@
       "published": "2026-12-17",
       "date": "2026-12-17",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Review"
       ],
       "article_type": "Review / Guideline",
       "tldr": "本文為臨床處置回顧，探討 hemophilia carriers 與 women and girls with hemophilia（WGH）在各生命階段的出血管理，有別於過去聚焦懷孕的文獻。依 2021 ISTH 分類，FVIII/FIX 低於 0.40 IU/mL 的女性與女孩定義為 WGH，FVIII/FIX 正常但出血過多者稱為 symptomatic carriers。文章另討論診斷延遲的影響，以及生殖道出血與關節出血的處置。",
@@ -856,7 +751,8 @@
       "published": "2026-12-17",
       "date": "2026-12-17",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Review"
       ],
       "article_type": "Review / Guideline",
       "tldr": "本篇為實務導向的 review，說明如何辨識與診斷 hemophilia carriers 及女性 hemophilia 患者，涵蓋 pedigree analysis、出血評估、凝血檢驗與 molecular diagnosis。因凝血因子濃度與臨床表現變異大，加上認知不足，此族群長期被低估，診斷也常延誤。作者主張應從以個人為中心，轉向以家族為中心的照護模式，系統性篩檢高風險女性。及早辨識有助於減少出血併發症、優化生育照護並改善長期健康結果。",
@@ -975,35 +871,6 @@
       "has_abstract": true
     },
     {
-      "title": "Beyond Virchow: oscillatory shear and DVT origins",
-      "authors": [
-        "Elizabeth A. Andraska",
-        "Matthew D. Neal"
-      ],
-      "authors_struct": [
-        {
-          "family": "Andraska",
-          "given": "Elizabeth A."
-        },
-        {
-          "family": "Neal",
-          "given": "Matthew D."
-        }
-      ],
-      "doi": "10.1182/blood.2026036067",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036067",
-      "page": "3043-3044",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
       "title": "Introduction to a How I Treat series on women and bleeding disorders",
       "authors": [
         "Paula D. James"
@@ -1015,12 +882,14 @@
         }
       ],
       "doi": "10.1182/blood.2026036783",
-      "pmid": "",
+      "pmid": "43203652",
       "url": "https://doi.org/10.1182/blood.2026036783",
       "page": "3029-3030",
       "published": "2026-12-17",
       "date": "2026-12-17",
-      "publication_types": [],
+      "publication_types": [
+        "Journal Article"
+      ],
       "article_type": "Letter / Commentary",
       "tldr": "本文為 How I Treat 系列的導論，由 Paula D. James 編輯邀稿，聚焦女性與女孩 inherited bleeding disorders 的照護缺口，包括診斷延遲與 heavy menstrual bleeding 評估不足。系列涵蓋 bleeding disorders of unknown cause、hemophilia carriers 的出血表現，以及 at-risk carriers 的辨識。作者群主張以結構化的 bleeding assessment、iron deficiency 的辨識與治療、genetic counseling 及多學科照護，改善診斷與臨床結果。",
       "tags": [
@@ -1038,59 +907,6 @@
         "at-risk carriers 的辨識與 genetic counseling 是早期診斷的關鍵。對有家族史的女性與女孩，建議轉介遺傳諮詢並安排凝血檢驗，並與婦產科等多學科團隊共同照護。"
       ],
       "has_abstract": true
-    },
-    {
-      "title": "Synonymous breaks its silence",
-      "authors": [
-        "Justin P. Kline",
-        "Sandeep Gurbuxani"
-      ],
-      "authors_struct": [
-        {
-          "family": "Kline",
-          "given": "Justin P."
-        },
-        {
-          "family": "Gurbuxani",
-          "given": "Sandeep"
-        }
-      ],
-      "doi": "10.1182/blood.2026036164",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036164",
-      "page": "3037-3038",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
-      "title": "ADAMTS13 reincarnated for the treatment of congenital TTP",
-      "authors": [
-        "Pavan K. Bendapudi"
-      ],
-      "authors_struct": [
-        {
-          "family": "Bendapudi",
-          "given": "Pavan K."
-        }
-      ],
-      "doi": "10.1182/blood.2026036091",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036091",
-      "page": "3034-3035",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
     },
     {
       "title": "How I treat heavy menstrual bleeding in patients with bleeding disorder of unknown cause",
@@ -1120,7 +936,9 @@
       "published": "2026-12-17",
       "date": "2026-12-17",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Case Reports",
+        "Review"
       ],
       "article_type": "Review / Guideline",
       "tldr": "本文以 How I treat 形式，整理 bleeding disorder of unknown cause (BDUC) 女性病人 heavy menstrual bleeding (HMB) 的處置。作者建議所有 HMB 女性都應系統性評估潛在出血性疾病，包括結構化出血史與家族史、排除 acquired causes of bleeding，並完成實驗室檢查。臨床出血表型明確且止血檢查正常即可確立 BDUC；目前 BDUC 沒有標靶止血治療，HMB 須採多模式處置，包括荷爾蒙治療、IUD、antifibrinolytics，少數個案考慮手術或侵入性治療。",
@@ -1139,59 +957,6 @@
         "作者指出 BDUC 合併 HMB 的證據仍然有限，本文以代表性病例整理臨床挑戰並提出實用流程；現階段仍需依個案經驗決策，未來需要前瞻性研究來驗證處置策略。"
       ],
       "has_abstract": true
-    },
-    {
-      "title": "Built to last: NOTCH1 truncations to boost CAR T cells",
-      "authors": [
-        "Mohammed Mutaher",
-        "Ivan Maillard"
-      ],
-      "authors_struct": [
-        {
-          "family": "Mutaher",
-          "given": "Mohammed"
-        },
-        {
-          "family": "Maillard",
-          "given": "Ivan"
-        }
-      ],
-      "doi": "10.1182/blood.2026035942",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026035942",
-      "page": "3035-3037",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
-      "title": "Ph-inally time for TKIs in AML with BCR :: ABL1 fusion",
-      "authors": [
-        "Jad Othman"
-      ],
-      "authors_struct": [
-        {
-          "family": "Othman",
-          "given": "Jad"
-        }
-      ],
-      "doi": "10.1182/blood.2026035908",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026035908",
-      "page": "3038-3039",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
     },
     {
       "title": "Genomic drivers of leukemia and blinatumomab response in adult acute lymphoblastic leukemia: the ECOG-ACRIN E1910 study",
@@ -1536,30 +1301,6 @@
       "has_abstract": true
     },
     {
-      "title": "Feeling the force: PIEZO1 mediates WPB exocytosis",
-      "authors": [
-        "Sonia Aguila"
-      ],
-      "authors_struct": [
-        {
-          "family": "Aguila",
-          "given": "Sonia"
-        }
-      ],
-      "doi": "10.1182/blood.2026035997",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026035997",
-      "page": "3044-3046",
-      "published": "2026-12-17",
-      "date": "2026-12-17",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
       "title": "Recombinant ADAMTS13 in congenital thrombotic thrombocytopenic purpura: final analysis from a randomized phase 3 trial",
       "authors": [
         "Marie Scully",
@@ -1687,7 +1428,10 @@
       "published": "2026-12-17",
       "date": "2026-12-17",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
       ],
       "article_type": "Clinical trial",
       "tldr": "在 open-label 交叉 phase 3 試驗（NCT03393975）的最終分析中，48 位 congenital TTP 病人（3-68 歲）隨機先接受 rADAMTS13（40 IU/kg）或 plasma-based therapy（PBT）預防各 6 個月，再交叉治療。rADAMTS13 期間無 acute TTP event，PBT 期間為 1 次（mean AER 0.04）；subacute TTP events 的 model-based mean AER 為 rADAMTS13 0.04、PBT 0.26。治療相關 AEs 發生率為 rADAMTS13 4.3%、PBT 45.8%，支持 rADAMTS13 長期預防的持續臨床效益。",
@@ -2173,5 +1917,6 @@
       ],
       "has_abstract": true
     }
-  ]
+  ],
+  "issue_year": "2026"
 }

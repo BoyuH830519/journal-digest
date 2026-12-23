@@ -1863,8 +1863,9 @@
       "published": "2026-12-22",
       "date": "2026-12-22",
       "publication_types": [
+        "Clinical Trial, Phase II",
         "Journal Article",
-        "Clinical Trial, Phase II"
+        "Multicenter Study"
       ],
       "article_type": "Clinical trial",
       "tldr": "以 prospective phase 2 trial 納入 132 位 2006 至 2022 年間接受 UCBT 的病人，多數為 acute leukemia，比較 high-intensity 與 intermediate-intensity MAC。整體族群 1 年 OS 為 78%（95% CI, 70-85），RFS 為 72%（95% CI, 64-79）；兩組療效相近，intermediate-intensity 組 NRM 偏低，兒童族群亦然。結論是 intermediate-intensity MAC 後接受 UCBT 可行，有望降低毒性並維持疾病控制。",
@@ -2894,6 +2895,505 @@
         "DLT 發生於 20 位病人（11.7%），MTD 未定；劑量遞增停在 target dose 7.2 mg，顯示 GPRC5D×CD3 bispecific antibody 的治療窗狹窄，未來劑量選擇須兼顧毒性與療效。",
         "CRS 為最常見 AE（75.4%）；Grade 5 AE 發生於 11 位病人（6.4%），其中 2 件被認為與治療相關。臨床上需以住院觀察與早期處理 CRS 為基本配套，並留意 on-target, off-tumor 毒性。",
         "早期 sBCMA 下降與 MRD negativity 與較佳的 PFS 相關，提示這兩項指標可作為早期反應評估與未來試驗的探索性生物標記。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Grip strength and incremental value in MDS",
+      "authors": [
+        "Na Liao",
+        "Ting Ye"
+      ],
+      "authors_struct": [
+        {
+          "family": "Liao",
+          "given": "Na"
+        },
+        {
+          "family": "Ye",
+          "given": "Ting"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026022682",
+      "pmid": "42950252",
+      "url": "https://doi.org/10.1182/bloodadvances.2026022682",
+      "page": "8386-8387",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Bone mineral density in hemophilia and VWD",
+      "authors": [
+        "Giulia Battafarano",
+        "Stefano Lancellotti",
+        "Monica Sacco",
+        "Andrea Del Fattore",
+        "Raimondo De Cristofaro"
+      ],
+      "authors_struct": [
+        {
+          "family": "Battafarano",
+          "given": "Giulia"
+        },
+        {
+          "family": "Lancellotti",
+          "given": "Stefano"
+        },
+        {
+          "family": "Sacco",
+          "given": "Monica"
+        },
+        {
+          "family": "Del Fattore",
+          "given": "Andrea"
+        },
+        {
+          "family": "De Cristofaro",
+          "given": "Raimondo"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021205",
+      "pmid": "42392176",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021205",
+      "page": "8412-8413",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Celebrating 10 years of Blood Advances",
+      "authors": [
+        "Catherine M. Bollard",
+        "Andrew S. Weyrich"
+      ],
+      "authors_struct": [
+        {
+          "family": "Bollard",
+          "given": "Catherine M."
+        },
+        {
+          "family": "Weyrich",
+          "given": "Andrew S."
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026023256",
+      "pmid": "43226998",
+      "url": "https://doi.org/10.1182/bloodadvances.2026023256",
+      "page": "8383-8385",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Thrombin generation and bone health in bleeding disorders",
+      "authors": [
+        "Divyaswathi Citla-Sridhar",
+        "Simon Chung",
+        "Andrew W. Brown",
+        "Shelley E. Crary",
+        "Sanjay P. Ahuja",
+        "Steven Bruzek",
+        "Vera Ignjatovic",
+        "Neil Goldenberg",
+        "Jin Ran Chen"
+      ],
+      "authors_struct": [
+        {
+          "family": "Citla-Sridhar",
+          "given": "Divyaswathi"
+        },
+        {
+          "family": "Chung",
+          "given": "Simon"
+        },
+        {
+          "family": "Brown",
+          "given": "Andrew W."
+        },
+        {
+          "family": "Crary",
+          "given": "Shelley E."
+        },
+        {
+          "family": "Ahuja",
+          "given": "Sanjay P."
+        },
+        {
+          "family": "Bruzek",
+          "given": "Steven"
+        },
+        {
+          "family": "Ignjatovic",
+          "given": "Vera"
+        },
+        {
+          "family": "Goldenberg",
+          "given": "Neil"
+        },
+        {
+          "family": "Chen",
+          "given": "Jin Ran"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021513",
+      "pmid": "42896180",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021513",
+      "page": "8414-8415",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Grip strength is associated with overall survival in myelodysplastic syndromes",
+      "authors": [
+        "Nicholas Chornenki",
+        "Lee Mozessohn",
+        "Lisa Chodirker",
+        "Signy Chow",
+        "James Kennedy",
+        "James England",
+        "Matthew Cheung",
+        "Michelle Geddes",
+        "Mitchell Sabloff",
+        "Grace Christou",
+        "Jill Fulcher",
+        "Akhil Rajendra",
+        "Eve St-Hilaire",
+        "Nicholas Finn",
+        "Nancy Zhu",
+        "Brian Leber",
+        "Alejandro Garcia-Horton",
+        "Amy Trottier",
+        "April Shamy",
+        "Heather A. Leitch",
+        "Brett Houston",
+        "Ivan Landego",
+        "Karen W. L. Yee",
+        "Thomas Nevill",
+        "John Storring",
+        "Mohamed Elemary",
+        "Laura Anne Habib",
+        "Robert Delage",
+        "Mohammed Siddiqui",
+        "Liying Zhang",
+        "Rena Buckstein"
+      ],
+      "authors_struct": [
+        {
+          "family": "Chornenki",
+          "given": "Nicholas"
+        },
+        {
+          "family": "Mozessohn",
+          "given": "Lee"
+        },
+        {
+          "family": "Chodirker",
+          "given": "Lisa"
+        },
+        {
+          "family": "Chow",
+          "given": "Signy"
+        },
+        {
+          "family": "Kennedy",
+          "given": "James"
+        },
+        {
+          "family": "England",
+          "given": "James"
+        },
+        {
+          "family": "Cheung",
+          "given": "Matthew"
+        },
+        {
+          "family": "Geddes",
+          "given": "Michelle"
+        },
+        {
+          "family": "Sabloff",
+          "given": "Mitchell"
+        },
+        {
+          "family": "Christou",
+          "given": "Grace"
+        },
+        {
+          "family": "Fulcher",
+          "given": "Jill"
+        },
+        {
+          "family": "Rajendra",
+          "given": "Akhil"
+        },
+        {
+          "family": "St-Hilaire",
+          "given": "Eve"
+        },
+        {
+          "family": "Finn",
+          "given": "Nicholas"
+        },
+        {
+          "family": "Zhu",
+          "given": "Nancy"
+        },
+        {
+          "family": "Leber",
+          "given": "Brian"
+        },
+        {
+          "family": "Garcia-Horton",
+          "given": "Alejandro"
+        },
+        {
+          "family": "Trottier",
+          "given": "Amy"
+        },
+        {
+          "family": "Shamy",
+          "given": "April"
+        },
+        {
+          "family": "Leitch",
+          "given": "Heather A."
+        },
+        {
+          "family": "Houston",
+          "given": "Brett"
+        },
+        {
+          "family": "Landego",
+          "given": "Ivan"
+        },
+        {
+          "family": "Yee",
+          "given": "Karen W. L."
+        },
+        {
+          "family": "Nevill",
+          "given": "Thomas"
+        },
+        {
+          "family": "Storring",
+          "given": "John"
+        },
+        {
+          "family": "Elemary",
+          "given": "Mohamed"
+        },
+        {
+          "family": "Habib",
+          "given": "Laura Anne"
+        },
+        {
+          "family": "Delage",
+          "given": "Robert"
+        },
+        {
+          "family": "Siddiqui",
+          "given": "Mohammed"
+        },
+        {
+          "family": "Zhang",
+          "given": "Liying"
+        },
+        {
+          "family": "Buckstein",
+          "given": "Rena"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026021036",
+      "pmid": "42782304",
+      "url": "https://doi.org/10.1182/bloodadvances.2026021036",
+      "page": "8390-8398",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Observational study",
+      "tldr": "MDS Canada registry 分析 1372 位 MDS、MDS/MPN 或 low-blast AML（20%-30%）病人：median OS 隨 grip strength quartile 上升，最低組 23.6 個月、最高組 45.0 個月；multivariable analysis 中低於 median 仍與較差 OS 獨立相關。作者認為 grip strength 是簡單工具，可提供既有 frailty 與疾病風險分數以外的預後資訊。",
+      "tags": [
+        "MDS",
+        "Grip strength",
+        "Frailty",
+        "Prognosis",
+        "Overall survival"
+      ],
+      "key_findings": [
+        "Cohort 共 1372 位，平均年齡 73.5 歲，median follow-up 2.8 年，60.6% 死亡。",
+        "5-year OS：grip strength 高於 median 組 39.3%、低於 median 組 27.5%。",
+        "4-m walk 較快、10× sit-stand test 時間較短也與較佳 OS 相關，但 multivariable analysis 中三項體能指標只有 grip strength 維持顯著。",
+        "與較差 OS 獨立相關的因子包括 grip strength 低於 median、Rockwood Clinical Frailty Scale、IPSS-R、年齡 >70 歲、ferritin、fatigue 及 comorbidity burden。",
+        "作者認為納入體能表現指標可能加強 risk stratification，並為未來治療 outcomes 研究提供參考。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Brief cognitive assessment in sickle cell care: psychometric properties of the RUDAS across 2 languages",
+      "authors": [
+        "Sara-Maude Desforges",
+        "Kevin H. M. Kuo",
+        "Maryline Couette",
+        "Sébastien Béland",
+        "Olena Bereznyakova",
+        "Christian Stapf",
+        "Gregory Jacquin",
+        "Philippe Desmarais",
+        "Valérie Fraïle",
+        "Jade Bergeron",
+        "Amer Yassine Hafsaoui",
+        "Costa Kazadi",
+        "Nancy Van Synghel",
+        "Florence Blais",
+        "Mathias Castonguay",
+        "Nafanta Fadiga",
+        "Justine Roy",
+        "Mireille Fortier-St-Pierre",
+        "Denis Soulières",
+        "Pablo Bartolucci",
+        "Stéphanie Forté"
+      ],
+      "authors_struct": [
+        {
+          "family": "Desforges",
+          "given": "Sara-Maude"
+        },
+        {
+          "family": "Kuo",
+          "given": "Kevin H. M."
+        },
+        {
+          "family": "Couette",
+          "given": "Maryline"
+        },
+        {
+          "family": "Béland",
+          "given": "Sébastien"
+        },
+        {
+          "family": "Bereznyakova",
+          "given": "Olena"
+        },
+        {
+          "family": "Stapf",
+          "given": "Christian"
+        },
+        {
+          "family": "Jacquin",
+          "given": "Gregory"
+        },
+        {
+          "family": "Desmarais",
+          "given": "Philippe"
+        },
+        {
+          "family": "Fraïle",
+          "given": "Valérie"
+        },
+        {
+          "family": "Bergeron",
+          "given": "Jade"
+        },
+        {
+          "family": "Hafsaoui",
+          "given": "Amer Yassine"
+        },
+        {
+          "family": "Kazadi",
+          "given": "Costa"
+        },
+        {
+          "family": "Van Synghel",
+          "given": "Nancy"
+        },
+        {
+          "family": "Blais",
+          "given": "Florence"
+        },
+        {
+          "family": "Castonguay",
+          "given": "Mathias"
+        },
+        {
+          "family": "Fadiga",
+          "given": "Nafanta"
+        },
+        {
+          "family": "Roy",
+          "given": "Justine"
+        },
+        {
+          "family": "Fortier-St-Pierre",
+          "given": "Mireille"
+        },
+        {
+          "family": "Soulières",
+          "given": "Denis"
+        },
+        {
+          "family": "Bartolucci",
+          "given": "Pablo"
+        },
+        {
+          "family": "Forté",
+          "given": "Stéphanie"
+        }
+      ],
+      "doi": "10.1182/bloodadvances.2026019785",
+      "pmid": "42826705",
+      "url": "https://doi.org/10.1182/bloodadvances.2026019785",
+      "page": "8399-8409",
+      "published": "2026-12-22",
+      "date": "2026-12-22",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Observational study",
+      "tldr": "這篇多中心 psychometric study 納入 440 位成人 SCD 病人，評估 RUDAS 偵測 minor 或 major NCD 的表現。Cutoff <27 時 specificity 83%、sensitivity 50%。作者認為單獨使用受限於 sensitivity 差，但高 specificity 可能有助於針對性轉介完整 neurocognitive evaluation。",
+      "tags": [
+        "Sickle cell disease",
+        "Neurocognitive disorders",
+        "RUDAS",
+        "Cognitive screening"
+      ],
+      "key_findings": [
+        "2018 至 2023 年於 Canada 與 France 的 3 個 comprehensive centers 收案，使用法文或英文版 RUDAS；440 位成人 SCD 病人 median age 34 歲、女性 56.4%，RUDAS median 26 分（range 16-30）。",
+        "診斷表現以 multidisciplinary 臨床診斷的 minor 或 major NCD 為 reference，僅預先指定的 subset 接受完整 neurocognitive evaluation；cutoff <27 的 specificity 為 83%。",
+        "依教育程度校正後，specificity 由 83% 升至 89%，sensitivity 則由 50% 降至 45%。",
+        "Latent class analysis 分出 2 種 cognitive profiles；表現較差組年齡較大，且較可能有 stroke 病史、vascular risk factors、腎功能受損、教育程度較低及失業。",
+        "作者結論：RUDAS 是可近性高的工具，可支持常規臨床照護中的簡短認知篩檢，但單獨使用的角色有限。"
       ],
       "has_abstract": true
     }
