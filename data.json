@@ -1,6 +1,2000 @@
 {
-  "generated_at": "2026-12-24T11:31:02+08:00",
+  "generated_at": "2026-12-25T03:04:54+08:00",
   "issues": [
+    {
+      "key": "blood",
+      "journal": "Blood",
+      "issn": "0006-4971",
+      "volume": "148",
+      "issue": "26",
+      "archived_at": "2026-12-25T03:04:54+08:00",
+      "articles": [
+        {
+          "title": "Germ line DDX41 defines a distinct subgroup in MDS undergoing transplantation with reduced relapse and improved survival",
+          "authors": [
+            "Nico Gagelmann",
+            "Christopher R. Reilly",
+            "Archana Sasi",
+            "Kyle Hebert",
+            "Paul Auer",
+            "Jing Dong",
+            "Tao Zhang",
+            "Tao Wang",
+            "Corey Cutler",
+            "Robert J. Soiffer",
+            "Stephen R. Spellman",
+            "Wael Saber",
+            "R. Coleman Lindsley"
+          ],
+          "authors_struct": [
+            {
+              "family": "Gagelmann",
+              "given": "Nico"
+            },
+            {
+              "family": "Reilly",
+              "given": "Christopher R."
+            },
+            {
+              "family": "Sasi",
+              "given": "Archana"
+            },
+            {
+              "family": "Hebert",
+              "given": "Kyle"
+            },
+            {
+              "family": "Auer",
+              "given": "Paul"
+            },
+            {
+              "family": "Dong",
+              "given": "Jing"
+            },
+            {
+              "family": "Zhang",
+              "given": "Tao"
+            },
+            {
+              "family": "Wang",
+              "given": "Tao"
+            },
+            {
+              "family": "Cutler",
+              "given": "Corey"
+            },
+            {
+              "family": "Soiffer",
+              "given": "Robert J."
+            },
+            {
+              "family": "Spellman",
+              "given": "Stephen R."
+            },
+            {
+              "family": "Saber",
+              "given": "Wael"
+            },
+            {
+              "family": "Lindsley",
+              "given": "R. Coleman"
+            }
+          ],
+          "doi": "10.1182/blood.2026034923",
+          "pmid": "42868258",
+          "url": "https://doi.org/10.1182/blood.2026034923",
+          "page": "3375-3386",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Observational study",
+          "tldr": "分析 1,514 位接受 alloHCT 的 MDS 病人，49 位（3.2%）帶 P/LP germline DDX41 variant。2-year relapse incidence：DDX41 組 17%、wild-type 組 34%（p=0.01）；multivariable analysis 中 DFS 較佳（HR 0.62），與 NRM、GVHD 無顯著相關。作者認為結果支持將 germline DDX41 status 納入 transplant planning。",
+          "tags": [
+            "MDS",
+            "germline DDX41",
+            "allogeneic transplantation",
+            "relapse risk",
+            "conditioning intensity"
+          ],
+          "key_findings": [
+            "P/LP DDX41 組 49 位中 19 位（39%）另帶 somatic DDX41 mutation，最常見為 p.R525H。",
+            "Baseline 特徵：median age 在 P/LP DDX41 組 63 歲、wild-type 組 59 歲；P/LP DDX41 組 IPSS-M risk 較低，TP53 mutation 比例在 P/LP DDX41 組 0%、wild-type 組 21%。",
+            "Multivariable analysis：P/LP DDX41 variant 與較低 relapse risk 獨立相關（HR 0.43，95% CI 0.21-0.88；p=0.02），此關聯集中於 reduced-intensity/nonmyeloablative conditioning stratum。",
+            "Adjusted models：P/LP DDX41 組 DFS 顯著較佳（HR 0.62，95% CI 0.41-0.95；p=0.03），與 NRM 或 GVHD 無顯著相關。",
+            "作者結論：DDX41-associated MDS 是 DFS 較優的 transplant subgroup，不論 conditioning intensity，主要來自 relapse risk 降低，且未見額外的 NRM 與 GVHD。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "How I treat pediatric hematology-oncology patients from families identifying as transfusion averse",
+          "authors": [
+            "Meaghann S. Weaver",
+            "Cliff Takemoto",
+            "Liza-Marie Johnson"
+          ],
+          "authors_struct": [
+            {
+              "family": "Weaver",
+              "given": "Meaghann S."
+            },
+            {
+              "family": "Takemoto",
+              "given": "Cliff"
+            },
+            {
+              "family": "Johnson",
+              "given": "Liza-Marie"
+            }
+          ],
+          "doi": "10.1182/blood.2026033728",
+          "pmid": "42696604",
+          "url": "https://doi.org/10.1182/blood.2026033728",
+          "page": "3233-3240",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Review / Guideline",
+          "tldr": "這篇「How I treat」文章以 3 個案例，討論 Jehovah's Witnesses 家庭的 pediatric hematology-oncology 病人拒絕輸血時的臨床與倫理處置。病人與家屬的偏好並不一致，應重視評估信念的深度與是否出於本人認同。作者認為，thoughtful、proactive 且個人化的照護（以倫理上的謙遜、數據導向評估與跨專業合作為基礎），能在尊重宗教信仰的同時維持安全、以病人為中心的結果。",
+          "tags": [
+            "Transfusion refusal",
+            "Pediatric hematology-oncology",
+            "Jehovah's Witnesses",
+            "Clinical ethics",
+            "Blood conservation"
+          ],
+          "key_findings": [
+            "案例一：relapsed Hodgkin lymphoma 青少年考慮 autologous HCT，凸顯逐漸成熟的自主權、深植的信念與 standard-of-care 腫瘤治療之間的張力。",
+            "案例二：severe aplastic anemia 嬰兒，呈現家庭內部意見分歧、代理決定與同意權委任的角色，以及為保護兒童最佳利益而需法律介入的情境。",
+            "案例三：chronic transfusions 的病例，強調決策是長期持續的過程。",
+            "文中整理減少輸血暴露的 evidence-based 策略，包括減緩 anemia、預防出血及 blood conservation 技術。",
+            "另討論倫理門檻、預先取得法院命令（preemptive court orders）的使用，以及維持信任、減少 moral distress 的溝通方式。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Soluble BCMA defines spatial phenotypes and prognosis in newly diagnosed multiple myeloma",
+          "authors": [
+            "Masanori Toho",
+            "Rikako Tabata",
+            "Daisuke Ikeda",
+            "Atsushi Uehara",
+            "Hajime Sakuma",
+            "Kosuke Shima",
+            "Daichi Terunuma",
+            "Kazuki Nagao",
+            "Naoya Fukuda",
+            "Fuminari Fujii",
+            "Kentaro Narita",
+            "Masami Takeuchi",
+            "Hiroyuki Takamatsu",
+            "Kosei Matsue"
+          ],
+          "authors_struct": [
+            {
+              "family": "Toho",
+              "given": "Masanori"
+            },
+            {
+              "family": "Tabata",
+              "given": "Rikako"
+            },
+            {
+              "family": "Ikeda",
+              "given": "Daisuke"
+            },
+            {
+              "family": "Uehara",
+              "given": "Atsushi"
+            },
+            {
+              "family": "Sakuma",
+              "given": "Hajime"
+            },
+            {
+              "family": "Shima",
+              "given": "Kosuke"
+            },
+            {
+              "family": "Terunuma",
+              "given": "Daichi"
+            },
+            {
+              "family": "Nagao",
+              "given": "Kazuki"
+            },
+            {
+              "family": "Fukuda",
+              "given": "Naoya"
+            },
+            {
+              "family": "Fujii",
+              "given": "Fuminari"
+            },
+            {
+              "family": "Narita",
+              "given": "Kentaro"
+            },
+            {
+              "family": "Takeuchi",
+              "given": "Masami"
+            },
+            {
+              "family": "Takamatsu",
+              "given": "Hiroyuki"
+            },
+            {
+              "family": "Matsue",
+              "given": "Kosei"
+            }
+          ],
+          "doi": "10.1182/blood.2026033768",
+          "pmid": "42771591",
+          "url": "https://doi.org/10.1182/blood.2026033768",
+          "page": "3298-3310",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Observational study",
+          "tldr": "針對 352 位 newly diagnosed MM，作者結合 BMPC、MRI-TDV、PET-TMTV 與 serum sBCMA，以 PCA 及 unsupervised clustering 分出四種 phenotype。sBCMA 的預後關聯最強且一致，獨立於影像腫瘤體積；Sero-dominant 與 Dual-High 組的 12 個月 PFS 相近。作者認為此 multimodal 分類可作為 risk stratification 的合理架構。",
+          "tags": [
+            "Multiple myeloma",
+            "Soluble BCMA",
+            "Risk stratification",
+            "Multimodal imaging",
+            "Tumor burden"
+          ],
+          "key_findings": [
+            "具完整資料的病人依腫瘤體積（BMPC、TDV、TMTV）與 sBCMA 分為四型：Dual-High（高體積／高 sBCMA）、Sero-dominant（低體積／高 sBCMA）、Macro-dominant（高體積／低 sBCMA）、Dual-Low（低體積／低 sBCMA）。",
+            "早期治療失敗主要取決於 sBCMA 升高而非腫瘤體積：Sero-dominant 與 Dual-High 組腫瘤體積明顯不同，12 個月 PFS 卻相近。",
+            "Macro-dominant 型代表「spatial sequestration」：影像上腫瘤負荷廣泛，但解剖上仍侷限，沒有血行播散或 extramedullary spread。",
+            "Gain(1q21) 在 Macro-dominant 型的預後影響未達顯著，在 Sero-dominant 型則與較差的存活強烈相關。",
+            "作者結論：MM 的預後由實體腫瘤體積與 sBCMA 濃度的交互作用決定。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "BNP promotes platelet activation and thrombosis via its receptor NPRA: a paradigm shift from biomarker to effector",
+          "authors": [
+            "Yan Zhang",
+            "Guoying Zhang",
+            "Jiaqian Qi",
+            "Shahnaz Qadri",
+            "Sahelosadat Hajimirzaei",
+            "Zhuodong Chai",
+            "Yuqi Zhou",
+            "Ling Yang",
+            "Fatima Z. Alshbool",
+            "Yinan Wei",
+            "Fadi T. Khasawneh",
+            "Zhenyu Li"
+          ],
+          "authors_struct": [
+            {
+              "family": "Zhang",
+              "given": "Yan"
+            },
+            {
+              "family": "Zhang",
+              "given": "Guoying"
+            },
+            {
+              "family": "Qi",
+              "given": "Jiaqian"
+            },
+            {
+              "family": "Qadri",
+              "given": "Shahnaz"
+            },
+            {
+              "family": "Hajimirzaei",
+              "given": "Sahelosadat"
+            },
+            {
+              "family": "Chai",
+              "given": "Zhuodong"
+            },
+            {
+              "family": "Zhou",
+              "given": "Yuqi"
+            },
+            {
+              "family": "Yang",
+              "given": "Ling"
+            },
+            {
+              "family": "Alshbool",
+              "given": "Fatima Z."
+            },
+            {
+              "family": "Wei",
+              "given": "Yinan"
+            },
+            {
+              "family": "Khasawneh",
+              "given": "Fadi T."
+            },
+            {
+              "family": "Li",
+              "given": "Zhenyu"
+            }
+          ],
+          "doi": "10.1182/blood.2026035455",
+          "pmid": "42771581",
+          "url": "https://doi.org/10.1182/blood.2026035455",
+          "page": "3325-3338",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Basic / translational",
+          "tldr": "這篇 basic / translational study 以 in vitro 血小板實驗與 mouse thrombosis model 探討 BNP 的直接作用：BNP 提高血小板 cGMP 並促進 activation，經由 NPRA 加速 wild-type mice 血栓形成，NPRA-deficient mice 則無此促血栓作用。作者認為 BNP 可能不只是 biomarker，也可能直接增加 thrombotic risk。",
+          "tags": [
+            "BNP",
+            "NPRA",
+            "Platelet activation",
+            "Arterial thrombosis",
+            "cGMP signaling"
+          ],
+          "key_findings": [
+            "In vitro：BNP 顯著增加血小板細胞內 cGMP，並增強 aggregation、granule secretion、spreading 與 clot retraction。",
+            "血小板表現 BNP receptor NPRA；NPRA-deficient 血小板中，BNP 對 cGMP 生成與血小板 activation 的作用消失。",
+            "In vivo：在 FeCl₃ carotid injury 誘發的 arterial thrombosis model 與 thromboplastin 誘發的 pulmonary embolism model 中，BNP 加速 wild-type mice 的血栓形成。",
+            "NPRA-deficient mice 的 tail bleeding time 延長、血管損傷後 arterial occlusion 延遲，注射 BNP 也無法促進血栓。",
+            "作者認為此結果提供 cGMP 升高與 thrombosis 之間的潛在機轉連結。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Multimodal analysis of CD38 in T-cell acute lymphoblastic leukemia identifies combinatorial therapeutic strategies",
+          "authors": [
+            "Rawan Shraim",
+            "Gongping Shi",
+            "Yizhen Li",
+            "Jason Xu",
+            "Tori Fuller",
+            "Zachary Martinez",
+            "Logan McGrath",
+            "Richard Aplenc",
+            "Mitchell S. Cairo",
+            "Tina Glisovic-Aplenc",
+            "Saar I. Gill",
+            "Stephan A. Grupp",
+            "Michelle Hermiston",
+            "Michael Hogarty",
+            "Terzah M. Horton",
+            "Andrew Hughes",
+            "Carl June",
+            "Charles G. Mullighan",
+            "Haley Newman",
+            "Petri Pölönen",
+            "Edward Stadtmauer",
+            "Kai Tan",
+            "Sarah K. Tasian",
+            "Logan Teachey",
+            "Hailey Teachey",
+            "Christina S. Turn",
+            "Ruth W. Wang’ondu",
+            "Brent L. Wood",
+            "Gerald Wertheim",
+            "David T. Teachey",
+            "Jun J. Yang",
+            "Caroline Diorio"
+          ],
+          "authors_struct": [
+            {
+              "family": "Shraim",
+              "given": "Rawan"
+            },
+            {
+              "family": "Shi",
+              "given": "Gongping"
+            },
+            {
+              "family": "Li",
+              "given": "Yizhen"
+            },
+            {
+              "family": "Xu",
+              "given": "Jason"
+            },
+            {
+              "family": "Fuller",
+              "given": "Tori"
+            },
+            {
+              "family": "Martinez",
+              "given": "Zachary"
+            },
+            {
+              "family": "McGrath",
+              "given": "Logan"
+            },
+            {
+              "family": "Aplenc",
+              "given": "Richard"
+            },
+            {
+              "family": "Cairo",
+              "given": "Mitchell S."
+            },
+            {
+              "family": "Glisovic-Aplenc",
+              "given": "Tina"
+            },
+            {
+              "family": "Gill",
+              "given": "Saar I."
+            },
+            {
+              "family": "Grupp",
+              "given": "Stephan A."
+            },
+            {
+              "family": "Hermiston",
+              "given": "Michelle"
+            },
+            {
+              "family": "Hogarty",
+              "given": "Michael"
+            },
+            {
+              "family": "Horton",
+              "given": "Terzah M."
+            },
+            {
+              "family": "Hughes",
+              "given": "Andrew"
+            },
+            {
+              "family": "June",
+              "given": "Carl"
+            },
+            {
+              "family": "Mullighan",
+              "given": "Charles G."
+            },
+            {
+              "family": "Newman",
+              "given": "Haley"
+            },
+            {
+              "family": "Pölönen",
+              "given": "Petri"
+            },
+            {
+              "family": "Stadtmauer",
+              "given": "Edward"
+            },
+            {
+              "family": "Tan",
+              "given": "Kai"
+            },
+            {
+              "family": "Tasian",
+              "given": "Sarah K."
+            },
+            {
+              "family": "Teachey",
+              "given": "Logan"
+            },
+            {
+              "family": "Teachey",
+              "given": "Hailey"
+            },
+            {
+              "family": "Turn",
+              "given": "Christina S."
+            },
+            {
+              "family": "Wang’ondu",
+              "given": "Ruth W."
+            },
+            {
+              "family": "Wood",
+              "given": "Brent L."
+            },
+            {
+              "family": "Wertheim",
+              "given": "Gerald"
+            },
+            {
+              "family": "Teachey",
+              "given": "David T."
+            },
+            {
+              "family": "Yang",
+              "given": "Jun J."
+            },
+            {
+              "family": "Diorio",
+              "given": "Caroline"
+            }
+          ],
+          "doi": "10.1182/blood.2026034575",
+          "pmid": "42685004",
+          "url": "https://doi.org/10.1182/blood.2026034575",
+          "page": "3268-3279",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Basic / translational",
+          "tldr": "針對 pediatric T-ALL 的 CD38 multimodal analysis：bulk RNA-seq（1,335 例）、flow cytometry（150 例）與 CITE-seq（40 例）顯示 CD38 表現隨 subtype 而異、surface 表現廣泛。Preclinical 資料中，CD38 標靶併用 DFMO 改善 survival；daratumumab 併用 dasatinib 的 survival 優於 monotherapy。作者認為這些組合策略可強化 CD38-directed therapy 並降低 relapse 風險。",
+          "tags": [
+            "T-ALL",
+            "CD38",
+            "Daratumumab",
+            "Combination therapy",
+            "Multi-omics"
+          ],
+          "key_findings": [
+            "Bulk RNA-seq 分析 1,335 個 primary tumors，CD38 表現隨 genomic 與 immunophenotypic subtypes 而異；150 個 primary samples 的 flow cytometry 與 40 例 CITE-seq 顯示廣泛的 CD38 surface 表現。",
+            "Transcription factor CRISPR screen 找出 RUNX1、RUNX3、TP53 為 CD38 的 candidate positive regulators。",
+            "Cell lines 的 metabolomic profiling 顯示干擾 CD38 後 polyamine pathway 受影響；preclinical models 中，CD38 標靶併用 polyamine metabolism disruptor DFMO 改善 survival。",
+            "跨 primary tumors、cell lines 與 PDX models 的 transcriptomic data，CD38 loss 或 negativity 時 IL32 表現一致下降，支持 CD38 與 inflammatory signaling 的關聯。",
+            "多數 genomic subtypes 中 CD38 與 LCK 表現呈正相關，提示涉及 SRC kinase signaling；daratumumab 使 cell lines 的 LCK phosphorylation 增加，併用 dasatinib 的 survival 優於 monotherapy。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Development of Inno8, an orally administered factor VIIIa–mimetic antibody fragment for treatment of hemophilia A",
+          "authors": [
+            "Jacob Lund",
+            "Jais Rose Bjelke",
+            "Daniele Granata",
+            "Thomas Egebjerg",
+            "Pierre-Louis Bardonnet",
+            "Wang Zhuoran",
+            "Eva Johansson",
+            "Bjarne Rask Poulsen",
+            "Jakob Borre Dahl Nissen",
+            "Philip Jonas Sassene",
+            "Per Franklin Nielsen",
+            "Lars Jørgensen",
+            "Mads Bjelke",
+            "Pingping Chen",
+            "Esther Bloem",
+            "Mette Loftager",
+            "Kasper Lamberth",
+            "Katharina L. Kopp",
+            "Helle Demuth",
+            "Per-Olof Wahlund",
+            "Mie Mandal Mortensen",
+            "Birgitte Nissen",
+            "Mahdieh Dagina Pedersen",
+            "Emma Balantic-Nielsen",
+            "Michael Monrad Grandal",
+            "Anne Westall",
+            "Andreas Vegge"
+          ],
+          "authors_struct": [
+            {
+              "family": "Lund",
+              "given": "Jacob"
+            },
+            {
+              "family": "Bjelke",
+              "given": "Jais Rose"
+            },
+            {
+              "family": "Granata",
+              "given": "Daniele"
+            },
+            {
+              "family": "Egebjerg",
+              "given": "Thomas"
+            },
+            {
+              "family": "Bardonnet",
+              "given": "Pierre-Louis"
+            },
+            {
+              "family": "Zhuoran",
+              "given": "Wang"
+            },
+            {
+              "family": "Johansson",
+              "given": "Eva"
+            },
+            {
+              "family": "Poulsen",
+              "given": "Bjarne Rask"
+            },
+            {
+              "family": "Nissen",
+              "given": "Jakob Borre Dahl"
+            },
+            {
+              "family": "Sassene",
+              "given": "Philip Jonas"
+            },
+            {
+              "family": "Nielsen",
+              "given": "Per Franklin"
+            },
+            {
+              "family": "Jørgensen",
+              "given": "Lars"
+            },
+            {
+              "family": "Bjelke",
+              "given": "Mads"
+            },
+            {
+              "family": "Chen",
+              "given": "Pingping"
+            },
+            {
+              "family": "Bloem",
+              "given": "Esther"
+            },
+            {
+              "family": "Loftager",
+              "given": "Mette"
+            },
+            {
+              "family": "Lamberth",
+              "given": "Kasper"
+            },
+            {
+              "family": "Kopp",
+              "given": "Katharina L."
+            },
+            {
+              "family": "Demuth",
+              "given": "Helle"
+            },
+            {
+              "family": "Wahlund",
+              "given": "Per-Olof"
+            },
+            {
+              "family": "Mortensen",
+              "given": "Mie Mandal"
+            },
+            {
+              "family": "Nissen",
+              "given": "Birgitte"
+            },
+            {
+              "family": "Pedersen",
+              "given": "Mahdieh Dagina"
+            },
+            {
+              "family": "Balantic-Nielsen",
+              "given": "Emma"
+            },
+            {
+              "family": "Grandal",
+              "given": "Michael Monrad"
+            },
+            {
+              "family": "Westall",
+              "given": "Anne"
+            },
+            {
+              "family": "Vegge",
+              "given": "Andreas"
+            }
+          ],
+          "doi": "10.1182/blood.2026034676",
+          "pmid": "42784525",
+          "url": "https://doi.org/10.1182/blood.2026034676",
+          "page": "3353-3364",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Basic / translational",
+          "tldr": "Preclinical 研究開發口服 FVIIIa-mimetic bispecific antibody fragment Inno8，供 hemophilia A 治療。In vitro potency 平均為 sequence-identical emicizumab analogue 的 90 倍；含 SNAC 與 niacinamide 的錠劑在 beagle dogs 的 oral bioavailability 為 0.215%、half-life 115 小時。作者認為仍待臨床評估，可能成為非侵入性 prophylaxis。",
+          "tags": [
+            "Hemophilia A",
+            "FVIIIa-mimetic antibody",
+            "Oral biologics",
+            "Antibody engineering",
+            "Preclinical"
+          ],
+          "key_findings": [
+            "Inno8 是由兩個 variable domains of heavy-chain antibodies 組成的 bispecific single-chain antibody fragment，橋接 FIXa 與 FX 以模擬 FVIIIa 功能；源自 llama 與 alpaca immunization，再經 structure-guided 與 machine learning-assisted engineering 最佳化，並以 site-specific fatty acid conjugation 延長 systemic exposure。",
+            "以 HA plasma 與 whole blood 進行 thrombin generation assays 及 thromboelastography 評估 procoagulant activity；Inno8 的 in vitro potency 平均比 sequence-identical emicizumab analogue 高 90 倍。",
+            "降低 isoelectric point (pI) 使 rats 的 oral exposure 增加約 10 倍。",
+            "含 permeation enhancer SNAC 與 niacinamide 的錠劑在 beagle dogs 達到顯著的 oral bioavailability（給藥後禁食 4 小時為 0.215%），half-life 為 115 小時。",
+            "Inno8 目前在臨床評估中，已完成 first-in-human dosing（VOYAGER1, NCT06649630）；作者認為待進一步臨床評估，可能代表 biologics 開發的進展，並成為 HA 的非侵入性 prophylactic therapy。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "sBCMA: missing puzzle piece in multiple myeloma",
+          "authors": [
+            "Maximilian Merz"
+          ],
+          "authors_struct": [
+            {
+              "family": "Merz",
+              "given": "Maximilian"
+            }
+          ],
+          "doi": "10.1182/blood.2026036191",
+          "pmid": "",
+          "url": "https://doi.org/10.1182/blood.2026036191",
+          "page": "3213-3214",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "DMT1 facilitates heme-iron absorption in rats and mice",
+          "authors": [
+            "Yue He",
+            "Jacob S. Shine",
+            "Sitara Sriram",
+            "Li-Ying Kuo",
+            "Melissa Fraga",
+            "Laura M. Garrick",
+            "Michael D. Garrick",
+            "Iqbal Hamza",
+            "James F. Collins"
+          ],
+          "authors_struct": [
+            {
+              "family": "He",
+              "given": "Yue"
+            },
+            {
+              "family": "Shine",
+              "given": "Jacob S."
+            },
+            {
+              "family": "Sriram",
+              "given": "Sitara"
+            },
+            {
+              "family": "Kuo",
+              "given": "Li-Ying"
+            },
+            {
+              "family": "Fraga",
+              "given": "Melissa"
+            },
+            {
+              "family": "Garrick",
+              "given": "Laura M."
+            },
+            {
+              "family": "Garrick",
+              "given": "Michael D."
+            },
+            {
+              "family": "Hamza",
+              "given": "Iqbal"
+            },
+            {
+              "family": "Collins",
+              "given": "James F."
+            }
+          ],
+          "doi": "10.1182/blood.2026034352",
+          "pmid": "42826159",
+          "url": "https://doi.org/10.1182/blood.2026034352",
+          "page": "3348-3352",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Basic / translational",
+          "tldr": "以 Belgrade（b）rat（DMT1 蛋白功能異常）與 intestine-specific DMT1 KO mice 檢驗 DMT1 在 heme-iron（HI）吸收的角色。缺鐵貧血下，口服 59Fe-heme 24 小時吸收率：+/b 對照組 10.8%、b/b 組 1.4%。作者結論：DMT1 促進 HI 與 nonheme iron（NHI）兩種主要膳食鐵的吸收。",
+          "tags": [
+            "Heme-iron absorption",
+            "DMT1",
+            "Iron metabolism",
+            "Animal models"
+          ],
+          "key_findings": [
+            "以放射標記的 donor rat RBC 做 HI 吸收實驗，約 98% 的鐵為 HI，>94% 的放射活性位於 59Fe-heme。",
+            "缺鐵貧血 rat 口服 59Fe-heme 後 24 小時內，+/b 對照組吸收 10.8%，b/b 組吸收 1.4%（下降 8 倍）。",
+            "兩組 rat 的 serum hepcidin 濃度沒有差異，且比 controls 低 10 倍。",
+            "剔除腸道 DMT1 的青春期 mice，斷奶後不論給予 NHI 或 HI 飲食，皆出現 iron-restricted erythropoiesis 與嚴重貧血。",
+            "缺鐵貧血 mice 要上調 59Fe-heme 吸收，也需要 DMT1。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "A biologic pill for hemophilia A?",
+          "authors": [
+            "Johnny N. Mahlangu"
+          ],
+          "authors_struct": [
+            {
+              "family": "Mahlangu",
+              "given": "Johnny N."
+            }
+          ],
+          "doi": "10.1182/blood.2026036440",
+          "pmid": "",
+          "url": "https://doi.org/10.1182/blood.2026036440",
+          "page": "3218-3220",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Endotheliopathy and VWF-ADAMTS13 axis dysfunction in VEXAS thrombogenicity",
+          "authors": [
+            "Anne-Marije Hulshof",
+            "Emma M. Groarke",
+            "Sonja Schneppenheim",
+            "Jochen Wilhelm",
+            "Bhavisha A. Patel",
+            "Diego Quinones Raffo",
+            "Alice Fike",
+            "Peter C. Grayson",
+            "Shouguo Gao",
+            "Zhijie Wu",
+            "Neal S. Young",
+            "Ellie Karampini",
+            "Gemma Leon",
+            "Caoimhe Dowd",
+            "Timon Albrecht",
+            "Ciara Byrne",
+            "Roger J. S. Preston",
+            "Ferdows Atiq",
+            "James S. O’Donnell"
+          ],
+          "authors_struct": [
+            {
+              "family": "Hulshof",
+              "given": "Anne-Marije"
+            },
+            {
+              "family": "Groarke",
+              "given": "Emma M."
+            },
+            {
+              "family": "Schneppenheim",
+              "given": "Sonja"
+            },
+            {
+              "family": "Wilhelm",
+              "given": "Jochen"
+            },
+            {
+              "family": "Patel",
+              "given": "Bhavisha A."
+            },
+            {
+              "family": "Quinones Raffo",
+              "given": "Diego"
+            },
+            {
+              "family": "Fike",
+              "given": "Alice"
+            },
+            {
+              "family": "Grayson",
+              "given": "Peter C."
+            },
+            {
+              "family": "Gao",
+              "given": "Shouguo"
+            },
+            {
+              "family": "Wu",
+              "given": "Zhijie"
+            },
+            {
+              "family": "Young",
+              "given": "Neal S."
+            },
+            {
+              "family": "Karampini",
+              "given": "Ellie"
+            },
+            {
+              "family": "Leon",
+              "given": "Gemma"
+            },
+            {
+              "family": "Dowd",
+              "given": "Caoimhe"
+            },
+            {
+              "family": "Albrecht",
+              "given": "Timon"
+            },
+            {
+              "family": "Byrne",
+              "given": "Ciara"
+            },
+            {
+              "family": "Preston",
+              "given": "Roger J. S."
+            },
+            {
+              "family": "Atiq",
+              "given": "Ferdows"
+            },
+            {
+              "family": "O’Donnell",
+              "given": "James S."
+            }
+          ],
+          "doi": "10.1182/blood.2026035534",
+          "pmid": "42809655",
+          "url": "https://doi.org/10.1182/blood.2026035534",
+          "page": "3365-3374",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Observational study",
+          "tldr": "針對 40 位帶有 pathological UBA1 variants 的 VEXAS syndrome 病人 cohort，其中 21 位（52.5%）發生 thrombotic events。相較 age-matched controls，VEXAS 病人 plasma VWF 與 FVIII activity 上升，thrombin generation 與 APCR 顯著增加。作者結論：VEXAS 與顯著的 EC activation 及 endotheliopathy 相關。",
+          "tags": [
+            "VEXAS syndrome",
+            "Thrombosis",
+            "Endotheliopathy",
+            "VWF-ADAMTS13 axis",
+            "Thrombin generation"
+          ],
+          "key_findings": [
+            "VEXAS 病人的 plasma VWF propeptide 與 angiopoietin II 濃度顯著上升，符合 EC activation 與 Weibel Palade body exocytosis。",
+            "VEXAS 病人出現 high molecular weight VWF multimers 堆積。",
+            "相較 controls，VEXAS 病人的 soluble VCAM-1 與 sTM 濃度顯著較高，符合持續中的 endotheliopathy。",
+            "作者結論：EC activation 與 endotheliopathy 導致 VWF 的量與質改變、FVIII 上升、thrombin generation 增強及 APCR phenotype；針對 EC 和／或 VWF-ADAMTS13 axis 的治療是否有助於 VEXAS 處置，仍需進一步研究。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Fetal anemia and hemodynamic adaptation in hemoglobin H disease: a longitudinal prospective study",
+          "authors": [
+            "Theera Tongsong",
+            "Suchaya Luewan",
+            "Pimlak Charoenkwan",
+            "Chanane Wanapirak",
+            "Supatra Sirichotiyakul",
+            "Pakorn Chaksuwat",
+            "Rajavadi Tanvisut",
+            "Wisit Chankhunaphas",
+            "Phenphan Santanapipatkul",
+            "Panwad Harn-a-morn",
+            "Nitchanut Chaipongpun",
+            "Krittaya Phirom",
+            "Srimeunwai Ake-sittipaisarn",
+            "Panisa Hantrakun",
+            "Rapeepat Auekitrungrueng"
+          ],
+          "authors_struct": [
+            {
+              "family": "Tongsong",
+              "given": "Theera"
+            },
+            {
+              "family": "Luewan",
+              "given": "Suchaya"
+            },
+            {
+              "family": "Charoenkwan",
+              "given": "Pimlak"
+            },
+            {
+              "family": "Wanapirak",
+              "given": "Chanane"
+            },
+            {
+              "family": "Sirichotiyakul",
+              "given": "Supatra"
+            },
+            {
+              "family": "Chaksuwat",
+              "given": "Pakorn"
+            },
+            {
+              "family": "Tanvisut",
+              "given": "Rajavadi"
+            },
+            {
+              "family": "Chankhunaphas",
+              "given": "Wisit"
+            },
+            {
+              "family": "Santanapipatkul",
+              "given": "Phenphan"
+            },
+            {
+              "family": "Harn-a-morn",
+              "given": "Panwad"
+            },
+            {
+              "family": "Chaipongpun",
+              "given": "Nitchanut"
+            },
+            {
+              "family": "Phirom",
+              "given": "Krittaya"
+            },
+            {
+              "family": "Ake-sittipaisarn",
+              "given": "Srimeunwai"
+            },
+            {
+              "family": "Hantrakun",
+              "given": "Panisa"
+            },
+            {
+              "family": "Auekitrungrueng",
+              "given": "Rapeepat"
+            }
+          ],
+          "doi": "10.1182/blood.2026034839",
+          "pmid": "42821741",
+          "url": "https://doi.org/10.1182/blood.2026034839",
+          "page": "3339-3347",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Observational study",
+          "tldr": "Longitudinal prospective study：389 個 at-risk pregnancies 中有 60 位 Hb H-del、22 位 Hb H-CS 胎兒。MCA-PSV>1.5 MoM 比例 Hb H-CS 組 22.7%、Hb H-del 組 13.6%；hydrops 為 Hb H-CS 組 8.3%、Hb H-del 組 1.7%。作者結論：mid-gestation 後 fetal anemia 與 cardiac overload 加劇，Hb H-CS 更嚴重。",
+          "tags": [
+            "Hb H disease",
+            "Fetal anemia",
+            "MCA-PSV",
+            "Fetal echocardiography",
+            "Alpha-thalassemia"
+          ],
+          "key_findings": [
+            "經 α-thalassemia carrier screening 找出 at-risk pregnancies，prospective 連續以 MCA-PSV 評估 fetal anemia、以 fetal echocardiography 評估 hemodynamics，有適應症時做 cordocentesis 與 IUT。",
+            "Affected fetuses 的 MCA-PSV MoM 顯著升高，Hb H-CS 尤其明顯；MCA-PSV 於 mid-gestation 後上升，late second 至 early third trimester 達最高，近足月時部分回復正常。",
+            "Cardiac enlargement、Tei index 與 cardiac output 顯著增加，Hb H-CS 胎兒更明顯。",
+            "以 MCA-PSV>1.5 MoM 代表的 significant anemia：Hb H-CS 組 22.7%、Hb H-del 組 13.6%；hydrops：Hb H-CS 組 8.3%、Hb H-del 組 1.7%。",
+            "作者認為結果支持將 antenatal assessment 納入 Hb H disease 妊娠照護，並支持進一步評估特定個案的 proactive intrauterine management 策略。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "R-spondin 2 regulates the regeneration of the hematopoietic stem cell niche",
+          "authors": [
+            "Vanessa Montinelli",
+            "Samantha Grohe",
+            "Xue Ying Song",
+            "Jacqueline Turnlund",
+            "Hannah Hackbart",
+            "Joshua Sasine",
+            "Morgan Brady",
+            "Masahiro Muraoka",
+            "Rucha Kadam",
+            "Flavia D. Cavicchioli",
+            "Sage Kang",
+            "Ashley Dawson",
+            "Mimoli Uehara",
+            "Courtny Dizon",
+            "Kurt D. Hankenson",
+            "Theresa Krack",
+            "Peibin Yue",
+            "Yuwei He",
+            "John P. Chute"
+          ],
+          "authors_struct": [
+            {
+              "family": "Montinelli",
+              "given": "Vanessa"
+            },
+            {
+              "family": "Grohe",
+              "given": "Samantha"
+            },
+            {
+              "family": "Song",
+              "given": "Xue Ying"
+            },
+            {
+              "family": "Turnlund",
+              "given": "Jacqueline"
+            },
+            {
+              "family": "Hackbart",
+              "given": "Hannah"
+            },
+            {
+              "family": "Sasine",
+              "given": "Joshua"
+            },
+            {
+              "family": "Brady",
+              "given": "Morgan"
+            },
+            {
+              "family": "Muraoka",
+              "given": "Masahiro"
+            },
+            {
+              "family": "Kadam",
+              "given": "Rucha"
+            },
+            {
+              "family": "Cavicchioli",
+              "given": "Flavia D."
+            },
+            {
+              "family": "Kang",
+              "given": "Sage"
+            },
+            {
+              "family": "Dawson",
+              "given": "Ashley"
+            },
+            {
+              "family": "Uehara",
+              "given": "Mimoli"
+            },
+            {
+              "family": "Dizon",
+              "given": "Courtny"
+            },
+            {
+              "family": "Hankenson",
+              "given": "Kurt D."
+            },
+            {
+              "family": "Krack",
+              "given": "Theresa"
+            },
+            {
+              "family": "Yue",
+              "given": "Peibin"
+            },
+            {
+              "family": "He",
+              "given": "Yuwei"
+            },
+            {
+              "family": "Chute",
+              "given": "John P."
+            }
+          ],
+          "doi": "10.1182/blood.2025032421",
+          "pmid": "42462108",
+          "url": "https://doi.org/10.1182/blood.2025032421",
+          "page": "3254-3267",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Basic / translational",
+          "tldr": "小鼠 basic study：從 BM EC conditional deletion Rspo2 後，TBI 後的 HSC regeneration 受損且 HSC survival 下降，BM vascular niche regeneration 延遲。反之，systemic 給予 R spondin 2 可讓照射小鼠的 BM sinusoidal vascular niche 提早恢復、加速 HSC pool regeneration。作者認為 BM EC 可能經由分泌 R spondin 2 調控此 niche 的再生。",
+          "tags": [
+            "HSC niche",
+            "R-spondin 2",
+            "Bone marrow endothelium",
+            "Hematopoietic regeneration",
+            "Total body irradiation"
+          ],
+          "key_findings": [
+            "BM EC conditional deletion Rspo2 的小鼠在 TBI 後 HSC regeneration 受損，並伴隨 HSC survival 下降。",
+            "缺乏 EC Rspo2 表現的小鼠，TBI 後 BM vascular niche regeneration 延遲，且 Rspo2-deficient BM EC 呈現 angiogenesis 缺陷。",
+            "Systemic 給予 R spondin 2 使照射小鼠的 BM sinusoidal vascular niche 提早恢復，並增強 BM EC angiogenesis。",
+            "接受 R spondin 2 治療的小鼠，HSC pool regeneration 加速。",
+            "作者結論：研究結果提示 BM EC 經由分泌 R spondin 2 調控 BM sinusoidal vascular niche 的再生。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "IDH3 debuts as a novel factor in LSC survival and response",
+          "authors": [
+            "Linde A. Miles"
+          ],
+          "authors_struct": [
+            {
+              "family": "Miles",
+              "given": "Linde A."
+            }
+          ],
+          "doi": "10.1182/blood.2026036237",
+          "pmid": "",
+          "url": "https://doi.org/10.1182/blood.2026036237",
+          "page": "3214-3215",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "CD38 in T-ALL: a moving target",
+          "authors": [
+            "Nicolas Boissel"
+          ],
+          "authors_struct": [
+            {
+              "family": "Boissel",
+              "given": "Nicolas"
+            }
+          ],
+          "doi": "10.1182/blood.2026036069",
+          "pmid": "",
+          "url": "https://doi.org/10.1182/blood.2026036069",
+          "page": "3210-3211",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Efficacy and safety of tirabrutinib monotherapy for relapsed/refractory primary CNS lymphoma: PROSPECT phase 2 trial",
+          "authors": [
+            "Christian Grommes",
+            "Lakshmi Nayak",
+            "Avyakta Kallam",
+            "David Peereboom",
+            "Prakash Ambady",
+            "Joe Mendez",
+            "Dawit Aregawi",
+            "Ashley Sumrall",
+            "Antonio Omuro",
+            "Fabio Iwamoto",
+            "Jörg Dietrich",
+            "Yoshie Umemura",
+            "Reinhold Munker",
+            "Ugonma Chukwueke",
+            "Lauren R. Schaff",
+            "Andrew Ip",
+            "Neel K. Gupta",
+            "Jan Drappatz",
+            "Vyshak A. Venur",
+            "Katherine B. Peters",
+            "Ka-Wai Grace Ho",
+            "Ryan Merrell",
+            "Sergio Prados",
+            "Akira Takazawa",
+            "Arata Aoi",
+            "Tracy T. Batchelor"
+          ],
+          "authors_struct": [
+            {
+              "family": "Grommes",
+              "given": "Christian"
+            },
+            {
+              "family": "Nayak",
+              "given": "Lakshmi"
+            },
+            {
+              "family": "Kallam",
+              "given": "Avyakta"
+            },
+            {
+              "family": "Peereboom",
+              "given": "David"
+            },
+            {
+              "family": "Ambady",
+              "given": "Prakash"
+            },
+            {
+              "family": "Mendez",
+              "given": "Joe"
+            },
+            {
+              "family": "Aregawi",
+              "given": "Dawit"
+            },
+            {
+              "family": "Sumrall",
+              "given": "Ashley"
+            },
+            {
+              "family": "Omuro",
+              "given": "Antonio"
+            },
+            {
+              "family": "Iwamoto",
+              "given": "Fabio"
+            },
+            {
+              "family": "Dietrich",
+              "given": "Jörg"
+            },
+            {
+              "family": "Umemura",
+              "given": "Yoshie"
+            },
+            {
+              "family": "Munker",
+              "given": "Reinhold"
+            },
+            {
+              "family": "Chukwueke",
+              "given": "Ugonma"
+            },
+            {
+              "family": "Schaff",
+              "given": "Lauren R."
+            },
+            {
+              "family": "Ip",
+              "given": "Andrew"
+            },
+            {
+              "family": "Gupta",
+              "given": "Neel K."
+            },
+            {
+              "family": "Drappatz",
+              "given": "Jan"
+            },
+            {
+              "family": "Venur",
+              "given": "Vyshak A."
+            },
+            {
+              "family": "Peters",
+              "given": "Katherine B."
+            },
+            {
+              "family": "Ho",
+              "given": "Ka-Wai Grace"
+            },
+            {
+              "family": "Merrell",
+              "given": "Ryan"
+            },
+            {
+              "family": "Prados",
+              "given": "Sergio"
+            },
+            {
+              "family": "Takazawa",
+              "given": "Akira"
+            },
+            {
+              "family": "Aoi",
+              "given": "Arata"
+            },
+            {
+              "family": "Batchelor",
+              "given": "Tracy T."
+            }
+          ],
+          "doi": "10.1182/blood.2026034926",
+          "pmid": "42821736",
+          "url": "https://doi.org/10.1182/blood.2026034926",
+          "page": "3241-3253",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Clinical trial",
+          "tldr": "Open-label phase 2 PROSPECT trial（US），48 位曾接受 ≥1 線 high-dose methotrexate-based therapy 後惡化的 R/R PCNSL 成人，使用 tirabrutinib 480 mg 每日一次。Primary endpoint ORR 67%（95% CI 52-80），CR rate 44%，median DOR 9.3 個月。作者結論：反應快速且持久，安全性良好。",
+          "tags": [
+            "PCNSL",
+            "tirabrutinib",
+            "BTK inhibitor",
+            "Relapsed/refractory",
+            "Phase 2 trial"
+          ],
+          "key_findings": [
+            "納入 48 位病人，median follow-up 11.5 個月；由 independent review committee 評估，ORR 67%（95% CI 52-80），CR rate 44%（95% CI 29-59）。",
+            "Median DOR 9.3 個月（95% CI 4.6-14.6），median TTR 1.0 個月（range 0.9-3.7）。",
+            "Treatment-related TEAEs 發生於 36 位（75%），常見為 anemia（19%）、maculopapular rash（17%），fatigue、neutropenia、lymphocytopenia、pruritus 與 other rash 各 15%。",
+            "Grade ≥3 treatment-related TEAEs 發生於 13 位（27%），最常見為 neutropenia（8%）與 maculopapular rash（6%）；1 例 treatment-related death（bronchopulmonary aspergillosis）。",
+            "作者結論：R/R PCNSL 病人使用每日一次口服 tirabrutinib monotherapy 可達快速且持久的反應，並呈現 favorable safety profile。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "R-spondin-2: an angiocrine call up for hematopoietic rescue",
+          "authors": [
+            "Pouneh Kermani",
+            "Shahin Rafii"
+          ],
+          "authors_struct": [
+            {
+              "family": "Kermani",
+              "given": "Pouneh"
+            },
+            {
+              "family": "Rafii",
+              "given": "Shahin"
+            }
+          ],
+          "doi": "10.1182/blood.2026035379",
+          "pmid": "",
+          "url": "https://doi.org/10.1182/blood.2026035379",
+          "page": "3208-3210",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "IDH3 regulates citrate homeostasis to control metabolic fitness and venetoclax resistance of AML stem cells",
+          "authors": [
+            "Aykut Demir",
+            "Maximilian Mönnig",
+            "Nesrine Aroua",
+            "Eleni Besiridou",
+            "Valentin Schmidt",
+            "Kristina Müller",
+            "Simon Renders",
+            "Fabian Schulte",
+            "Alireza Pouya",
+            "Alexander Waclawiczek",
+            "Aino-Maija Leppä",
+            "Karolin Stumpf",
+            "Markus Sohn",
+            "Dominic Depke",
+            "Patrick Wuchter",
+            "Darja Karpova",
+            "Elisa Donato",
+            "Halvard Bonig",
+            "Carolin Andresen",
+            "Michael Büttner",
+            "Gernot Poschet",
+            "Daniel Hübschmann",
+            "Nicola Zamboni",
+            "Tim Sauer",
+            "Andreas Trumpp",
+            "Carsten Müller-Tidow",
+            "Simon Raffel"
+          ],
+          "authors_struct": [
+            {
+              "family": "Demir",
+              "given": "Aykut"
+            },
+            {
+              "family": "Mönnig",
+              "given": "Maximilian"
+            },
+            {
+              "family": "Aroua",
+              "given": "Nesrine"
+            },
+            {
+              "family": "Besiridou",
+              "given": "Eleni"
+            },
+            {
+              "family": "Schmidt",
+              "given": "Valentin"
+            },
+            {
+              "family": "Müller",
+              "given": "Kristina"
+            },
+            {
+              "family": "Renders",
+              "given": "Simon"
+            },
+            {
+              "family": "Schulte",
+              "given": "Fabian"
+            },
+            {
+              "family": "Pouya",
+              "given": "Alireza"
+            },
+            {
+              "family": "Waclawiczek",
+              "given": "Alexander"
+            },
+            {
+              "family": "Leppä",
+              "given": "Aino-Maija"
+            },
+            {
+              "family": "Stumpf",
+              "given": "Karolin"
+            },
+            {
+              "family": "Sohn",
+              "given": "Markus"
+            },
+            {
+              "family": "Depke",
+              "given": "Dominic"
+            },
+            {
+              "family": "Wuchter",
+              "given": "Patrick"
+            },
+            {
+              "family": "Karpova",
+              "given": "Darja"
+            },
+            {
+              "family": "Donato",
+              "given": "Elisa"
+            },
+            {
+              "family": "Bonig",
+              "given": "Halvard"
+            },
+            {
+              "family": "Andresen",
+              "given": "Carolin"
+            },
+            {
+              "family": "Büttner",
+              "given": "Michael"
+            },
+            {
+              "family": "Poschet",
+              "given": "Gernot"
+            },
+            {
+              "family": "Hübschmann",
+              "given": "Daniel"
+            },
+            {
+              "family": "Zamboni",
+              "given": "Nicola"
+            },
+            {
+              "family": "Sauer",
+              "given": "Tim"
+            },
+            {
+              "family": "Trumpp",
+              "given": "Andreas"
+            },
+            {
+              "family": "Müller-Tidow",
+              "given": "Carsten"
+            },
+            {
+              "family": "Raffel",
+              "given": "Simon"
+            }
+          ],
+          "doi": "10.1182/blood.2026034181",
+          "pmid": "42752592",
+          "url": "https://doi.org/10.1182/blood.2026034181",
+          "page": "3311-3324",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Basic / translational",
+          "tldr": "Basic / translational study 指出 TCA cycle 酵素 IDH3 是維持 AML LSC 的關鍵且具選擇性的調控者。IDH3A knockdown 使 citrate 堆積、降低 TCA cycle flux，損害 AML engraftment 但不影響健康造血，並在 in vitro 與 in vivo 提高對 venetoclax 的敏感性。作者建議以 IDH3A-citrate axis 為標靶，克服 Ven/Aza 抗藥性。",
+          "tags": [
+            "AML",
+            "Leukemic stem cells",
+            "IDH3",
+            "Venetoclax resistance",
+            "Cancer metabolism"
+          ],
+          "key_findings": [
+            "IDH3 在 LSC 的表現量高於健康 HSPC；在 AML 病人，TCA cycle 活性與較差的臨床預後相關。",
+            "IDH3A（此 complex 的催化 subunit）knockdown 損害 AML 的 colony-forming potential、bone marrow organoid 與 in vivo engraftment，健康造血則未受影響。",
+            "機轉上，TCA cycle flux 下降與細胞內 citrate 堆積損害 glycolysis 及 oxidative phosphorylation，引發能量危機，活化 AMPK、抑制 mTORC1，導致 translation 活性下降與 anti-apoptotic proteins 失衡。",
+            "臨床 cohort 中，Ven/Aza 抗藥病人的 LSC 呈現 TCA cycle 與 glycolysis 活躍的 transcriptomic programs。",
+            "作者結論：IDH3 是 LSC 的 metabolic rheostat，建議以 IDH3A-citrate axis 為標靶克服 AML 病人的 Ven/Aza 抗藥性。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Should Hb H disease management begin prenatally?",
+          "authors": [
+            "Sylvia T. Singer"
+          ],
+          "authors_struct": [
+            {
+              "family": "Singer",
+              "given": "Sylvia T."
+            }
+          ],
+          "doi": "10.1182/blood.2026036371",
+          "pmid": "",
+          "url": "https://doi.org/10.1182/blood.2026036371",
+          "page": "3217-3218",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Diagnosis and management of chronic lymphocytic leukemia with TP53 loss of function in the novel-agent era",
+          "authors": [
+            "Constantine S. Tam",
+            "John F. Seymour",
+            "Piers Blombery"
+          ],
+          "authors_struct": [
+            {
+              "family": "Tam",
+              "given": "Constantine S."
+            },
+            {
+              "family": "Seymour",
+              "given": "John F."
+            },
+            {
+              "family": "Blombery",
+              "given": "Piers"
+            }
+          ],
+          "doi": "10.1182/blood.2026033293",
+          "pmid": "42832420",
+          "url": "https://doi.org/10.1182/blood.2026033293",
+          "page": "3225-3232",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Review / Guideline",
+          "tldr": "本篇 review 討論 novel-agent era 中 TP53-LoF CLL 的診斷與治療：TP53-LoF 仍是最重要的單一 prognostic factor，檢測須同時看 gene deletion 與 mutation。Continuous cBTKi（尤其 frontline）median PFS 約 7 年，為目前 de-facto standard；fixed-duration venetoclax 併用療法在此族群 uMRD 達成較慢、PFS 較短。",
+          "tags": [
+            "CLL",
+            "TP53",
+            "BTK inhibitor",
+            "venetoclax",
+            "MRD"
+          ],
+          "key_findings": [
+            "完整評估 TP53-LoF 需同時檢測 gene deletion 與 mutation；過去此類病人接受 chemoimmunotherapy 預後差、存活短。",
+            "多項研究顯示 continuous cBTKi 有效，尤其在 frontline，median PFS 約 7 年，作者認為是目前 de-facto standard。",
+            "Venetoclax 併 obinutuzumab 或併 cBTKi 的 fixed-duration regimen，在 TP53-LoF CLL 的反應較慢、達 uMRD 時間較長、PFS 較短。",
+            "早期資料顯示多數病人對 retreatment 有反應，但尚無 TP53-LoF subgroup 的資料；作者認為採用 fixed-duration regimen 須審慎權衡長期 cBTKi 的風險與效益，並接受此不確定性。",
+            "作者指出 uMRD 是此族群的重要 endpoint；針對 detectable MRD 或 high-risk genomics 病人的 consolidation 策略 clinical trial，對 TP53-LoF CLL 可能特別有影響力。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "DDX41 : from inherited risk to unexpected hope",
+          "authors": [
+            "Piyanuch Kongtim",
+            "Stefan O. Ciurea"
+          ],
+          "authors_struct": [
+            {
+              "family": "Kongtim",
+              "given": "Piyanuch"
+            },
+            {
+              "family": "Ciurea",
+              "given": "Stefan O."
+            }
+          ],
+          "doi": "10.1182/blood.2026036707",
+          "pmid": "",
+          "url": "https://doi.org/10.1182/blood.2026036707",
+          "page": "3222-3223",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Vasculopathy of VEXAS syndrome: feed-forward thrombogenesis",
+          "authors": [
+            "Richard C. Becker"
+          ],
+          "authors_struct": [
+            {
+              "family": "Becker",
+              "given": "Richard C."
+            }
+          ],
+          "doi": "10.1182/blood.2026036445",
+          "pmid": "",
+          "url": "https://doi.org/10.1182/blood.2026036445",
+          "page": "3220-3222",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Beyond biomarkers: BNP directly drives thrombosis",
+          "authors": [
+            "Roberto Carnevale"
+          ],
+          "authors_struct": [
+            {
+              "family": "Carnevale",
+              "given": "Roberto"
+            }
+          ],
+          "doi": "10.1182/blood.2026036386",
+          "pmid": "",
+          "url": "https://doi.org/10.1182/blood.2026036386",
+          "page": "3216-3217",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "STAG2 deficiency in ALK+ anaplastic large cell lymphoma",
+          "authors": [
+            "Danilo Fiore"
+          ],
+          "authors_struct": [
+            {
+              "family": "Fiore",
+              "given": "Danilo"
+            }
+          ],
+          "doi": "10.1182/blood.2026036209",
+          "pmid": "",
+          "url": "https://doi.org/10.1182/blood.2026036209",
+          "page": "3211-3212",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "BTK inhibition in primary CNS lymphoma: a prospect delayed",
+          "authors": [
+            "Jan-Michel Heger"
+          ],
+          "authors_struct": [
+            {
+              "family": "Heger",
+              "given": "Jan-Michel"
+            }
+          ],
+          "doi": "10.1182/blood.2026036370",
+          "pmid": "",
+          "url": "https://doi.org/10.1182/blood.2026036370",
+          "page": "3207-3208",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "STAG2 mutations fine-tune the ALK-driven oncogenic program in ALK+ anaplastic large cell lymphoma",
+          "authors": [
+            "Rosalie Borry",
+            "François Vilcot",
+            "Bruno Tesson",
+            "Josquin Moraly",
+            "Elisa Fabiole",
+            "Alexandre Boullé",
+            "Zakia Aid",
+            "Maria Emilia Puig Lombardi",
+            "Rania Sellami",
+            "Charlotte Degoutte",
+            "Alice Darchen",
+            "Layla Veleanu",
+            "Maxime Heintzé",
+            "Léonardo Panunzi",
+            "Marie As",
+            "Carine Giovannangeli",
+            "Nicolas Cagnard",
+            "Vahid Asnafi",
+            "Ludovic Lhermitte",
+            "Lucile Couronné",
+            "Didier Surdez",
+            "Kevin Muller",
+            "Eddy Pasquier",
+            "Marion Le Grand",
+            "Patrick Revy",
+            "Thomas Mercher",
+            "Laurence Lamant",
+            "Loélia Babin",
+            "Fabienne Meggetto",
+            "David Sibon",
+            "Erika Brunet"
+          ],
+          "authors_struct": [
+            {
+              "family": "Borry",
+              "given": "Rosalie"
+            },
+            {
+              "family": "Vilcot",
+              "given": "François"
+            },
+            {
+              "family": "Tesson",
+              "given": "Bruno"
+            },
+            {
+              "family": "Moraly",
+              "given": "Josquin"
+            },
+            {
+              "family": "Fabiole",
+              "given": "Elisa"
+            },
+            {
+              "family": "Boullé",
+              "given": "Alexandre"
+            },
+            {
+              "family": "Aid",
+              "given": "Zakia"
+            },
+            {
+              "family": "Puig Lombardi",
+              "given": "Maria Emilia"
+            },
+            {
+              "family": "Sellami",
+              "given": "Rania"
+            },
+            {
+              "family": "Degoutte",
+              "given": "Charlotte"
+            },
+            {
+              "family": "Darchen",
+              "given": "Alice"
+            },
+            {
+              "family": "Veleanu",
+              "given": "Layla"
+            },
+            {
+              "family": "Heintzé",
+              "given": "Maxime"
+            },
+            {
+              "family": "Panunzi",
+              "given": "Léonardo"
+            },
+            {
+              "family": "As",
+              "given": "Marie"
+            },
+            {
+              "family": "Giovannangeli",
+              "given": "Carine"
+            },
+            {
+              "family": "Cagnard",
+              "given": "Nicolas"
+            },
+            {
+              "family": "Asnafi",
+              "given": "Vahid"
+            },
+            {
+              "family": "Lhermitte",
+              "given": "Ludovic"
+            },
+            {
+              "family": "Couronné",
+              "given": "Lucile"
+            },
+            {
+              "family": "Surdez",
+              "given": "Didier"
+            },
+            {
+              "family": "Muller",
+              "given": "Kevin"
+            },
+            {
+              "family": "Pasquier",
+              "given": "Eddy"
+            },
+            {
+              "family": "Le Grand",
+              "given": "Marion"
+            },
+            {
+              "family": "Revy",
+              "given": "Patrick"
+            },
+            {
+              "family": "Mercher",
+              "given": "Thomas"
+            },
+            {
+              "family": "Lamant",
+              "given": "Laurence"
+            },
+            {
+              "family": "Babin",
+              "given": "Loélia"
+            },
+            {
+              "family": "Meggetto",
+              "given": "Fabienne"
+            },
+            {
+              "family": "Sibon",
+              "given": "David"
+            },
+            {
+              "family": "Brunet",
+              "given": "Erika"
+            }
+          ],
+          "doi": "10.1182/blood.2025032902",
+          "pmid": "42832421",
+          "url": "https://doi.org/10.1182/blood.2025032902",
+          "page": "3280-3297",
+          "published": "2026-12-24",
+          "date": "2026-12-24",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Basic / translational",
+          "tldr": "針對 ALK+ ALCL 的 translational study：patient tumor 做 paired whole-exome sequencing，發現 cohesin complex genes mutation 頻率高於既往研究，以 STAG2 variants（6/16）為主。NPM1::ALK 驅動的 primary T lymphocytes model 中，STAG2 defect 加速 oncogenesis。作者結論：STAG2 loss 在 lymphomagenesis 最早期扮演關鍵角色。",
+          "tags": [
+            "ALK+ ALCL",
+            "STAG2",
+            "Cohesin complex",
+            "NPM1::ALK",
+            "Lymphomagenesis"
+          ],
+          "key_findings": [
+            "Paired whole-exome sequencing（tumor 與 matched normal tissue）顯示 STAG2 variants（6/16）預測會損害蛋白功能；immunohistochemistry 在另外的 patient tumor samples 證實 STAG2 loss。",
+            "Single-cell RNA-seq：STAG2 depletion 讓 ALK+ ALCL 主要 hallmarks 更早出現，並降低 oncogene-induced senescence signature；雖然 ALK 表現較高且 transformation 強，整體 ALK+ ALCL transcriptional program 反而減弱。",
+            "NPM1::ALK induction 後 STAG2 表現下降，顯示即使沒有 genomic mutation，transformation 過程中也有 intrinsic downregulation；patient-derived tumors 與 PDX models 中也找到 STAG2-low/ALK-high cells。",
+            "STAG2-depleted cells 的 cell adhesion 與 migration 增加，伴隨 constitutive YAP1 activation，adhesion molecules（如 ALCAM、CD44）及 PD-L1 上升。",
+            "作者認為 STAG2 loss 經由提高細胞對 NPM1::ALK 表現的耐受性，使細胞更容易發生 malignant transformation，同時影響 cell adhesion 與 migration。"
+          ],
+          "has_abstract": true
+        }
+      ]
+    },
     {
       "key": "bone_marrow_transplantation",
       "journal": "Bone Marrow Transplantation",

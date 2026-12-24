@@ -1,8 +1,10 @@
 {
-  "run_at": "2026-12-24T11:31:02+08:00",
-  "new_keys": [],
+  "run_at": "2026-12-25T03:04:54+08:00",
+  "new_keys": [
+    "blood"
+  ],
   "status": "OK",
-  "detail": "archived 0 issue(s); data.json lists 16 issue(s)",
-  "started_at": "2026-12-24T11:26:46+08:00",
+  "detail": "archived 1 issue(s); data.json lists 17 issue(s)",
+  "started_at": "2026-12-25T03:00:15+08:00",
   "trigger": "schedule"
 }
