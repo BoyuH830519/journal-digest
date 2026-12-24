@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:15:55+08:00",
+  "generated_at": "2026-12-24T11:31:02+08:00",
   "issues": [
     {
       "key": "bone_marrow_transplantation",
@@ -154,12 +154,22 @@
           "publication_types": [
             "Journal Article"
           ],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
-          "has_abstract": true,
-          "summary_tries": 1
+          "article_type": "Observational study",
+          "tldr": "EBMT retrospective study，納入 697 位 18-40 歲接受首次 allo-HCT 的 MDS 病人：3-year OS 69%、PFS 62%。Very-poor cytogenetic risk 與較差 OS 相關（HR 2.81）。作者認為結果支持 young adults 接受 allo-HCT 的可行性，並可能有助於擬定 risk-adapted transplant 策略。",
+          "tags": [
+            "MDS",
+            "allo-HCT",
+            "Young adults",
+            "EBMT registry",
+            "Transplant outcomes"
+          ],
+          "key_findings": [
+            "2016-2021 年通報至 EBMT 的 697 位病人，median follow-up 2.8 年：3-year OS 69%（95% CI, 65-73）、PFS 62%（58-66），CIR 20%（16-23）、NRM 18%（15-21）。",
+            "Day +100 的 grade II-IV acute GVHD 為 28%（25-32）；3 年的 chronic GVHD 為 38%（34-42），extensive chronic GVHD 為 18%（14-21）。",
+            "Multivariable analysis 中，very-poor cytogenetic risk 與較差 OS 相關（HR 2.81, 95% CI 1.77-4.45）；haploidentical donor 與 reduced-intensity conditioning 也與較差存活相關。",
+            "未滿 30 歲病人的 PFS 較佳；matched sibling donor 與 matched unrelated donor 的 outcomes 相近。"
+          ],
+          "has_abstract": true
         },
         {
           "title": "Decentralized CAR-T production: clinical, economic, and regulatory perspectives. Worldwide Network for Blood & Marrow Transplantation (WBMT) special article.",
@@ -505,12 +515,23 @@
           "publication_types": [
             "Journal Article"
           ],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
-          "has_abstract": true,
-          "summary_tries": 1
+          "article_type": "Observational study",
+          "tldr": "西班牙全國性 retrospective study（GETH/TC），納入 2018–2020 年 1544 例 alloHSCT：65.6% 使用 PTCy-based GVHD prophylaxis；grade II-IV acute GVHD 於 day +100 為 28.4%，2 年 chronic GVHD 36.7%。Acute GVHD 與較差 survival 相關（HR 2.40；P < 0.001）。作者認為需依此演變中的趨勢設計新研究。",
+          "tags": [
+            "alloHSCT",
+            "GVHD prophylaxis",
+            "PTCy",
+            "Real-world study",
+            "GETH/TC"
+          ],
+          "key_findings": [
+            "PTCy-based prophylaxis 使用比例：haploidentical 96.9%、mismatched donor 72.4%、MUD 56.8%、MRD 43.5%，已擴及 haploidentical 以外的移植。",
+            "Acute GVHD cumulative incidence：grade II-IV 於 day +100 為 28.4%、1 年 30.7%；grade III-IV 於 day +100 為 6.9%、1 年 8.0%。",
+            "雖普遍使用 peripheral blood stem cells，2 年 chronic GVHD 為 36.7%，moderate-to-severe 為 23.5%。",
+            "Acute GVHD 與較差 survival 強烈相關（HR 2.40；P < 0.001），grade III-IV 更明顯（HR 4.34；P < 0.001）。",
+            "作者結論：此全國性 real-world study 凸顯現代 alloHSCT 的 GVHD prophylaxis 已出現轉變，需依此演變中的局勢界定新研究。"
+          ],
+          "has_abstract": true
         },
         {
           "title": "GVHD prophylaxis with PTCy, ATG, PTCy+ATG, or no in vivo T-cell depletion in RIC matched-donor PBSC transplantation for AML and MDS.",
