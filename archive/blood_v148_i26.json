@@ -132,7 +132,9 @@
       "published": "2026-12-24",
       "date": "2026-12-24",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Case Reports",
+        "Review"
       ],
       "article_type": "Review / Guideline",
       "tldr": "這篇「How I treat」文章以 3 個案例，討論 Jehovah's Witnesses 家庭的 pediatric hematology-oncology 病人拒絕輸血時的臨床與倫理處置。病人與家屬的偏好並不一致，應重視評估信念的深度與是否出於本人認同。作者認為，thoughtful、proactive 且個人化的照護（以倫理上的謙遜、數據導向評估與跨專業合作為基礎），能在尊重宗教信仰的同時維持安全、以病人為中心的結果。",
@@ -710,30 +712,6 @@
       "has_abstract": true
     },
     {
-      "title": "sBCMA: missing puzzle piece in multiple myeloma",
-      "authors": [
-        "Maximilian Merz"
-      ],
-      "authors_struct": [
-        {
-          "family": "Merz",
-          "given": "Maximilian"
-        }
-      ],
-      "doi": "10.1182/blood.2026036191",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036191",
-      "page": "3213-3214",
-      "published": "2026-12-24",
-      "date": "2026-12-24",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
       "title": "DMT1 facilitates heme-iron absorption in rats and mice",
       "authors": [
         "Yue He",
@@ -809,30 +787,6 @@
         "缺鐵貧血 mice 要上調 59Fe-heme 吸收，也需要 DMT1。"
       ],
       "has_abstract": true
-    },
-    {
-      "title": "A biologic pill for hemophilia A?",
-      "authors": [
-        "Johnny N. Mahlangu"
-      ],
-      "authors_struct": [
-        {
-          "family": "Mahlangu",
-          "given": "Johnny N."
-        }
-      ],
-      "doi": "10.1182/blood.2026036440",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036440",
-      "page": "3218-3220",
-      "published": "2026-12-24",
-      "date": "2026-12-24",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
     },
     {
       "title": "Endotheliopathy and VWF-ADAMTS13 axis dysfunction in VEXAS thrombogenicity",
@@ -1198,54 +1152,6 @@
       "has_abstract": true
     },
     {
-      "title": "IDH3 debuts as a novel factor in LSC survival and response",
-      "authors": [
-        "Linde A. Miles"
-      ],
-      "authors_struct": [
-        {
-          "family": "Miles",
-          "given": "Linde A."
-        }
-      ],
-      "doi": "10.1182/blood.2026036237",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036237",
-      "page": "3214-3215",
-      "published": "2026-12-24",
-      "date": "2026-12-24",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
-      "title": "CD38 in T-ALL: a moving target",
-      "authors": [
-        "Nicolas Boissel"
-      ],
-      "authors_struct": [
-        {
-          "family": "Boissel",
-          "given": "Nicolas"
-        }
-      ],
-      "doi": "10.1182/blood.2026036069",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036069",
-      "page": "3210-3211",
-      "published": "2026-12-24",
-      "date": "2026-12-24",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
       "title": "Efficacy and safety of tirabrutinib monotherapy for relapsed/refractory primary CNS lymphoma: PROSPECT phase 2 trial",
       "authors": [
         "Christian Grommes",
@@ -1388,7 +1294,9 @@
       "published": "2026-12-24",
       "date": "2026-12-24",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Clinical Trial, Phase II",
+        "Multicenter Study"
       ],
       "article_type": "Clinical trial",
       "tldr": "Open-label phase 2 PROSPECT trial（US），48 位曾接受 ≥1 線 high-dose methotrexate-based therapy 後惡化的 R/R PCNSL 成人，使用 tirabrutinib 480 mg 每日一次。Primary endpoint ORR 67%（95% CI 52-80），CR rate 44%，median DOR 9.3 個月。作者結論：反應快速且持久，安全性良好。",
@@ -1407,35 +1315,6 @@
         "作者結論：R/R PCNSL 病人使用每日一次口服 tirabrutinib monotherapy 可達快速且持久的反應，並呈現 favorable safety profile。"
       ],
       "has_abstract": true
-    },
-    {
-      "title": "R-spondin-2: an angiocrine call up for hematopoietic rescue",
-      "authors": [
-        "Pouneh Kermani",
-        "Shahin Rafii"
-      ],
-      "authors_struct": [
-        {
-          "family": "Kermani",
-          "given": "Pouneh"
-        },
-        {
-          "family": "Rafii",
-          "given": "Shahin"
-        }
-      ],
-      "doi": "10.1182/blood.2026035379",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026035379",
-      "page": "3208-3210",
-      "published": "2026-12-24",
-      "date": "2026-12-24",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
     },
     {
       "title": "IDH3 regulates citrate homeostasis to control metabolic fitness and venetoclax resistance of AML stem cells",
@@ -1606,30 +1485,6 @@
       "has_abstract": true
     },
     {
-      "title": "Should Hb H disease management begin prenatally?",
-      "authors": [
-        "Sylvia T. Singer"
-      ],
-      "authors_struct": [
-        {
-          "family": "Singer",
-          "given": "Sylvia T."
-        }
-      ],
-      "doi": "10.1182/blood.2026036371",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036371",
-      "page": "3217-3218",
-      "published": "2026-12-24",
-      "date": "2026-12-24",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
       "title": "Diagnosis and management of chronic lymphocytic leukemia with TP53 loss of function in the novel-agent era",
       "authors": [
         "Constantine S. Tam",
@@ -1657,7 +1512,8 @@
       "published": "2026-12-24",
       "date": "2026-12-24",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Review"
       ],
       "article_type": "Review / Guideline",
       "tldr": "本篇 review 討論 novel-agent era 中 TP53-LoF CLL 的診斷與治療：TP53-LoF 仍是最重要的單一 prognostic factor，檢測須同時看 gene deletion 與 mutation。Continuous cBTKi（尤其 frontline）median PFS 約 7 年，為目前 de-facto standard；fixed-duration venetoclax 併用療法在此族群 uMRD 達成較慢、PFS 較短。",
@@ -1676,131 +1532,6 @@
         "作者指出 uMRD 是此族群的重要 endpoint；針對 detectable MRD 或 high-risk genomics 病人的 consolidation 策略 clinical trial，對 TP53-LoF CLL 可能特別有影響力。"
       ],
       "has_abstract": true
-    },
-    {
-      "title": "DDX41 : from inherited risk to unexpected hope",
-      "authors": [
-        "Piyanuch Kongtim",
-        "Stefan O. Ciurea"
-      ],
-      "authors_struct": [
-        {
-          "family": "Kongtim",
-          "given": "Piyanuch"
-        },
-        {
-          "family": "Ciurea",
-          "given": "Stefan O."
-        }
-      ],
-      "doi": "10.1182/blood.2026036707",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036707",
-      "page": "3222-3223",
-      "published": "2026-12-24",
-      "date": "2026-12-24",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
-      "title": "Vasculopathy of VEXAS syndrome: feed-forward thrombogenesis",
-      "authors": [
-        "Richard C. Becker"
-      ],
-      "authors_struct": [
-        {
-          "family": "Becker",
-          "given": "Richard C."
-        }
-      ],
-      "doi": "10.1182/blood.2026036445",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036445",
-      "page": "3220-3222",
-      "published": "2026-12-24",
-      "date": "2026-12-24",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
-      "title": "Beyond biomarkers: BNP directly drives thrombosis",
-      "authors": [
-        "Roberto Carnevale"
-      ],
-      "authors_struct": [
-        {
-          "family": "Carnevale",
-          "given": "Roberto"
-        }
-      ],
-      "doi": "10.1182/blood.2026036386",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036386",
-      "page": "3216-3217",
-      "published": "2026-12-24",
-      "date": "2026-12-24",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
-      "title": "STAG2 deficiency in ALK+ anaplastic large cell lymphoma",
-      "authors": [
-        "Danilo Fiore"
-      ],
-      "authors_struct": [
-        {
-          "family": "Fiore",
-          "given": "Danilo"
-        }
-      ],
-      "doi": "10.1182/blood.2026036209",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036209",
-      "page": "3211-3212",
-      "published": "2026-12-24",
-      "date": "2026-12-24",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
-    },
-    {
-      "title": "BTK inhibition in primary CNS lymphoma: a prospect delayed",
-      "authors": [
-        "Jan-Michel Heger"
-      ],
-      "authors_struct": [
-        {
-          "family": "Heger",
-          "given": "Jan-Michel"
-        }
-      ],
-      "doi": "10.1182/blood.2026036370",
-      "pmid": "",
-      "url": "https://doi.org/10.1182/blood.2026036370",
-      "page": "3207-3208",
-      "published": "2026-12-24",
-      "date": "2026-12-24",
-      "publication_types": [],
-      "article_type": "Other",
-      "tldr": "",
-      "tags": [],
-      "key_findings": [],
-      "has_abstract": false
     },
     {
       "title": "STAG2 mutations fine-tune the ALK-driven oncogenic program in ALK+ anaplastic large cell lymphoma",
@@ -1990,5 +1721,6 @@
       ],
       "has_abstract": true
     }
-  ]
+  ],
+  "issue_year": "2026"
 }
