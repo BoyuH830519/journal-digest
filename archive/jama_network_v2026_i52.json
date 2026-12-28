@@ -1,0 +1,499 @@
+{
+  "key": "jama_network",
+  "journal": "JAMA Network",
+  "issn": "",
+  "volume": "2026",
+  "issue": "52",
+  "batch": {
+    "kind": "iso_week",
+    "label": "2026-W52",
+    "from": "2026-12-21",
+    "to": "2026-12-27"
+  },
+  "archived_at": "2026-12-29T06:50:43+08:00",
+  "articles": [
+    {
+      "title": "Perspectives of Health Care and Regulatory Professionals on Minimal Residual Disease as an End Point for Multiple Myeloma Trials.",
+      "authors": [
+        "AJT Smit",
+        "J Versluis",
+        "L Barbier",
+        "M Brüggemann",
+        "J Corre",
+        "M Daneshmand",
+        "TC El-Galaly",
+        "SJ Golding",
+        "M Kaiser",
+        "E Laane",
+        "MV Mateos",
+        "N Munshi",
+        "B Paiva",
+        "D Postmus",
+        "N Richardson",
+        "UP Rohr",
+        "JF San-Miguel",
+        "B Scott",
+        "P Sonneveld",
+        "E Terpos",
+        "S Zweegman",
+        "P Moreau",
+        "F Pignatti",
+        "JJ Cornelissen"
+      ],
+      "journal": "JAMA Network Open",
+      "journal_abbr": "JAMA Netw Open",
+      "issn": "2574-3805",
+      "volume": "9",
+      "issue": "12",
+      "issue_year": "2026",
+      "authors_struct": [
+        {
+          "family": "Smit",
+          "given": "Anna J T"
+        },
+        {
+          "family": "Versluis",
+          "given": "Jurjen"
+        },
+        {
+          "family": "Barbier",
+          "given": "Liese"
+        },
+        {
+          "family": "Brüggemann",
+          "given": "Monika"
+        },
+        {
+          "family": "Corre",
+          "given": "Jill"
+        },
+        {
+          "family": "Daneshmand",
+          "given": "Manijeh"
+        },
+        {
+          "family": "El-Galaly",
+          "given": "Tarec C"
+        },
+        {
+          "family": "Golding",
+          "given": "Sarah J"
+        },
+        {
+          "family": "Kaiser",
+          "given": "Martin"
+        },
+        {
+          "family": "Laane",
+          "given": "Edward"
+        },
+        {
+          "family": "Mateos",
+          "given": "Maria-Victoria"
+        },
+        {
+          "family": "Munshi",
+          "given": "Nikhil"
+        },
+        {
+          "family": "Paiva",
+          "given": "Bruno"
+        },
+        {
+          "family": "Postmus",
+          "given": "Douwe"
+        },
+        {
+          "family": "Richardson",
+          "given": "Nicholas"
+        },
+        {
+          "family": "Rohr",
+          "given": "Ulrich-Peter"
+        },
+        {
+          "family": "San-Miguel",
+          "given": "Jesus F"
+        },
+        {
+          "family": "Scott",
+          "given": "Bradley"
+        },
+        {
+          "family": "Sonneveld",
+          "given": "Pieter"
+        },
+        {
+          "family": "Terpos",
+          "given": "Evangelos"
+        },
+        {
+          "family": "Zweegman",
+          "given": "Sonja"
+        },
+        {
+          "family": "Moreau",
+          "given": "Philippe"
+        },
+        {
+          "family": "Pignatti",
+          "given": "Francesco"
+        },
+        {
+          "family": "Cornelissen",
+          "given": "Jan J"
+        }
+      ],
+      "doi": "10.1001/jamanetworkopen.2026.49976",
+      "pmid": "43222202",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.49976",
+      "page": "e2649976",
+      "published": "2026-12-01",
+      "date": "2026-12-01",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Observational study",
+      "tldr": "Cross-sectional survey（389 位 MM 專科 HCPs、40 位 regulatory assessors［RAs］）：認為 MRD 是 transplant-eligible newly diagnosed MM 臨床試驗首選 endpoint 者，HCPs 占 69.5%、RAs 僅 7.5%。作者結論：兩者整體態度分歧，但在 MRD negativity 大幅增加且毒性可接受的情境下，對其臨床效益看法趨同。",
+      "tags": [
+        "Multiple myeloma",
+        "Minimal residual disease",
+        "Trial endpoints",
+        "Regulatory approval",
+        "Benefit-risk"
+      ],
+      "key_findings": [
+        "調查於 2025 年 5 至 6 月進行：HCPs 來自 International Myeloma Society 與各國 MM 協作團體；RAs 來自 EMA、FDA 及日本、加拿大、澳洲、瑞士的藥政主管機關。",
+        "認為 MRD 是 transplant-eligible newly diagnosed MM 臨床試驗首選 endpoint：HCPs 269 位（69.5%）、RAs 3 位（7.5%）。",
+        "對於要求證實 PFS benefit 是否會延遲創新治療的可近性，兩組看法不同：持此看法者 HCPs 259 位（66.6%）、RAs 10 位（25.6%）。",
+        "Factorial design 評估 trade-off：兩組均有高比例認為，MRD negativity 絕對值增加 20% 以上、代價為 grade 3 或 4 毒性絕對值增加至多 20% 的治療具臨床效用。",
+        "作者結論：對 MRD 作為 primary endpoint 的整體態度存在分歧，但特定情境下的趨同顯示兩組均認可其潛在臨床效用；本研究增進對各方利害關係人看待 MRD 作為 newly diagnosed MM early endpoint 的理解。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Decitabine Plus Dexamethasone for Adults With Newly Diagnosed Immune Thrombocytopenia: A Randomized Clinical Trial.",
+      "authors": [
+        "Y Li",
+        "J Mao",
+        "H Zhou",
+        "N Gao",
+        "F Zhou",
+        "Z Sun",
+        "C Yuan",
+        "T Xiao",
+        "C Yuan",
+        "H Zhao",
+        "H Xu",
+        "Y Shi",
+        "S Sun",
+        "J Guo",
+        "L Wang",
+        "G Bai",
+        "X Ran",
+        "D Li",
+        "J Ma",
+        "B Ye",
+        "Y Liu",
+        "M Hou",
+        "Y Hou"
+      ],
+      "journal": "JAMA Internal Medicine",
+      "journal_abbr": "JAMA Intern Med",
+      "issn": "2168-6114",
+      "volume": "",
+      "issue": "",
+      "issue_year": "2026",
+      "authors_struct": [
+        {
+          "family": "Li",
+          "given": "Yubin"
+        },
+        {
+          "family": "Mao",
+          "given": "Jiahui"
+        },
+        {
+          "family": "Zhou",
+          "given": "Hai"
+        },
+        {
+          "family": "Gao",
+          "given": "Na"
+        },
+        {
+          "family": "Zhou",
+          "given": "Fang"
+        },
+        {
+          "family": "Sun",
+          "given": "Zhongliang"
+        },
+        {
+          "family": "Yuan",
+          "given": "Changyong"
+        },
+        {
+          "family": "Xiao",
+          "given": "Taiwu"
+        },
+        {
+          "family": "Yuan",
+          "given": "Chenglu"
+        },
+        {
+          "family": "Zhao",
+          "given": "Hongguo"
+        },
+        {
+          "family": "Xu",
+          "given": "Hongzhi"
+        },
+        {
+          "family": "Shi",
+          "given": "Yan"
+        },
+        {
+          "family": "Sun",
+          "given": "Shanshan"
+        },
+        {
+          "family": "Guo",
+          "given": "Jun"
+        },
+        {
+          "family": "Wang",
+          "given": "Liang"
+        },
+        {
+          "family": "Bai",
+          "given": "Guanchen"
+        },
+        {
+          "family": "Ran",
+          "given": "Xuehong"
+        },
+        {
+          "family": "Li",
+          "given": "Depeng"
+        },
+        {
+          "family": "Ma",
+          "given": "Junjie"
+        },
+        {
+          "family": "Ye",
+          "given": "Baodong"
+        },
+        {
+          "family": "Liu",
+          "given": "Yan"
+        },
+        {
+          "family": "Hou",
+          "given": "Ming"
+        },
+        {
+          "family": "Hou",
+          "given": "Yu"
+        }
+      ],
+      "doi": "10.1001/jamainternmed.2026.6666",
+      "pmid": "43222217",
+      "url": "https://doi.org/10.1001/jamainternmed.2026.6666",
+      "page": "",
+      "published": "2026-12-21",
+      "date": "2026-12-21",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Clinical trial",
+      "tldr": "Multicenter open-label phase 3 RCT，納入 newly diagnosed ITP 且 platelet <30 × 103/µL 的成人。Week 24 sustained response（primary endpoint）：decitabine + dexamethasone 組 68.3%、dexamethasone 單用組 39.1%（risk difference 29.2 percentage points；95% CI, 12.6-45.8；P = .001）。作者結論：加上 decitabine 提高 sustained response 且耐受性良好。",
+      "tags": [
+        "Immune thrombocytopenia",
+        "Decitabine",
+        "Dexamethasone",
+        "First-line therapy",
+        "Phase 3 RCT"
+      ],
+      "key_findings": [
+        "132 位病人 randomized，其中 5 位因 COVID-19 lockdown 未開始任何治療；modified intention-to-treat analysis 共 127 位（combination 組 63 位、dexamethasone 組 64 位），median age 51.0 歲，86 位（67.7%）為女性。",
+        "治療方式：low-dose decitabine 3.5 mg/m2 IV 每日一次、每 cycle 連續 4 天、共 3 cycles，加上 high-dose dexamethasone 40 mg 每日一次、連續 4 天；對照組僅用 high-dose dexamethasone。",
+        "48-week sustained response：combination 組 55.6%（35/63）、dexamethasone 組 34.4%（22/64），risk difference 21.2 percentage points（95% CI, 4.3-38.1）。",
+        "Adverse events（grade 1-2 且為暫時性）整體頻率兩組相近；最常見為 gastrointestinal tract disorders，combination 組 10 位（15.9%）、dexamethasone 組 8 位（12.5%）。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Anemia and Timing of Complete Revascularization: A Post Hoc Analysis of the OPTION-STEMI Trial.",
+      "authors": [
+        "S Oh",
+        "MC Kim",
+        "JH Ahn",
+        "DY Hyun",
+        "Y Lim",
+        "KH Cho",
+        "SH Lee",
+        "S Park",
+        "DS Sim",
+        "YJ Hong",
+        "JH Kim",
+        "MH Jeong",
+        "JH Cho",
+        "SR Lee",
+        "DO Kang",
+        "JY Hwang",
+        "YJ Youn",
+        "JH Lee",
+        "YH Jeong",
+        "JH Ahn",
+        "DB Kim",
+        "EH Choo",
+        "CJ Kim",
+        "W Kim",
+        "JY Rhew",
+        "JI Park",
+        "SY Yoo",
+        "Y Ahn",
+        "OPTION-STEMI Investigators"
+      ],
+      "journal": "JAMA Cardiology",
+      "journal_abbr": "JAMA Cardiol",
+      "issn": "2380-6591",
+      "volume": "",
+      "issue": "",
+      "issue_year": "2026",
+      "authors_struct": [
+        {
+          "family": "Oh",
+          "given": "Seok"
+        },
+        {
+          "family": "Kim",
+          "given": "Min Chul"
+        },
+        {
+          "family": "Ahn",
+          "given": "Joon Ho"
+        },
+        {
+          "family": "Hyun",
+          "given": "Dae Young"
+        },
+        {
+          "family": "Lim",
+          "given": "Yongwhan"
+        },
+        {
+          "family": "Cho",
+          "given": "Kyung Hoon"
+        },
+        {
+          "family": "Lee",
+          "given": "Seung Hun"
+        },
+        {
+          "family": "Park",
+          "given": "Seongho"
+        },
+        {
+          "family": "Sim",
+          "given": "Doo Sun"
+        },
+        {
+          "family": "Hong",
+          "given": "Young Joon"
+        },
+        {
+          "family": "Kim",
+          "given": "Ju Han"
+        },
+        {
+          "family": "Jeong",
+          "given": "Myung Ho"
+        },
+        {
+          "family": "Cho",
+          "given": "Jang Hyun"
+        },
+        {
+          "family": "Lee",
+          "given": "Sang-Rok"
+        },
+        {
+          "family": "Kang",
+          "given": "Dong Oh"
+        },
+        {
+          "family": "Hwang",
+          "given": "Jin-Yong"
+        },
+        {
+          "family": "Youn",
+          "given": "Young Jin"
+        },
+        {
+          "family": "Lee",
+          "given": "Jung-Hee"
+        },
+        {
+          "family": "Jeong",
+          "given": "Young-Hoon"
+        },
+        {
+          "family": "Ahn",
+          "given": "Jong-Hwa"
+        },
+        {
+          "family": "Kim",
+          "given": "Dong-Bin"
+        },
+        {
+          "family": "Choo",
+          "given": "Eun Ho"
+        },
+        {
+          "family": "Kim",
+          "given": "Chan Joon"
+        },
+        {
+          "family": "Kim",
+          "given": "Weon"
+        },
+        {
+          "family": "Rhew",
+          "given": "Jay Young"
+        },
+        {
+          "family": "Park",
+          "given": "Jong-Il"
+        },
+        {
+          "family": "Yoo",
+          "given": "Sang-Yong"
+        },
+        {
+          "family": "Ahn",
+          "given": "Youngkeun"
+        },
+        {
+          "name": "OPTION-STEMI Investigators"
+        }
+      ],
+      "doi": "10.1001/jamacardio.2026.5835",
+      "pmid": "43231446",
+      "url": "https://doi.org/10.1001/jamacardio.2026.5835",
+      "page": "",
+      "published": "2026-12-23",
+      "date": "2026-12-23",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    }
+  ]
+}
