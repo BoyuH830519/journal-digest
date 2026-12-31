@@ -1,0 +1,1048 @@
+{
+  "key": "nejm",
+  "journal": "New England Journal of Medicine",
+  "issn": "0028-4793",
+  "volume": "395",
+  "issue": "25",
+  "issue_year": "2026",
+  "archived_at": "2026-12-31T11:47:35+08:00",
+  "articles": [
+    {
+      "title": "TAVR in Patients with Moderate Aortic Stenosis with At-Risk Features",
+      "authors": [
+        "Philippe Généreux",
+        "Raj R. Makkar",
+        "Philippe Pibarot",
+        "Jeroen J. Bax",
+        "Brian R. Lindman",
+        "Kamran Muhammad",
+        "J. Bradley Oldemeyer",
+        "Mark Pirwitz",
+        "Colin M. Barker",
+        "Vinod H. Thourani",
+        "Pradeep K. Yadav",
+        "Roberto Rodriguez",
+        "Justin Strote",
+        "Rahul Sakhuja",
+        "Ramzi Khalil",
+        "Rahul Sharma",
+        "Adnan Chhatriwalla",
+        "Jacob M. Mishell",
+        "Biswajit Kar",
+        "Sameer Gafoor",
+        "Joseph Walsh",
+        "Daniel Spoon",
+        "Andrew Frutkin",
+        "Andrei Pop",
+        "Nicolas M. Van Mieghem",
+        "Ruby Satpathy",
+        "Kenji Ando",
+        "Joseph Montarello",
+        "John Webb",
+        "Sreekanth Vemulapalli",
+        "David J. Cohen",
+        "Aakriti Gupta",
+        "Brandon Park",
+        "Heather Prince",
+        "Philipp Blanke",
+        "Michael Mack",
+        "Martin B. Leon"
+      ],
+      "authors_struct": [
+        {
+          "family": "Généreux",
+          "given": "Philippe"
+        },
+        {
+          "family": "Makkar",
+          "given": "Raj R."
+        },
+        {
+          "family": "Pibarot",
+          "given": "Philippe"
+        },
+        {
+          "family": "Bax",
+          "given": "Jeroen J."
+        },
+        {
+          "family": "Lindman",
+          "given": "Brian R."
+        },
+        {
+          "family": "Muhammad",
+          "given": "Kamran"
+        },
+        {
+          "family": "Oldemeyer",
+          "given": "J. Bradley"
+        },
+        {
+          "family": "Pirwitz",
+          "given": "Mark"
+        },
+        {
+          "family": "Barker",
+          "given": "Colin M."
+        },
+        {
+          "family": "Thourani",
+          "given": "Vinod H."
+        },
+        {
+          "family": "Yadav",
+          "given": "Pradeep K."
+        },
+        {
+          "family": "Rodriguez",
+          "given": "Roberto"
+        },
+        {
+          "family": "Strote",
+          "given": "Justin"
+        },
+        {
+          "family": "Sakhuja",
+          "given": "Rahul"
+        },
+        {
+          "family": "Khalil",
+          "given": "Ramzi"
+        },
+        {
+          "family": "Sharma",
+          "given": "Rahul"
+        },
+        {
+          "family": "Chhatriwalla",
+          "given": "Adnan"
+        },
+        {
+          "family": "Mishell",
+          "given": "Jacob M."
+        },
+        {
+          "family": "Kar",
+          "given": "Biswajit"
+        },
+        {
+          "family": "Gafoor",
+          "given": "Sameer"
+        },
+        {
+          "family": "Walsh",
+          "given": "Joseph"
+        },
+        {
+          "family": "Spoon",
+          "given": "Daniel"
+        },
+        {
+          "family": "Frutkin",
+          "given": "Andrew"
+        },
+        {
+          "family": "Pop",
+          "given": "Andrei"
+        },
+        {
+          "family": "Van Mieghem",
+          "given": "Nicolas M."
+        },
+        {
+          "family": "Satpathy",
+          "given": "Ruby"
+        },
+        {
+          "family": "Ando",
+          "given": "Kenji"
+        },
+        {
+          "family": "Montarello",
+          "given": "Joseph"
+        },
+        {
+          "family": "Webb",
+          "given": "John"
+        },
+        {
+          "family": "Vemulapalli",
+          "given": "Sreekanth"
+        },
+        {
+          "family": "Cohen",
+          "given": "David J."
+        },
+        {
+          "family": "Gupta",
+          "given": "Aakriti"
+        },
+        {
+          "family": "Park",
+          "given": "Brandon"
+        },
+        {
+          "family": "Prince",
+          "given": "Heather"
+        },
+        {
+          "family": "Blanke",
+          "given": "Philipp"
+        },
+        {
+          "family": "Mack",
+          "given": "Michael"
+        },
+        {
+          "family": "Leon",
+          "given": "Martin B."
+        }
+      ],
+      "doi": "10.1056/nejmoa2607326",
+      "pmid": "42970708",
+      "url": "https://doi.org/10.1056/nejmoa2607326",
+      "page": "2501-2513",
+      "published": "2026-12-31",
+      "date": "2026-12-31",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Clinical trial",
+      "tldr": "這篇 international open-label randomized trial 納入 744 位帶有至少一項 at-risk feature 的 moderate aortic stenosis 病人，比較 TAVR 與 clinical surveillance。2 年時 primary endpoint（death from any cause 或 heart-failure event）發生率在 TAVR 組為 16.7%、surveillance 組為 23.9%（P = 0.02）。作者結論：TAVR 策略在降低上述事件方面優於 clinical surveillance。",
+      "tags": [
+        "TAVR",
+        "Moderate aortic stenosis",
+        "Randomized trial",
+        "Heart failure"
+      ],
+      "key_findings": [
+        "病人以 1:1 隨機分派，接受 transfemoral TAVR（balloon-expandable valve）的有 373 位，接受 clinical surveillance 的有 371 位；平均年齡 78 歲，其中 45.6% 屬於 low surgical risk。",
+        "在 intention-to-treat population 中，2 年 primary endpoint 的 risk difference 為 -7.2 個百分點（95% CI -13.1 to -1.3；P = 0.02 for superiority），達到優越性。",
+        "至於各別事件，2 年時因任何原因死亡的比例，在 TAVR 組是 8.4%，在 clinical surveillance 組是 7.3%；發生 heart-failure event 的比例，則是 TAVR 組 10.8%、clinical surveillance 組 19.0%。",
+        "與手術相關的不良事件發生率，在 TAVR 組病人和 clinical surveillance 組中後來接受 aortic-valve replacement 的病人之間，沒有具意義的差異。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "What Isn’t Yours",
+      "authors": [
+        "Anna DeForest"
+      ],
+      "authors_struct": [
+        {
+          "family": "DeForest",
+          "given": "Anna"
+        }
+      ],
+      "doi": "10.1056/nejmp2606877",
+      "pmid": "43244818",
+      "url": "https://doi.org/10.1056/nejmp2606877",
+      "page": "2497-2499",
+      "published": "2026-12-31",
+      "date": "2026-12-31",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Zidesamtinib in Previously Treated ROS1 Fusion–Positive Non–Small-Cell Lung Cancer",
+      "authors": [
+        "Alexander Drilon",
+        "Byoung Chul Cho",
+        "Jessica J. Lin",
+        "Benjamin J. Solomon",
+        "Chia-Chi Lin",
+        "Adrianus Johannes de Langen",
+        "Enriqueta Felip",
+        "Joel W. Neal",
+        "Stephen V. Liu",
+        "Ross Andrew Soo",
+        "Steven Kao",
+        "Jürgen Wolf",
+        "Geoffrey Liu",
+        "Christina S. Baik",
+        "Christophe Dooms",
+        "Misako Nagasaka",
+        "Anthonie J. van der Wekken",
+        "D. Ross Camidge",
+        "Tatsuya Yoshida",
+        "Chien-Chung Lin",
+        "Gee-Chen Chang",
+        "Myung-Ju Ahn",
+        "Jessica R. Bauman",
+        "Shirish Gadgeel",
+        "Antonio Calles",
+        "Elvire Pons-Tostivint",
+        "Daniel S.W. Tan",
+        "Melissa Johnson",
+        "Chiara Bennati",
+        "Gianluca Spitaleri",
+        "Saiama Waqar",
+        "Sanjay Popat",
+        "Hidetoshi Hayashi",
+        "Daniel Haggstrom",
+        "Maria de Miguel Luken",
+        "Aurelie Swalduz",
+        "Giulia Pasello",
+        "Lorenza Landi",
+        "Gilberto de Lima Lopes",
+        "George Blumenschein",
+        "Dong-Wan Kim",
+        "Luis G. Paz-Ares",
+        "Ryo Ariyasu",
+        "Jonathan W. Riess",
+        "Kiichiro Ninomiya",
+        "Quincy Chu",
+        "Dwight H. Owen",
+        "Ji-Youn Han",
+        "Julien Mazières",
+        "Maria Rosario García Campelo",
+        "Elaine Shum",
+        "Santiago Viteri",
+        "Manoj Samant",
+        "Junwu Shen",
+        "Viola W. Zhu",
+        "Vivek A. Upadhyay",
+        "Benjamin Besse"
+      ],
+      "authors_struct": [
+        {
+          "family": "Drilon",
+          "given": "Alexander"
+        },
+        {
+          "family": "Cho",
+          "given": "Byoung Chul"
+        },
+        {
+          "family": "Lin",
+          "given": "Jessica J."
+        },
+        {
+          "family": "Solomon",
+          "given": "Benjamin J."
+        },
+        {
+          "family": "Lin",
+          "given": "Chia-Chi"
+        },
+        {
+          "family": "de Langen",
+          "given": "Adrianus Johannes"
+        },
+        {
+          "family": "Felip",
+          "given": "Enriqueta"
+        },
+        {
+          "family": "Neal",
+          "given": "Joel W."
+        },
+        {
+          "family": "Liu",
+          "given": "Stephen V."
+        },
+        {
+          "family": "Soo",
+          "given": "Ross Andrew"
+        },
+        {
+          "family": "Kao",
+          "given": "Steven"
+        },
+        {
+          "family": "Wolf",
+          "given": "Jürgen"
+        },
+        {
+          "family": "Liu",
+          "given": "Geoffrey"
+        },
+        {
+          "family": "Baik",
+          "given": "Christina S."
+        },
+        {
+          "family": "Dooms",
+          "given": "Christophe"
+        },
+        {
+          "family": "Nagasaka",
+          "given": "Misako"
+        },
+        {
+          "family": "van der Wekken",
+          "given": "Anthonie J."
+        },
+        {
+          "family": "Camidge",
+          "given": "D. Ross"
+        },
+        {
+          "family": "Yoshida",
+          "given": "Tatsuya"
+        },
+        {
+          "family": "Lin",
+          "given": "Chien-Chung"
+        },
+        {
+          "family": "Chang",
+          "given": "Gee-Chen"
+        },
+        {
+          "family": "Ahn",
+          "given": "Myung-Ju"
+        },
+        {
+          "family": "Bauman",
+          "given": "Jessica R."
+        },
+        {
+          "family": "Gadgeel",
+          "given": "Shirish"
+        },
+        {
+          "family": "Calles",
+          "given": "Antonio"
+        },
+        {
+          "family": "Pons-Tostivint",
+          "given": "Elvire"
+        },
+        {
+          "family": "Tan",
+          "given": "Daniel S.W."
+        },
+        {
+          "family": "Johnson",
+          "given": "Melissa"
+        },
+        {
+          "family": "Bennati",
+          "given": "Chiara"
+        },
+        {
+          "family": "Spitaleri",
+          "given": "Gianluca"
+        },
+        {
+          "family": "Waqar",
+          "given": "Saiama"
+        },
+        {
+          "family": "Popat",
+          "given": "Sanjay"
+        },
+        {
+          "family": "Hayashi",
+          "given": "Hidetoshi"
+        },
+        {
+          "family": "Haggstrom",
+          "given": "Daniel"
+        },
+        {
+          "family": "de Miguel Luken",
+          "given": "Maria"
+        },
+        {
+          "family": "Swalduz",
+          "given": "Aurelie"
+        },
+        {
+          "family": "Pasello",
+          "given": "Giulia"
+        },
+        {
+          "family": "Landi",
+          "given": "Lorenza"
+        },
+        {
+          "family": "de Lima Lopes",
+          "given": "Gilberto"
+        },
+        {
+          "family": "Blumenschein",
+          "given": "George"
+        },
+        {
+          "family": "Kim",
+          "given": "Dong-Wan"
+        },
+        {
+          "family": "Paz-Ares",
+          "given": "Luis G."
+        },
+        {
+          "family": "Ariyasu",
+          "given": "Ryo"
+        },
+        {
+          "family": "Riess",
+          "given": "Jonathan W."
+        },
+        {
+          "family": "Ninomiya",
+          "given": "Kiichiro"
+        },
+        {
+          "family": "Chu",
+          "given": "Quincy"
+        },
+        {
+          "family": "Owen",
+          "given": "Dwight H."
+        },
+        {
+          "family": "Han",
+          "given": "Ji-Youn"
+        },
+        {
+          "family": "Mazières",
+          "given": "Julien"
+        },
+        {
+          "family": "García Campelo",
+          "given": "Maria Rosario"
+        },
+        {
+          "family": "Shum",
+          "given": "Elaine"
+        },
+        {
+          "family": "Viteri",
+          "given": "Santiago"
+        },
+        {
+          "family": "Samant",
+          "given": "Manoj"
+        },
+        {
+          "family": "Shen",
+          "given": "Junwu"
+        },
+        {
+          "family": "Zhu",
+          "given": "Viola W."
+        },
+        {
+          "family": "Upadhyay",
+          "given": "Vivek A."
+        },
+        {
+          "family": "Besse",
+          "given": "Benjamin"
+        }
+      ],
+      "doi": "10.1056/nejmoa2511031",
+      "pmid": "43258102",
+      "url": "https://doi.org/10.1056/nejmoa2511031",
+      "page": "2525-2537",
+      "published": "2026-12-31",
+      "date": "2026-12-31",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Clinical trial",
+      "tldr": "Registrational phase 1-2 study 以 zidesamtinib 100 mg daily 治療 ROS1 fusion-positive NSCLC，曾用過至少一種 ROS1 TKI 且可評估療效的 118 位病人 ORR 47%（95% CI 37-56）；僅曾用 crizotinib 或 entrectinib 的 56 位 ORR 54%，median PFS 23.8 個月。作者結論：具 antitumor activity，AE 以 low-grade 為主。",
+      "tags": [
+        "ROS1 fusion",
+        "NSCLC",
+        "Zidesamtinib",
+        "TKI resistance",
+        "Phase 1-2 trial"
+      ],
+      "key_findings": [
+        "118 位曾接受 1-4 種 ROS1 TKI（49% 用過 lorlatinib、repotrectinib 或 taletrectinib，53% 用過 chemotherapy）且可評估療效的病人，ORR 47%（95% CI 37-56）。",
+        "曾用 crizotinib 或 entrectinib 的 56 位病人（46% 用過 chemotherapy）：ORR 54%（95% CI 40-67），估計 18 個月持續反應率 83%（95% CI 64-92），median PFS 23.8 個月（95% CI 11.1 至無法估計）；median follow-up 16.8 個月。",
+        "曾用 crizotinib 或 entrectinib 的病人中，intracranial response 59%（95% CI 39-76），其中 CR 34%；帶 ROS1 G2032R mutation 者 6 位中 5 位有反應。",
+        "安全性（481 位接受 100 mg daily 的 NSCLC 病人）：peripheral edema 40%（grade ≥3 為 1%）、creatine kinase 上升 21%（grade ≥3 為 4%），2% 因 AE 停藥。",
+        "作者結論：zidesamtinib 對 TKI-pretreated ROS1 fusion-positive NSCLC 具 antitumor activity，包括 CNS metastases 及帶 ROS1 G2032R mutation 的疾病，AE 以 low-grade 為主。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Gallbladder Hydrops",
+      "authors": [
+        "Qi-Cheng Lu",
+        "Jin-Fu Tu"
+      ],
+      "authors_struct": [
+        {
+          "family": "Lu",
+          "given": "Qi-Cheng"
+        },
+        {
+          "family": "Tu",
+          "given": "Jin-Fu"
+        }
+      ],
+      "doi": "10.1056/nejmicm2610243",
+      "pmid": "43244819",
+      "url": "https://doi.org/10.1056/nejmicm2610243",
+      "page": "",
+      "published": "2026-12-31",
+      "date": "2026-12-31",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "article_type": "Case report",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Retatrutide Once Weekly for Treatment of Obstructive Sleep Apnea",
+      "authors": [
+        "Ronald R. Grunstein",
+        "Virend K. Somers",
+        "Ali Azarbarzin",
+        "Atul Malhotra",
+        "Scott A. Sands",
+        "Brendan P. Lucey",
+        "Sheryl E. Allen",
+        "Kathryn Giblin",
+        "Beverly L. Falcon",
+        "So Young Park",
+        "Jitong Lou",
+        "Kathryn Krueger"
+      ],
+      "authors_struct": [
+        {
+          "family": "Grunstein",
+          "given": "Ronald R."
+        },
+        {
+          "family": "Somers",
+          "given": "Virend K."
+        },
+        {
+          "family": "Azarbarzin",
+          "given": "Ali"
+        },
+        {
+          "family": "Malhotra",
+          "given": "Atul"
+        },
+        {
+          "family": "Sands",
+          "given": "Scott A."
+        },
+        {
+          "family": "Lucey",
+          "given": "Brendan P."
+        },
+        {
+          "family": "Allen",
+          "given": "Sheryl E."
+        },
+        {
+          "family": "Giblin",
+          "given": "Kathryn"
+        },
+        {
+          "family": "Falcon",
+          "given": "Beverly L."
+        },
+        {
+          "family": "Park",
+          "given": "So Young"
+        },
+        {
+          "family": "Lou",
+          "given": "Jitong"
+        },
+        {
+          "family": "Krueger",
+          "given": "Kathryn"
+        }
+      ],
+      "doi": "10.1056/nejmoa2611477",
+      "pmid": "42904878",
+      "url": "https://doi.org/10.1056/nejmoa2611477",
+      "page": "2538-2553",
+      "published": "2026-12-31",
+      "date": "2026-12-31",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Clinical trial",
+      "tldr": "兩項 phase 3 double-blind RCT 納入 moderate-to-severe OSA 且 BMI ≥27 成人（TRIUMPH-1-OSA 無、TRIUMPH-2-OSA 有 type 2 diabetes）。80 週 AHI 與 placebo 差值（hybrid-treatment estimand）：TRIUMPH-1 的 9 mg 組 -24.4、12 mg 組 -21.9；TRIUMPH-2 的 9 mg 組 -14.4、12 mg 組 -15.1 events/hour。作者結論：retatrutide 降低 AHI 顯著優於 placebo。",
+      "tags": [
+        "Retatrutide",
+        "Obstructive Sleep Apnea",
+        "Obesity",
+        "Type 2 Diabetes",
+        "Phase 3 RCT"
+      ],
+      "key_findings": [
+        "TRIUMPH-1-OSA（243 人，baseline mean AHI 58.6，體重 119.6 kg）80 週 AHI 變化：4 mg 組 -22.9、9 mg 組 -34.3、12 mg 組 -31.7、placebo 組 -9.9 events/hour；與 placebo 差值 4 mg 組 -13.0（95% CI -23.0 to -3.0）、9 mg 組 -24.4（95% CI -34.1 to -14.7）、12 mg 組 -21.9（95% CI -32.2 to -11.5）。",
+        "TRIUMPH-2-OSA（448 人，baseline mean AHI 55.9，體重 115.9 kg）80 週 AHI 變化：4 mg 組 -19.2、9 mg 組 -24.7、12 mg 組 -25.4、placebo 組 -10.3 events/hour；與 placebo 差值 4 mg 組 -8.9（95% CI -15.9 to -2.0）、9 mg 組 -14.4（95% CI -21.6 to -7.2）、12 mg 組 -15.1（95% CI -22.5 to -7.7）。",
+        "ITT estimand 與 placebo 的 AHI 差值：TRIUMPH-1 的 4 mg 組 -13.2、9 mg 組 -24.7、12 mg 組 -22.5；TRIUMPH-2 的 4 mg 組 -8.8、9 mg 組 -13.9、12 mg 組 -15.0 events/hour。",
+        "Key secondary endpoint 體重平均變化（treatment-regimen estimand）：TRIUMPH-1 中 retatrutide 各組 -12.5 to -22.2%、placebo 組 -4.8%；TRIUMPH-2 中 retatrutide 各組 -12.1 to -18.5%、placebo 組 -5.6%。",
+        "最常見 adverse events 為 gastrointestinal。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Community and EMS Interventions to Improve Survival in Cardiac Arrest",
+      "authors": [
+        "Carolina Malta Hansen",
+        "Konstantin A. Krychtiuk",
+        "Monique A. Starks",
+        "Hussein R. Al-Khalidi",
+        "Daniel B. Mark",
+        "Lisa Monk",
+        "Lisa Kaltenbach",
+        "James G. Jollis",
+        "Sana M. Al-Khatib",
+        "Hayden B. Bosworth",
+        "Kimberly Ward",
+        "Sarah Smith",
+        "Tyler Cope",
+        "Steve Vandeventer",
+        "Jyotsna Garg",
+        "Audrey L. Blewer",
+        "Edward Sharpe",
+        "Thomas D. Rea",
+        "R. Darrell Nelson",
+        "Bryan McNally",
+        "Christopher B. Granger"
+      ],
+      "authors_struct": [
+        {
+          "family": "Malta Hansen",
+          "given": "Carolina"
+        },
+        {
+          "family": "Krychtiuk",
+          "given": "Konstantin A."
+        },
+        {
+          "family": "Starks",
+          "given": "Monique A."
+        },
+        {
+          "family": "Al-Khalidi",
+          "given": "Hussein R."
+        },
+        {
+          "family": "Mark",
+          "given": "Daniel B."
+        },
+        {
+          "family": "Monk",
+          "given": "Lisa"
+        },
+        {
+          "family": "Kaltenbach",
+          "given": "Lisa"
+        },
+        {
+          "family": "Jollis",
+          "given": "James G."
+        },
+        {
+          "family": "Al-Khatib",
+          "given": "Sana M."
+        },
+        {
+          "family": "Bosworth",
+          "given": "Hayden B."
+        },
+        {
+          "family": "Ward",
+          "given": "Kimberly"
+        },
+        {
+          "family": "Smith",
+          "given": "Sarah"
+        },
+        {
+          "family": "Cope",
+          "given": "Tyler"
+        },
+        {
+          "family": "Vandeventer",
+          "given": "Steve"
+        },
+        {
+          "family": "Garg",
+          "given": "Jyotsna"
+        },
+        {
+          "family": "Blewer",
+          "given": "Audrey L."
+        },
+        {
+          "family": "Sharpe",
+          "given": "Edward"
+        },
+        {
+          "family": "Rea",
+          "given": "Thomas D."
+        },
+        {
+          "family": "Nelson",
+          "given": "R. Darrell"
+        },
+        {
+          "family": "McNally",
+          "given": "Bryan"
+        },
+        {
+          "family": "Granger",
+          "given": "Christopher B."
+        }
+      ],
+      "doi": "10.1056/nejmoa2612757",
+      "pmid": "43001758",
+      "url": "https://doi.org/10.1056/nejmoa2612757",
+      "page": "2514-2524",
+      "published": "2026-12-31",
+      "date": "2026-12-31",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Clinical trial",
+      "tldr": "這是一項 registry-based、cluster-randomized trial，納入 North Carolina 由 EMS 處置的成人 OHCA，比較結合 community 與 EMS 的 multifaceted intervention 與 usual care。Primary outcome（存活出院且 CPC 1 或 2）intervention 組 9.0%、usual-care 組 9.4%（adjusted OR 0.97；95% CI 0.75-1.26；P = 0.80）。作者結論：此策略未使良好神經學預後的存活出院比例高於 usual care。",
+      "tags": [
+        "Out-of-hospital cardiac arrest",
+        "CPR",
+        "AED",
+        "Cluster-randomized trial",
+        "EMS"
+      ],
+      "key_findings": [
+        "Intervention 包含四部分：訓練 911 telecommunicators 快速辨識 cardiac arrest、訓練其改善對 bystanders 的 CPR 指導、community CPR training，以及加強 first responders 或 bystanders 在 EMS 抵達前使用 AED。",
+        "2022 年 7 月 1 日至 2026 年 6 月 30 日，intervention 組 28 個 clusters 共 11,615 人，usual-care 組 27 個 clusters 共 10,844 人；median age 64.0 歲，女性占 36.7%，資料來自 Cardiac Arrest Registry to Enhance Survival。",
+        "Primary outcome：intervention 組 9.0%（11,608 人中 1048 人），usual-care 組 9.4%（10,839 人中 1017 人），adjusted OR 0.97（95% CI 0.75-1.26；P = 0.80），未見顯著差異。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Amlodipine-Induced Gingival Overgrowth",
+      "authors": [
+        "Ali Nural",
+        "Ahmet Lutfullah Orhan"
+      ],
+      "authors_struct": [
+        {
+          "family": "Nural",
+          "given": "Ali"
+        },
+        {
+          "family": "Orhan",
+          "given": "Ahmet Lutfullah"
+        }
+      ],
+      "doi": "10.1056/nejmicm2611994",
+      "pmid": "43258105",
+      "url": "https://doi.org/10.1056/nejmicm2611994",
+      "page": "",
+      "published": "2026-12-31",
+      "date": "2026-12-31",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "article_type": "Case report",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Copper Deficiency Mimicking Myelodysplastic Neoplasm",
+      "authors": [
+        "Baldeep Wirk",
+        "Michele Rose Anderson"
+      ],
+      "authors_struct": [
+        {
+          "family": "Wirk",
+          "given": "Baldeep"
+        },
+        {
+          "family": "Anderson",
+          "given": "Michele Rose"
+        }
+      ],
+      "doi": "10.1056/nejmicm2609831",
+      "pmid": "43258104",
+      "url": "https://doi.org/10.1056/nejmicm2609831",
+      "page": "2570-2570",
+      "published": "2026-12-31",
+      "date": "2026-12-31",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "article_type": "Case report",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Case 37-2026: A 66-Year-Old Woman with Fever, Headache, and Altered Mental Status",
+      "authors": [
+        "Carolyn V. Commissaris",
+        "Hillary R. Kelly",
+        "Gabriela S. Hobbs",
+        "Caroline P. Meehan",
+        "Miekan A. Stonhill"
+      ],
+      "authors_struct": [
+        {
+          "family": "Commissaris",
+          "given": "Carolyn V."
+        },
+        {
+          "family": "Kelly",
+          "given": "Hillary R."
+        },
+        {
+          "family": "Hobbs",
+          "given": "Gabriela S."
+        },
+        {
+          "family": "Meehan",
+          "given": "Caroline P."
+        },
+        {
+          "family": "Stonhill",
+          "given": "Miekan A."
+        }
+      ],
+      "doi": "10.1056/nejmcpc2603189",
+      "pmid": "43258106",
+      "url": "https://doi.org/10.1056/nejmcpc2603189",
+      "page": "2571-2579",
+      "published": "2026-12-31",
+      "date": "2026-12-31",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "article_type": "Case report",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Pericarditis",
+      "authors": [
+        "Tom Kai Ming Wang",
+        "Massimo Imazio",
+        "Allan L. Klein"
+      ],
+      "authors_struct": [
+        {
+          "family": "Wang",
+          "given": "Tom Kai Ming"
+        },
+        {
+          "family": "Imazio",
+          "given": "Massimo"
+        },
+        {
+          "family": "Klein",
+          "given": "Allan L."
+        }
+      ],
+      "doi": "10.1056/nejmra2604654",
+      "pmid": "43258103",
+      "url": "https://doi.org/10.1056/nejmra2604654",
+      "page": "2554-2569",
+      "published": "2026-12-31",
+      "date": "2026-12-31",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "article_type": "Review / Guideline",
+      "tldr": "Pericarditis 的 review：盛行率上升、multimodality imaging 進步與針對 pathophysiology 的治療發展使其重獲重視。第一、中間、最後線治療仍依序為 colchicine 併用 NSAIDs、glucocorticoid、pericardiectomy；但近期 guidance 與 guidelines 已轉向將 anti-IL-1 藥物列為第二線（美國）或第三線（歐洲）治療。",
+      "tags": [
+        "Pericarditis",
+        "Anti-IL-1 therapy",
+        "Multimodality imaging",
+        "Clinical guidelines"
+      ],
+      "key_findings": [
+        "新的 guidelines-based diagnostic criteria 已制定，目的是改善這個 heterogeneous 疾病的診斷並促成更早治療。",
+        "Echocardiography、cardiac MRI 與 CT 在 pericarditis 的診斷、risk stratification 與追蹤監測上扮演重要且互補的角色。",
+        "治療上，colchicine 併用 NSAIDs、glucocorticoid 與 pericardiectomy 仍分別為第一、中間與最後線選項。",
+        "近期精簡版 clinical guidance 與 guidelines 文件轉向將 anti-IL-1 藥物用於 pericarditis 第二線（美國）或第三線（歐洲）治療。",
+        "Pericardial disease centers 在治療有 complicating factors 的病人、衛教病人與臨床醫師及推動研究上扮演關鍵角色。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Surrogacy and Abortion in the United States — What’s in the Contract?",
+      "authors": [
+        "Katie Watson"
+      ],
+      "authors_struct": [
+        {
+          "family": "Watson",
+          "given": "Katie"
+        }
+      ],
+      "doi": "10.1056/nejmp2613404",
+      "pmid": "43244807",
+      "url": "https://doi.org/10.1056/nejmp2613404",
+      "page": "2495-2497",
+      "published": "2026-12-31",
+      "date": "2026-12-31",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "International Physicians and the U.S. Medical Workforce — A Vulnerable Pipeline",
+      "authors": [
+        "Oliver J. McElvaney",
+        "Graham T. McMahon"
+      ],
+      "authors_struct": [
+        {
+          "family": "McElvaney",
+          "given": "Oliver J."
+        },
+        {
+          "family": "McMahon",
+          "given": "Graham T."
+        }
+      ],
+      "doi": "10.1056/nejmp2612756",
+      "pmid": "43244812",
+      "url": "https://doi.org/10.1056/nejmp2612756",
+      "page": "2493-2495",
+      "published": "2026-12-31",
+      "date": "2026-12-31",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    }
+  ]
+}
