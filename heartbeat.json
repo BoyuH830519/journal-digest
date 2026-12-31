@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-31T11:47:35+08:00",
+  "run_at": "2027-01-01T04:04:11+08:00",
   "new_keys": [
-    "nejm"
+    "lancet_hematology"
   ],
   "status": "OK",
-  "detail": "archived 1 issue(s); data.json lists 19 issue(s)",
-  "started_at": "2026-12-31T11:44:12+08:00",
+  "detail": "archived 1 issue(s); data.json lists 20 issue(s)",
+  "started_at": "2027-01-01T04:01:23+08:00",
   "trigger": "schedule"
 }

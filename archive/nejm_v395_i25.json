@@ -205,7 +205,11 @@
       "published": "2026-12-31",
       "date": "2026-12-31",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Equivalence Trial",
+        "Comparative Study"
       ],
       "article_type": "Clinical trial",
       "tldr": "這篇 international open-label randomized trial 納入 744 位帶有至少一項 at-risk feature 的 moderate aortic stenosis 病人，比較 TAVR 與 clinical surveillance。2 年時 primary endpoint（death from any cause 或 heart-failure event）發生率在 TAVR 組為 16.7%、surveillance 組為 23.9%（P = 0.02）。作者結論：TAVR 策略在降低上述事件方面優於 clinical surveillance。",
@@ -547,7 +551,9 @@
       "published": "2026-12-31",
       "date": "2026-12-31",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Clinical Trial, Phase II",
+        "Multicenter Study"
       ],
       "article_type": "Clinical trial",
       "tldr": "Registrational phase 1-2 study 以 zidesamtinib 100 mg daily 治療 ROS1 fusion-positive NSCLC，曾用過至少一種 ROS1 TKI 且可評估療效的 118 位病人 ORR 47%（95% CI 37-56）；僅曾用 crizotinib 或 entrectinib 的 56 位 ORR 54%，median PFS 23.8 個月。作者結論：具 antitumor activity，AE 以 low-grade 為主。",
@@ -672,7 +678,10 @@
       "published": "2026-12-31",
       "date": "2026-12-31",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Clinical Trial, Phase III",
+        "Multicenter Study"
       ],
       "article_type": "Clinical trial",
       "tldr": "兩項 phase 3 double-blind RCT 納入 moderate-to-severe OSA 且 BMI ≥27 成人（TRIUMPH-1-OSA 無、TRIUMPH-2-OSA 有 type 2 diabetes）。80 週 AHI 與 placebo 差值（hybrid-treatment estimand）：TRIUMPH-1 的 9 mg 組 -24.4、12 mg 組 -21.9；TRIUMPH-2 的 9 mg 組 -14.4、12 mg 組 -15.1 events/hour。作者結論：retatrutide 降低 AHI 顯著優於 placebo。",
@@ -810,7 +819,9 @@
       "published": "2026-12-31",
       "date": "2026-12-31",
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study"
       ],
       "article_type": "Clinical trial",
       "tldr": "這是一項 registry-based、cluster-randomized trial，納入 North Carolina 由 EMS 處置的成人 OHCA，比較結合 community 與 EMS 的 multifaceted intervention 與 usual care。Primary outcome（存活出院且 CPC 1 或 2）intervention 組 9.0%、usual-care 組 9.4%（adjusted OR 0.97；95% CI 0.75-1.26；P = 0.80）。作者結論：此策略未使良好神經學預後的存活出院比例高於 usual care。",

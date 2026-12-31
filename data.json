@@ -1,6 +1,646 @@
 {
-  "generated_at": "2026-12-31T11:47:35+08:00",
+  "generated_at": "2027-01-01T04:04:11+08:00",
   "issues": [
+    {
+      "key": "lancet_hematology",
+      "journal": "The Lancet Haematology",
+      "issn": "2352-3026",
+      "volume": "14",
+      "issue": "1",
+      "archived_at": "2027-01-01T04:04:11+08:00",
+      "articles": [
+        {
+          "title": "Iron absorption prediction and individualised oral iron supplementation in premenopausal women: a machine learning model development and validation study",
+          "authors": [
+            "Nicole U Stoffel",
+            "Simone G Riva",
+            "Edward Sanders",
+            "Kaushik Pratim Das",
+            "Prashanth Thankachan",
+            "Michael B Zimmermann"
+          ],
+          "authors_struct": [
+            {
+              "family": "Stoffel",
+              "given": "Nicole U"
+            },
+            {
+              "family": "Riva",
+              "given": "Simone G"
+            },
+            {
+              "family": "Sanders",
+              "given": "Edward"
+            },
+            {
+              "family": "Das",
+              "given": "Kaushik Pratim"
+            },
+            {
+              "family": "Thankachan",
+              "given": "Prashanth"
+            },
+            {
+              "family": "Zimmermann",
+              "given": "Michael B"
+            }
+          ],
+          "doi": "10.1016/s2352-3026(26)00258-9",
+          "pmid": "43160234",
+          "url": "https://doi.org/10.1016/s2352-3026(26)00258-9",
+          "page": "e33-e41",
+          "published": "2027-1",
+          "date": "2027-01",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Observational study",
+          "tldr": "Model development and validation study：以 1729 位女性的 5595 筆 stable-isotope 資料建立 XGBoost model，held-out test R2 0.757；multivariable linear regression 僅解釋 29.9% 變異。前瞻評估納入 iron deficiency 瑞士女性（n=54），依預測調整 oral iron 劑量後，high-absorber 與 low-absorber 組的鐵吸收量及 serum ferritin 變化無顯著差異。作者認為此 model could enable individualised dosing。",
+          "tags": [
+            "Iron absorption",
+            "Oral iron dosing",
+            "Machine learning",
+            "Iron deficiency",
+            "XGBoost"
+          ],
+          "key_findings": [
+            "資料來自 ETH Zurich 於 1990 至 2023 年的 55 項研究；XGBoost model 在 held-out test data 解釋 75.7% 變異（R2 0.757，95% CI 0.724 to 0.783），RMSE 0.206（95% CI 0.195 to 0.219）。",
+            "主要預測因子為 iron compound、iron status 與 dietary modifiers，且 feature effects 的個體間差異大。",
+            "14 天 trial（n=18）：預測 high-absorber 組給 100 mg、low-absorber 組給 180 mg 57Fe 標記的 oral iron，兩組均吸收 12-13 mg；組間 total iron absorption 差 -0.35 mg（95% CI -4.13 to 3.36，p=0.54）。",
+            "74 天 trial（n=36）：high-absorber 組每日 80 mg、low-absorber 組每日 160 mg，兩組 iron stores 增加相近；serum ferritin 變化的組間差異在 day 37 為 0.15 log2-fold（95% CI -0.13 to 0.44，p=0.13），day 74 為 0.36 log2-fold（-0.07 to 0.79，p=0.17），均未達顯著。",
+            "作者結論：XGBoost model 大幅改善 iron absorption 預測、能捕捉生理與飲食因素的 non-linear interactions，could enable individualised oral iron dosing。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Bevacizumab for severe chronic bleeding and iron deficiency anaemia in hereditary haemorrhagic telangiectasia (TrUST-HHT): an open-label, single-centre phase 2 trial",
+          "authors": [
+            "Hanny Al-Samkari",
+            "Julia Keating",
+            "Nina Strojny",
+            "Neil Zakai",
+            "Josanna Rodriguez-Lopez",
+            "Rakesh K Jain",
+            "Lorene Pereira",
+            "Carolyn Donovan",
+            "Christos Belibasakis",
+            "Pamela Hodges",
+            "Debbie Jiang",
+            "Michael Pfeffer",
+            "Larissa Bornikova",
+            "Katayoon Goodarzi",
+            "Rachel Rosovsky",
+            "Nicole Ciccolo",
+            "Catherine Elsier",
+            "Nardeen Ayad",
+            "Jennifer Chase",
+            "Benjamin Bowman",
+            "Lalit Joshi",
+            "Alexandra Mossali",
+            "Karla V Ballman",
+            "Dan G Duda",
+            "David J Kuter"
+          ],
+          "authors_struct": [
+            {
+              "family": "Al-Samkari",
+              "given": "Hanny"
+            },
+            {
+              "family": "Keating",
+              "given": "Julia"
+            },
+            {
+              "family": "Strojny",
+              "given": "Nina"
+            },
+            {
+              "family": "Zakai",
+              "given": "Neil"
+            },
+            {
+              "family": "Rodriguez-Lopez",
+              "given": "Josanna"
+            },
+            {
+              "family": "Jain",
+              "given": "Rakesh K"
+            },
+            {
+              "family": "Pereira",
+              "given": "Lorene"
+            },
+            {
+              "family": "Donovan",
+              "given": "Carolyn"
+            },
+            {
+              "family": "Belibasakis",
+              "given": "Christos"
+            },
+            {
+              "family": "Hodges",
+              "given": "Pamela"
+            },
+            {
+              "family": "Jiang",
+              "given": "Debbie"
+            },
+            {
+              "family": "Pfeffer",
+              "given": "Michael"
+            },
+            {
+              "family": "Bornikova",
+              "given": "Larissa"
+            },
+            {
+              "family": "Goodarzi",
+              "given": "Katayoon"
+            },
+            {
+              "family": "Rosovsky",
+              "given": "Rachel"
+            },
+            {
+              "family": "Ciccolo",
+              "given": "Nicole"
+            },
+            {
+              "family": "Elsier",
+              "given": "Catherine"
+            },
+            {
+              "family": "Ayad",
+              "given": "Nardeen"
+            },
+            {
+              "family": "Chase",
+              "given": "Jennifer"
+            },
+            {
+              "family": "Bowman",
+              "given": "Benjamin"
+            },
+            {
+              "family": "Joshi",
+              "given": "Lalit"
+            },
+            {
+              "family": "Mossali",
+              "given": "Alexandra"
+            },
+            {
+              "family": "Ballman",
+              "given": "Karla V"
+            },
+            {
+              "family": "Duda",
+              "given": "Dan G"
+            },
+            {
+              "family": "Kuter",
+              "given": "David J"
+            }
+          ],
+          "doi": "10.1016/s2352-3026(26)00279-6",
+          "pmid": "43186680",
+          "url": "https://doi.org/10.1016/s2352-3026(26)00279-6",
+          "page": "e22-e32",
+          "published": "2027-1",
+          "date": "2027-01",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Clinical trial",
+          "tldr": "Open-label、single-centre phase 2 trial：33 位因鼻出血和／或 GI bleeding 而依賴 RBC transfusion 或 IV iron 的 definite／suspected HHT 成人接受 IV bevacizumab。Primary endpoint HSS median 由 pretreatment 8.2 降至 maintenance 2.0（mean difference -6.3，95% CI -7.6 to -5.1，p<0.0001）。作者結論：出血與貧血顯著改善。",
+          "tags": [
+            "HHT",
+            "Bevacizumab",
+            "Iron deficiency anaemia",
+            "Chronic bleeding",
+            "Phase 2 trial"
+          ],
+          "key_findings": [
+            "Regimen 為 bevacizumab 5 mg/kg，induction 12 週每 2 週一次，maintenance 12 週每 4 週一次；33 位中 2 位未完成 6 週 maintenance，未列入 clinical activity analyses。",
+            "由 pretreatment 到 maintenance，hemoglobin mean difference 3.1 g/dL（95% CI 2.4-3.8，p<0.0001）；ESS mean difference -2.3 分（95% CI -2.8 to -1.7，p<0.0001）。",
+            "IV iron median 用量由 pretreatment 1620 mg（IQR 1530-2300）降至 maintenance 510 mg（0-910，p<0.0001）；RBC transfusion median 在 pretreatment 為 0 units（range 0-7，IQR 0-2），maintenance 為 0 units（0-0，0-0），p=0.0057。",
+            "Grade 3 AE 最常見為 hypertension 3 位（9%）、community-acquired pneumonia 2 位（6%），以及 epistaxis、cellulitis、vasovagal syncope 各 1 位（3%）；serious AE 共 4 位（12%），無 grade 4 事件或死亡。",
+            "作者指出，hypertension 與 musculoskeletal pain 等 AE 的發生頻率高於 retrospective studies 的報告。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Sickle cell disease trials redefined: towards unified clinical endpoints through an international consensus",
+          "authors": [
+            "Mohamed Yassin",
+            "Nirmish Shah",
+            "Andrew Campbell",
+            "Salam AlKindi",
+            "Wally R Smith",
+            "Charles Jonassaint",
+            "Miguel Abboud",
+            "Raffaella Colombatti",
+            "Dipty Jain",
+            "Bernhards Ogutu",
+            "Halima Bello-Manga",
+            "Mariane de Montalembert",
+            "Ana Cristina Silva-Pinto",
+            "Steven Okoli",
+            "Abdelaziz Fahem",
+            "Biree Andemariam"
+          ],
+          "authors_struct": [
+            {
+              "family": "Yassin",
+              "given": "Mohamed"
+            },
+            {
+              "family": "Shah",
+              "given": "Nirmish"
+            },
+            {
+              "family": "Campbell",
+              "given": "Andrew"
+            },
+            {
+              "family": "AlKindi",
+              "given": "Salam"
+            },
+            {
+              "family": "Smith",
+              "given": "Wally R"
+            },
+            {
+              "family": "Jonassaint",
+              "given": "Charles"
+            },
+            {
+              "family": "Abboud",
+              "given": "Miguel"
+            },
+            {
+              "family": "Colombatti",
+              "given": "Raffaella"
+            },
+            {
+              "family": "Jain",
+              "given": "Dipty"
+            },
+            {
+              "family": "Ogutu",
+              "given": "Bernhards"
+            },
+            {
+              "family": "Bello-Manga",
+              "given": "Halima"
+            },
+            {
+              "family": "de Montalembert",
+              "given": "Mariane"
+            },
+            {
+              "family": "Silva-Pinto",
+              "given": "Ana Cristina"
+            },
+            {
+              "family": "Okoli",
+              "given": "Steven"
+            },
+            {
+              "family": "Fahem",
+              "given": "Abdelaziz"
+            },
+            {
+              "family": "Andemariam",
+              "given": "Biree"
+            }
+          ],
+          "doi": "10.1016/s2352-3026(26)00217-6",
+          "pmid": "",
+          "url": "https://doi.org/10.1016/s2352-3026(26)00217-6",
+          "page": "e52-e62",
+          "published": "2027-1",
+          "date": "2027-01",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Geographical and socioeconomic differences in incidence and survival in primary CNS lymphoma: an England-wide, retrospective, population-based study",
+          "authors": [
+            "Indrani Karpha",
+            "Nurunnahar Akter",
+            "Sarrah Tayabali",
+            "Toyyib Abdulkareem",
+            "Temitope Erinfolami",
+            "Brogan Johnston",
+            "David Howarth",
+            "Kate Cwynarski",
+            "Jeffery Smith",
+            "Yeong Jer Lim",
+            "Nagesh Kalakonda",
+            "Catrin Tudur Smith",
+            "Andrew Pettitt",
+            "Christopher P Fox",
+            "Mark Bishton"
+          ],
+          "authors_struct": [
+            {
+              "family": "Karpha",
+              "given": "Indrani"
+            },
+            {
+              "family": "Akter",
+              "given": "Nurunnahar"
+            },
+            {
+              "family": "Tayabali",
+              "given": "Sarrah"
+            },
+            {
+              "family": "Abdulkareem",
+              "given": "Toyyib"
+            },
+            {
+              "family": "Erinfolami",
+              "given": "Temitope"
+            },
+            {
+              "family": "Johnston",
+              "given": "Brogan"
+            },
+            {
+              "family": "Howarth",
+              "given": "David"
+            },
+            {
+              "family": "Cwynarski",
+              "given": "Kate"
+            },
+            {
+              "family": "Smith",
+              "given": "Jeffery"
+            },
+            {
+              "family": "Lim",
+              "given": "Yeong Jer"
+            },
+            {
+              "family": "Kalakonda",
+              "given": "Nagesh"
+            },
+            {
+              "family": "Smith",
+              "given": "Catrin Tudur"
+            },
+            {
+              "family": "Pettitt",
+              "given": "Andrew"
+            },
+            {
+              "family": "Fox",
+              "given": "Christopher P"
+            },
+            {
+              "family": "Bishton",
+              "given": "Mark"
+            }
+          ],
+          "doi": "10.1016/s2352-3026(26)00277-2",
+          "pmid": "43205419",
+          "url": "https://doi.org/10.1016/s2352-3026(26)00277-2",
+          "page": "e42-e51",
+          "published": "2027-1",
+          "date": "2027-01",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Observational study",
+          "tldr": "England 全國 retrospective population-based cohort study 納入 1727 位 2014–2022 年新診斷 PCNSL 成人（median age 67 歲）。ASIR 為每年每百萬人口 4·5 例，median OS 11·2 個月。deprivation 與 government region 皆獨立相關於 cause-specific survival；作者認為整體存活仍差，區域差異意味診斷路徑與治療處置不一。",
+          "tags": [
+            "PCNSL",
+            "Epidemiology",
+            "Socioeconomic disparities",
+            "Survival outcomes",
+            "Population-based study"
+          ],
+          "key_findings": [
+            "1727 位 PCNSL 病人中男性 940 位（54·4%）、女性 787 位（45·6%），median age 67 歲（IQR 58-73），median follow-up 5·4 年（IQR 3·4-7·5）。",
+            "ASIR 為每年每百萬人口 4·5 例（95% CI 4·2-5·1）；incidence 隨年齡上升且有區域差異，East Midlands 相較 London 的 IRR 為 1·26（95% CI 1·03-1·54，p=0·028）。",
+            "median OS 11·2 個月（95% CI 10·1-12·3），median net survival 11·6 個月（95% CI 10·3-13·7）。",
+            "most deprived 地區相較 least deprived 地區，cause-specific mortality 的 adjusted HR 為 1·45（95% CI 1·17-1·80）。",
+            "government region 亦獨立相關於 cause-specific survival（global p<0·0001）：相較 London，East Midlands 的 adjusted HR 為 0·73（95% CI 0·55-0·98），North East 為 1·56（95% CI 1·13-2·15）；作者認為需進一步研究釐清差異成因。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Etavopivat for adolescents and adults with sickle cell disease (HIBISCUS): results of the phase 2 part of a randomised, double-blind, placebo-controlled phase 2/3 study",
+          "authors": [
+            "Sophia Delicou",
+            "Fuad El Rassi",
+            "Biree Andemariam",
+            "Adlette Inati",
+            "Miguel R Abboud",
+            "Andrew Eisenberger",
+            "Marilyn J Telen",
+            "Jessie Githanga",
+            "Ibrahim Idris",
+            "Sanjeev Forsyth",
+            "Sunil Navani",
+            "Eric Wu",
+            "Julie Kanter"
+          ],
+          "authors_struct": [
+            {
+              "family": "Delicou",
+              "given": "Sophia"
+            },
+            {
+              "family": "El Rassi",
+              "given": "Fuad"
+            },
+            {
+              "family": "Andemariam",
+              "given": "Biree"
+            },
+            {
+              "family": "Inati",
+              "given": "Adlette"
+            },
+            {
+              "family": "Abboud",
+              "given": "Miguel R"
+            },
+            {
+              "family": "Eisenberger",
+              "given": "Andrew"
+            },
+            {
+              "family": "Telen",
+              "given": "Marilyn J"
+            },
+            {
+              "family": "Githanga",
+              "given": "Jessie"
+            },
+            {
+              "family": "Idris",
+              "given": "Ibrahim"
+            },
+            {
+              "family": "Forsyth",
+              "given": "Sanjeev"
+            },
+            {
+              "family": "Navani",
+              "given": "Sunil"
+            },
+            {
+              "family": "Wu",
+              "given": "Eric"
+            },
+            {
+              "family": "Kanter",
+              "given": "Julie"
+            }
+          ],
+          "doi": "10.1016/s2352-3026(26)00302-9",
+          "pmid": "43172227",
+          "url": "https://doi.org/10.1016/s2352-3026(26)00302-9",
+          "page": "e8-e21",
+          "published": "2027-1",
+          "date": "2027-01",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Clinical trial",
+          "tldr": "HIBISCUS phase 2（randomised, double-blind, placebo-controlled）納入 60 位 sickle cell disease 青少年與成人。52 週 annualised VOC rate：etavopivat 200 mg 組 1.07、400 mg 組 1.06、placebo 組 1.97；week 24 Hb response rate 依序為 200 mg 組 38%、400 mg 組 25%、placebo 組 11%，未達顯著差異。作者認為可能有益，需 phase 3 確認。",
+          "tags": [
+            "sickle cell disease",
+            "etavopivat",
+            "PK activator",
+            "phase 2 RCT",
+            "vaso-occlusive crisis"
+          ],
+          "key_findings": [
+            "族群為 12-65 歲、任何 genotype、Hb 5.5 g/dL 以上至 10.5 g/dL、過去 12 個月有 2-10 次 VOC；1:1:1 分配至 200 mg 組（21 位）、400 mg 組（20 位）、placebo 組（19 位），每日口服一次共 52 週。",
+            "Week 12 interim analysis 的 Hb response（較 baseline 上升 >1 g/dL）：200 mg 組 21 位中 11 位（52%）、400 mg 組 20 位中 9 位（45%）、placebo 組 19 位中 1 位（5%），未達 futility criterion；依 interim 結果與 safety data 選定 400 mg 每日一次進入 phase 3。",
+            "Coprimary endpoints：week 24 Hb response 在 200 mg 組 8/21（38%）、400 mg 組 5/20（25%）、placebo 組 2/19（11%），與 placebo 相比 200 mg 組 p=0.19、400 mg 組 p=0.66，未達顯著差異；52 週 annualised VOC rate 在 200 mg 組 1.07（95% CI 0.49-2.37）、400 mg 組 1.06（0.46-2.46）、placebo 組 1.97（0.89-4.36）。",
+            "最常見 grade 3 event 為 sickle cell anaemia with crisis：200 mg 組 5 位（24%）、400 mg 組 5 位（25%）、placebo 組 4 位（21%）；serious adverse events 在 200 mg 組 5 位、400 mg 組 4 位、placebo 組 3 位，未通報 grade 4 或 5 events。",
+            "作者結論：結果支持 etavopivat 的 dose selection，並提示其對 sickle cell disease 的 anaemia 與 VOC 可能有益，值得在 phase 3 確認。"
+          ],
+          "has_abstract": true
+        },
+        {
+          "title": "Identifying gaps in the haematology health equity literature",
+          "authors": [
+            "Bonnie Lu",
+            "James Troyer",
+            "Ajibike Lapite",
+            "Angela C Weyand",
+            "Warren B Fingrut"
+          ],
+          "authors_struct": [
+            {
+              "family": "Lu",
+              "given": "Bonnie"
+            },
+            {
+              "family": "Troyer",
+              "given": "James"
+            },
+            {
+              "family": "Lapite",
+              "given": "Ajibike"
+            },
+            {
+              "family": "Weyand",
+              "given": "Angela C"
+            },
+            {
+              "family": "Fingrut",
+              "given": "Warren B"
+            }
+          ],
+          "doi": "10.1016/s2352-3026(26)00328-5",
+          "pmid": "",
+          "url": "https://doi.org/10.1016/s2352-3026(26)00328-5",
+          "page": "e5-e7",
+          "published": "2027-1",
+          "date": "2027-01",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Bridging the trials gap in primary CNS lymphoma",
+          "authors": [
+            "Teresa Calimeri"
+          ],
+          "authors_struct": [
+            {
+              "family": "Calimeri",
+              "given": "Teresa"
+            }
+          ],
+          "doi": "10.1016/s2352-3026(26)00330-3",
+          "pmid": "43205420",
+          "url": "https://doi.org/10.1016/s2352-3026(26)00330-3",
+          "page": "e2-e3",
+          "published": "2027-1",
+          "date": "2027-01",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        },
+        {
+          "title": "Do people with acute myeloid leukaemia and high-risk myelodysplastic neoplasms benefit from pretransplantation chemotherapy?",
+          "authors": [
+            "Edward A Copelan",
+            "Belinda R Avalos",
+            "Robert P Gale"
+          ],
+          "authors_struct": [
+            {
+              "family": "Copelan",
+              "given": "Edward A"
+            },
+            {
+              "family": "Avalos",
+              "given": "Belinda R"
+            },
+            {
+              "family": "Gale",
+              "given": "Robert P"
+            }
+          ],
+          "doi": "10.1016/s2352-3026(26)00229-2",
+          "pmid": "",
+          "url": "https://doi.org/10.1016/s2352-3026(26)00229-2",
+          "page": "e63-e68",
+          "published": "2027-1",
+          "date": "2027-01",
+          "publication_types": [],
+          "article_type": "Other",
+          "tldr": "",
+          "tags": [],
+          "key_findings": [],
+          "has_abstract": false
+        }
+      ]
+    },
     {
       "key": "nejm",
       "journal": "New England Journal of Medicine",
@@ -208,7 +848,11 @@
           "published": "2026-12-31",
           "date": "2026-12-31",
           "publication_types": [
-            "Journal Article"
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Multicenter Study",
+            "Equivalence Trial",
+            "Comparative Study"
           ],
           "article_type": "Clinical trial",
           "tldr": "這篇 international open-label randomized trial 納入 744 位帶有至少一項 at-risk feature 的 moderate aortic stenosis 病人，比較 TAVR 與 clinical surveillance。2 年時 primary endpoint（death from any cause 或 heart-failure event）發生率在 TAVR 組為 16.7%、surveillance 組為 23.9%（P = 0.02）。作者結論：TAVR 策略在降低上述事件方面優於 clinical surveillance。",
@@ -550,7 +1194,9 @@
           "published": "2026-12-31",
           "date": "2026-12-31",
           "publication_types": [
-            "Journal Article"
+            "Journal Article",
+            "Clinical Trial, Phase II",
+            "Multicenter Study"
           ],
           "article_type": "Clinical trial",
           "tldr": "Registrational phase 1-2 study 以 zidesamtinib 100 mg daily 治療 ROS1 fusion-positive NSCLC，曾用過至少一種 ROS1 TKI 且可評估療效的 118 位病人 ORR 47%（95% CI 37-56）；僅曾用 crizotinib 或 entrectinib 的 56 位 ORR 54%，median PFS 23.8 個月。作者結論：具 antitumor activity，AE 以 low-grade 為主。",
@@ -675,7 +1321,10 @@
           "published": "2026-12-31",
           "date": "2026-12-31",
           "publication_types": [
-            "Journal Article"
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Clinical Trial, Phase III",
+            "Multicenter Study"
           ],
           "article_type": "Clinical trial",
           "tldr": "兩項 phase 3 double-blind RCT 納入 moderate-to-severe OSA 且 BMI ≥27 成人（TRIUMPH-1-OSA 無、TRIUMPH-2-OSA 有 type 2 diabetes）。80 週 AHI 與 placebo 差值（hybrid-treatment estimand）：TRIUMPH-1 的 9 mg 組 -24.4、12 mg 組 -21.9；TRIUMPH-2 的 9 mg 組 -14.4、12 mg 組 -15.1 events/hour。作者結論：retatrutide 降低 AHI 顯著優於 placebo。",
@@ -813,7 +1462,9 @@
           "published": "2026-12-31",
           "date": "2026-12-31",
           "publication_types": [
-            "Journal Article"
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Multicenter Study"
           ],
           "article_type": "Clinical trial",
           "tldr": "這是一項 registry-based、cluster-randomized trial，納入 North Carolina 由 EMS 處置的成人 OHCA，比較結合 community 與 EMS 的 multifaceted intervention 與 usual care。Primary outcome（存活出院且 CPC 1 或 2）intervention 組 9.0%、usual-care 組 9.4%（adjusted OR 0.97；95% CI 0.75-1.26；P = 0.80）。作者結論：此策略未使良好神經學預後的存活出院比例高於 usual care。",
