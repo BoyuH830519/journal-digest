@@ -1,10 +1,10 @@
 {
-  "run_at": "2027-01-01T04:04:11+08:00",
+  "run_at": "2027-01-01T11:53:31+08:00",
   "new_keys": [
-    "lancet_hematology"
+    "ajh"
   ],
   "status": "OK",
-  "detail": "archived 1 issue(s); data.json lists 20 issue(s)",
-  "started_at": "2027-01-01T04:01:23+08:00",
+  "detail": "archived 1 issue(s); data.json lists 21 issue(s)",
+  "started_at": "2027-01-01T11:51:03+08:00",
   "trigger": "schedule"
 }

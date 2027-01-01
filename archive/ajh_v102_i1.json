@@ -1,0 +1,1570 @@
+{
+  "key": "ajh",
+  "journal": "American Journal of Hematology",
+  "issn": "0361-8609",
+  "volume": "102",
+  "issue": "1",
+  "issue_year": "2027",
+  "archived_at": "2027-01-01T11:53:31+08:00",
+  "articles": [
+    {
+      "title": "Heritability of Transcranial Doppler Velocity in Sickle Cell Anemia Across Two Independent Pediatric Cohorts",
+      "authors": [
+        "Guolian Kang",
+        "Clifford M. Takemoto",
+        "Mitchell J. Weiss",
+        "Parul Rai",
+        "Deepa Manwani",
+        "Sara R. Rashkin",
+        "Chengzhou Wu",
+        "Michael R. DeBaun"
+      ],
+      "authors_struct": [
+        {
+          "family": "Kang",
+          "given": "Guolian"
+        },
+        {
+          "family": "Takemoto",
+          "given": "Clifford M."
+        },
+        {
+          "family": "Weiss",
+          "given": "Mitchell J."
+        },
+        {
+          "family": "Rai",
+          "given": "Parul"
+        },
+        {
+          "family": "Manwani",
+          "given": "Deepa"
+        },
+        {
+          "family": "Rashkin",
+          "given": "Sara R."
+        },
+        {
+          "family": "Wu",
+          "given": "Chengzhou"
+        },
+        {
+          "family": "DeBaun",
+          "given": "Michael R."
+        }
+      ],
+      "doi": "10.1002/ajh.70534",
+      "pmid": "42918744",
+      "url": "https://doi.org/10.1002/ajh.70534",
+      "page": "132-136",
+      "published": "2026-10-22",
+      "date": "2026-10-22",
+      "publication_types": [
+        "Letter"
+      ],
+      "article_type": "Letter / Commentary",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Outcomes of Patients With AL Amyloidosis and End-Stage Renal Disease After Initiation of Therapy",
+      "authors": [
+        "Foteini Theodorakakou",
+        "Lilli Sophie Sester",
+        "Ute Hegenbart",
+        "Paolo Milani",
+        "Claudia Bellofiore",
+        "Erasmia Psimenou",
+        "Charikleia Gakiopoulou",
+        "Meletios A. Dimopoulos",
+        "Giovanni Palladini",
+        "Stefan O. Schönland",
+        "Efstathios Kastritis"
+      ],
+      "authors_struct": [
+        {
+          "family": "Theodorakakou",
+          "given": "Foteini"
+        },
+        {
+          "family": "Sester",
+          "given": "Lilli Sophie"
+        },
+        {
+          "family": "Hegenbart",
+          "given": "Ute"
+        },
+        {
+          "family": "Milani",
+          "given": "Paolo"
+        },
+        {
+          "family": "Bellofiore",
+          "given": "Claudia"
+        },
+        {
+          "family": "Psimenou",
+          "given": "Erasmia"
+        },
+        {
+          "family": "Gakiopoulou",
+          "given": "Charikleia"
+        },
+        {
+          "family": "Dimopoulos",
+          "given": "Meletios A."
+        },
+        {
+          "family": "Palladini",
+          "given": "Giovanni"
+        },
+        {
+          "family": "Schönland",
+          "given": "Stefan O."
+        },
+        {
+          "family": "Kastritis",
+          "given": "Efstathios"
+        }
+      ],
+      "doi": "10.1002/ajh.70532",
+      "pmid": "42905114",
+      "url": "https://doi.org/10.1002/ajh.70532",
+      "page": "54-66",
+      "published": "2026-10-21",
+      "date": "2026-10-21",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "article_type": "Observational study",
+      "tldr": "歐洲三中心合作研究，納入 362 位病程中開始 dialysis 的 AL amyloidosis 病人，開始 dialysis 後 median survival 40 個月。之後再接受治療者中，達 CR/VGPR 組 median postdialysis survival 63.8 個月，PR 以下組 42 個月。作者結論：此族群預後仍差，但達 deep hematologic response 且 cardiac 與 clonal disease 有限者可有較長存活。",
+      "tags": [
+        "AL amyloidosis",
+        "ESRD",
+        "Dialysis",
+        "Hematologic response",
+        "Prognostic factors"
+      ],
+      "key_findings": [
+        "Heart involvement、診斷時較高的 BMPC infiltration 及 lambda light chain type，與較差的存活相關。",
+        "開始 dialysis 時的 cardiac biomarkers 可預測 postdialysis outcome，但表現與未 dialysis 病人不同。",
+        "開始 dialysis 時 FLCs 濃度較高亦具預後意義，且獨立於 cardiac biomarkers 及其他不良因子。",
+        "開始 dialysis 後有 151 位接受進一步治療；達 CR/VGPR 組 median postdialysis survival 顯著較長，為 63.8 個月，PR 以下組為 42 個月（此為依治療反應分組的非隨機比較）。",
+        "作者認為達 deep hematologic response 且 cardiac 與 clonal disease 有限的病人，也可考慮 renal transplantation。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Longevity in Thalassemia: Which Clock Are We Trying to Slow?",
+      "authors": [
+        "Khaled M. Musallam",
+        "Shahrukh Hashmi",
+        "Mohamed Al Ameri",
+        "Ayman W. El‐Hattab",
+        "Ali T. Taher"
+      ],
+      "authors_struct": [
+        {
+          "family": "Musallam",
+          "given": "Khaled M."
+        },
+        {
+          "family": "Hashmi",
+          "given": "Shahrukh"
+        },
+        {
+          "family": "Al Ameri",
+          "given": "Mohamed"
+        },
+        {
+          "family": "El‐Hattab",
+          "given": "Ayman W."
+        },
+        {
+          "family": "Taher",
+          "given": "Ali T."
+        }
+      ],
+      "doi": "10.1002/ajh.70529",
+      "pmid": "42907168",
+      "url": "https://doi.org/10.1002/ajh.70529",
+      "page": "129-131",
+      "published": "2026-10-21",
+      "date": "2026-10-21",
+      "publication_types": [
+        "Letter"
+      ],
+      "article_type": "Letter / Commentary",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Voxelotor in Children With Conditional Cerebral Blood Flow Velocity: What HOPE Kids 2 Teaches Us About Efficacy, Mortality, and Malaria Risk in Africa",
+      "authors": [
+        "Jeffrey G. Edwards",
+        "Julie Makani",
+        "Natasha M. Archer"
+      ],
+      "authors_struct": [
+        {
+          "family": "Edwards",
+          "given": "Jeffrey G."
+        },
+        {
+          "family": "Makani",
+          "given": "Julie"
+        },
+        {
+          "family": "Archer",
+          "given": "Natasha M."
+        }
+      ],
+      "doi": "10.1002/ajh.70537",
+      "pmid": "42902477",
+      "url": "https://doi.org/10.1002/ajh.70537",
+      "page": "7-10",
+      "published": "2026-10-20",
+      "date": "2026-10-20",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Utilization and Outcomes of Hemodialysis and Peritoneal Dialysis in Sickle Cell–Attributed End-Stage Kidney Disease",
+      "authors": [
+        "Miriam A. Osei",
+        "Mahyar Heydarpour",
+        "J. Kevin Tucker",
+        "Maureen Okam Achebe"
+      ],
+      "authors_struct": [
+        {
+          "family": "Osei",
+          "given": "Miriam A."
+        },
+        {
+          "family": "Heydarpour",
+          "given": "Mahyar"
+        },
+        {
+          "family": "Tucker",
+          "given": "J. Kevin"
+        },
+        {
+          "family": "Achebe",
+          "given": "Maureen Okam"
+        }
+      ],
+      "doi": "10.1002/ajh.70530",
+      "pmid": "42895903",
+      "url": "https://doi.org/10.1002/ajh.70530",
+      "page": "123-128",
+      "published": "2026-10-19",
+      "date": "2026-10-19",
+      "publication_types": [
+        "Letter"
+      ],
+      "article_type": "Letter / Commentary",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Rusfertide for Polycythemia Vera: Incremental Benefit Assessment",
+      "authors": [
+        "Ayalew Tefferi",
+        "Naseema Gangat",
+        "Paola Guglielmelli",
+        "Alessandro M. Vannucchi",
+        "Tiziano Barbui"
+      ],
+      "authors_struct": [
+        {
+          "family": "Tefferi",
+          "given": "Ayalew"
+        },
+        {
+          "family": "Gangat",
+          "given": "Naseema"
+        },
+        {
+          "family": "Guglielmelli",
+          "given": "Paola"
+        },
+        {
+          "family": "Vannucchi",
+          "given": "Alessandro M."
+        },
+        {
+          "family": "Barbui",
+          "given": "Tiziano"
+        }
+      ],
+      "doi": "10.1002/ajh.70528",
+      "pmid": "42891571",
+      "url": "https://doi.org/10.1002/ajh.70528",
+      "page": "120-122",
+      "published": "2026-10-17",
+      "date": "2026-10-17",
+      "publication_types": [
+        "Letter"
+      ],
+      "article_type": "Review / Guideline",
+      "tldr": "本文主題為 rusfertide 用於 polycythemia vera 的 incremental benefit assessment。內容涵蓋 rusfertide 的 mechanism of action，以及其在 polycythemia vera 的 clinical trial 結果。",
+      "tags": [
+        "Rusfertide",
+        "Polycythemia Vera",
+        "Incremental Benefit Assessment",
+        "Mechanism of Action"
+      ],
+      "key_findings": [
+        "評估主題：rusfertide 用於 polycythemia vera 的 incremental benefit。",
+        "涵蓋內容之一為 rusfertide 的 mechanism of action。",
+        "涵蓋內容之二為 rusfertide 在 polycythemia vera 的 clinical trial 結果。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "A Novel Molecular Etiology of Paradoxical Hereditary Thrombocytosis Caused by Germline JAK2 Loss-of-Function",
+      "authors": [
+        "Guillaume Beziat",
+        "Elodie Rosa",
+        "Caroline Marty",
+        "Alyx Faurel",
+        "Hana Raslova",
+        "Lucie Rigolot",
+        "Christophe Marzac",
+        "Christine Bellanné‐Chantelot",
+        "William Vainchenker",
+        "Eric Delabesse",
+        "Véronique De Mas",
+        "Isabelle Plo"
+      ],
+      "authors_struct": [
+        {
+          "family": "Beziat",
+          "given": "Guillaume"
+        },
+        {
+          "family": "Rosa",
+          "given": "Elodie"
+        },
+        {
+          "family": "Marty",
+          "given": "Caroline"
+        },
+        {
+          "family": "Faurel",
+          "given": "Alyx"
+        },
+        {
+          "family": "Raslova",
+          "given": "Hana"
+        },
+        {
+          "family": "Rigolot",
+          "given": "Lucie"
+        },
+        {
+          "family": "Marzac",
+          "given": "Christophe"
+        },
+        {
+          "family": "Bellanné‐Chantelot",
+          "given": "Christine"
+        },
+        {
+          "family": "Vainchenker",
+          "given": "William"
+        },
+        {
+          "family": "Delabesse",
+          "given": "Eric"
+        },
+        {
+          "family": "De Mas",
+          "given": "Véronique"
+        },
+        {
+          "family": "Plo",
+          "given": "Isabelle"
+        }
+      ],
+      "doi": "10.1002/ajh.70524",
+      "pmid": "42891529",
+      "url": "https://doi.org/10.1002/ajh.70524",
+      "page": "114-117",
+      "published": "2026-10-17",
+      "date": "2026-10-17",
+      "publication_types": [
+        "Letter"
+      ],
+      "article_type": "Letter / Commentary",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Clarifying Transfusion Endpoint and Safety Reporting in the Phase III rhTPO Trial",
+      "authors": [
+        "Jia Liu"
+      ],
+      "authors_struct": [
+        {
+          "family": "Liu",
+          "given": "Jia"
+        }
+      ],
+      "doi": "10.1002/ajh.70527",
+      "pmid": "42888520",
+      "url": "https://doi.org/10.1002/ajh.70527",
+      "page": "118-119",
+      "published": "2026-10-16",
+      "date": "2026-10-16",
+      "publication_types": [
+        "Letter"
+      ],
+      "article_type": "Letter / Commentary",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Combination Therapy of Vinblastine, Prednisolone, Methotrexate, and 6-Mercaptopurine as a Front-Line Therapy for Adult Patients With Langerhans Cell Histiocytosis",
+      "authors": [
+        "Aki Sato",
+        "Nozomi Yusa",
+        "Yukihisa Tanaka",
+        "Miho Ogawa",
+        "Eigo Shimizu",
+        "Koji Jimbo",
+        "Kazuaki Yokoyama",
+        "Masanori Nojima",
+        "Seiya Imoto",
+        "Arinobu Tojo",
+        "Yasuhito Nannya"
+      ],
+      "authors_struct": [
+        {
+          "family": "Sato",
+          "given": "Aki"
+        },
+        {
+          "family": "Yusa",
+          "given": "Nozomi"
+        },
+        {
+          "family": "Tanaka",
+          "given": "Yukihisa"
+        },
+        {
+          "family": "Ogawa",
+          "given": "Miho"
+        },
+        {
+          "family": "Shimizu",
+          "given": "Eigo"
+        },
+        {
+          "family": "Jimbo",
+          "given": "Koji"
+        },
+        {
+          "family": "Yokoyama",
+          "given": "Kazuaki"
+        },
+        {
+          "family": "Nojima",
+          "given": "Masanori"
+        },
+        {
+          "family": "Imoto",
+          "given": "Seiya"
+        },
+        {
+          "family": "Tojo",
+          "given": "Arinobu"
+        },
+        {
+          "family": "Nannya",
+          "given": "Yasuhito"
+        }
+      ],
+      "doi": "10.1002/ajh.70523",
+      "pmid": "42875893",
+      "url": "https://doi.org/10.1002/ajh.70523",
+      "page": "108-113",
+      "published": "2026-10-14",
+      "date": "2026-10-14",
+      "publication_types": [
+        "Letter"
+      ],
+      "article_type": "Letter / Commentary",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "A Myeloma Masquerade: CCND3 -Rearranged Plasma Cell Myeloma Mimicking Lymphoplasmacytic Lymphoma",
+      "authors": [
+        "Stephen J. Babcock",
+        "Valentina Nardi"
+      ],
+      "authors_struct": [
+        {
+          "family": "Babcock",
+          "given": "Stephen J."
+        },
+        {
+          "family": "Nardi",
+          "given": "Valentina"
+        }
+      ],
+      "doi": "10.1002/ajh.70526",
+      "pmid": "42875901",
+      "url": "https://doi.org/10.1002/ajh.70526",
+      "page": "91-92",
+      "published": "2026-10-14",
+      "date": "2026-10-14",
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "article_type": "Case report",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Plasma Exchange and Daratumumab for Myeloma Cast Nephropathy",
+      "authors": [
+        "Christina I. Shincovich",
+        "Api Chewcharat",
+        "Motohiko Adomi",
+        "Emma E. McGee",
+        "Raphael Kim",
+        "Marta Pirovano",
+        "Jason Prosek",
+        "Srinivas S. Devarakonda",
+        "Joshua Leisring",
+        "Eshetu Obole",
+        "Jasmin Tharakan",
+        "Arti Vaishnav",
+        "Nattawat Klomjit",
+        "Pornlada Likasitwatanakul",
+        "Chester Andrzejewski",
+        "Sajjad Hassan",
+        "Annie Elizabeth Abraham",
+        "Lynne O'Hearn",
+        "Oscar Garcia Valencia",
+        "Jennifer S. McDonald",
+        "M. Salman Sheikh",
+        "Boyoung Michelle Kim",
+        "Priscilla Koirala",
+        "A. Bilal Malik",
+        "Anip Bansal",
+        "Blaithin A. McMahon",
+        "Benjamin Teruel",
+        "Jaya Kala",
+        "Abdallah Geara",
+        "Kristen Tillquist",
+        "Swetha Kanduri",
+        "Raphael Szalat",
+        "Ali Aijaz",
+        "Omar Mamlouk",
+        "Susan L. Ziolkowski",
+        "Jillian Caldwell",
+        "Marco Bonilla",
+        "Nader Ismail",
+        "Pooja D. Amarapurkar",
+        "Joseph K. Franz",
+        "Rasheed A. Balogun",
+        "Eibhlin Goggins",
+        "Claude Bassil",
+        "Shrinjaya Thapa",
+        "Rachid Baz",
+        "Daniel Sanghoon Shin",
+        "Jonathan E. Zuckerman",
+        "Kanwarpal Kahlon",
+        "Yesha Shah",
+        "Kenar D. Jhaveri",
+        "Richa Thakur",
+        "Jingjing Zhang",
+        "Priya Deshpande",
+        "Matthew H. Abramson",
+        "Dureya Syed",
+        "Arun Rajasekaran",
+        "Ashwini Pujari",
+        "Jay S. Raval",
+        "Linette Bosques",
+        "Florence H. Porterfield",
+        "Eashwar V. Somasundaram",
+        "Sophia L. Wells",
+        "Mia B. Rubman",
+        "Robert Seitter Pérez",
+        "Alexa C. Peterkin",
+        "Carolina Saldanha Neves Horta Lima",
+        "Naoka Murakami",
+        "Maho Terashita",
+        "E. Bridget Kim",
+        "Kareem Mosaheb",
+        "Paul E. Hanna",
+        "Omar Nadeem",
+        "David E. Leaf",
+        "Raad B. Chowdhury",
+        "Sean R. Stowell",
+        "Andrew J. Yee",
+        "Nelson Leung",
+        "Shruti Gupta"
+      ],
+      "authors_struct": [
+        {
+          "family": "Shincovich",
+          "given": "Christina I."
+        },
+        {
+          "family": "Chewcharat",
+          "given": "Api"
+        },
+        {
+          "family": "Adomi",
+          "given": "Motohiko"
+        },
+        {
+          "family": "McGee",
+          "given": "Emma E."
+        },
+        {
+          "family": "Kim",
+          "given": "Raphael"
+        },
+        {
+          "family": "Pirovano",
+          "given": "Marta"
+        },
+        {
+          "family": "Prosek",
+          "given": "Jason"
+        },
+        {
+          "family": "Devarakonda",
+          "given": "Srinivas S."
+        },
+        {
+          "family": "Leisring",
+          "given": "Joshua"
+        },
+        {
+          "family": "Obole",
+          "given": "Eshetu"
+        },
+        {
+          "family": "Tharakan",
+          "given": "Jasmin"
+        },
+        {
+          "family": "Vaishnav",
+          "given": "Arti"
+        },
+        {
+          "family": "Klomjit",
+          "given": "Nattawat"
+        },
+        {
+          "family": "Likasitwatanakul",
+          "given": "Pornlada"
+        },
+        {
+          "family": "Andrzejewski",
+          "given": "Chester"
+        },
+        {
+          "family": "Hassan",
+          "given": "Sajjad"
+        },
+        {
+          "family": "Abraham",
+          "given": "Annie Elizabeth"
+        },
+        {
+          "family": "O'Hearn",
+          "given": "Lynne"
+        },
+        {
+          "family": "Garcia Valencia",
+          "given": "Oscar"
+        },
+        {
+          "family": "McDonald",
+          "given": "Jennifer S."
+        },
+        {
+          "family": "Sheikh",
+          "given": "M. Salman"
+        },
+        {
+          "family": "Kim",
+          "given": "Boyoung Michelle"
+        },
+        {
+          "family": "Koirala",
+          "given": "Priscilla"
+        },
+        {
+          "family": "Malik",
+          "given": "A. Bilal"
+        },
+        {
+          "family": "Bansal",
+          "given": "Anip"
+        },
+        {
+          "family": "McMahon",
+          "given": "Blaithin A."
+        },
+        {
+          "family": "Teruel",
+          "given": "Benjamin"
+        },
+        {
+          "family": "Kala",
+          "given": "Jaya"
+        },
+        {
+          "family": "Geara",
+          "given": "Abdallah"
+        },
+        {
+          "family": "Tillquist",
+          "given": "Kristen"
+        },
+        {
+          "family": "Kanduri",
+          "given": "Swetha"
+        },
+        {
+          "family": "Szalat",
+          "given": "Raphael"
+        },
+        {
+          "family": "Aijaz",
+          "given": "Ali"
+        },
+        {
+          "family": "Mamlouk",
+          "given": "Omar"
+        },
+        {
+          "family": "Ziolkowski",
+          "given": "Susan L."
+        },
+        {
+          "family": "Caldwell",
+          "given": "Jillian"
+        },
+        {
+          "family": "Bonilla",
+          "given": "Marco"
+        },
+        {
+          "family": "Ismail",
+          "given": "Nader"
+        },
+        {
+          "family": "Amarapurkar",
+          "given": "Pooja D."
+        },
+        {
+          "family": "Franz",
+          "given": "Joseph K."
+        },
+        {
+          "family": "Balogun",
+          "given": "Rasheed A."
+        },
+        {
+          "family": "Goggins",
+          "given": "Eibhlin"
+        },
+        {
+          "family": "Bassil",
+          "given": "Claude"
+        },
+        {
+          "family": "Thapa",
+          "given": "Shrinjaya"
+        },
+        {
+          "family": "Baz",
+          "given": "Rachid"
+        },
+        {
+          "family": "Shin",
+          "given": "Daniel Sanghoon"
+        },
+        {
+          "family": "Zuckerman",
+          "given": "Jonathan E."
+        },
+        {
+          "family": "Kahlon",
+          "given": "Kanwarpal"
+        },
+        {
+          "family": "Shah",
+          "given": "Yesha"
+        },
+        {
+          "family": "Jhaveri",
+          "given": "Kenar D."
+        },
+        {
+          "family": "Thakur",
+          "given": "Richa"
+        },
+        {
+          "family": "Zhang",
+          "given": "Jingjing"
+        },
+        {
+          "family": "Deshpande",
+          "given": "Priya"
+        },
+        {
+          "family": "Abramson",
+          "given": "Matthew H."
+        },
+        {
+          "family": "Syed",
+          "given": "Dureya"
+        },
+        {
+          "family": "Rajasekaran",
+          "given": "Arun"
+        },
+        {
+          "family": "Pujari",
+          "given": "Ashwini"
+        },
+        {
+          "family": "Raval",
+          "given": "Jay S."
+        },
+        {
+          "family": "Bosques",
+          "given": "Linette"
+        },
+        {
+          "family": "Porterfield",
+          "given": "Florence H."
+        },
+        {
+          "family": "Somasundaram",
+          "given": "Eashwar V."
+        },
+        {
+          "family": "Wells",
+          "given": "Sophia L."
+        },
+        {
+          "family": "Rubman",
+          "given": "Mia B."
+        },
+        {
+          "family": "Pérez",
+          "given": "Robert Seitter"
+        },
+        {
+          "family": "Peterkin",
+          "given": "Alexa C."
+        },
+        {
+          "family": "Lima",
+          "given": "Carolina Saldanha Neves Horta"
+        },
+        {
+          "family": "Murakami",
+          "given": "Naoka"
+        },
+        {
+          "family": "Terashita",
+          "given": "Maho"
+        },
+        {
+          "family": "Kim",
+          "given": "E. Bridget"
+        },
+        {
+          "family": "Mosaheb",
+          "given": "Kareem"
+        },
+        {
+          "family": "Hanna",
+          "given": "Paul E."
+        },
+        {
+          "family": "Nadeem",
+          "given": "Omar"
+        },
+        {
+          "family": "Leaf",
+          "given": "David E."
+        },
+        {
+          "family": "Chowdhury",
+          "given": "Raad B."
+        },
+        {
+          "family": "Stowell",
+          "given": "Sean R."
+        },
+        {
+          "family": "Yee",
+          "given": "Andrew J."
+        },
+        {
+          "family": "Leung",
+          "given": "Nelson"
+        },
+        {
+          "family": "Gupta",
+          "given": "Shruti"
+        }
+      ],
+      "doi": "10.1002/ajh.70516",
+      "pmid": "42864738",
+      "url": "https://doi.org/10.1002/ajh.70516",
+      "page": "40-53",
+      "published": "2026-10-12",
+      "date": "2026-10-12",
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "article_type": "Observational study",
+      "tldr": "以美國 25 家 academic cancer center 資料進行 2 個 target trial 分析（multicenter cohort study），對象為 newly diagnosed LCCN 病人。90 天 kidney recovery 方面，early PLEX（OR 1.48，95% CI 0.96-2.30）與 early daratumumab（OR 1.46，95% CI 0.84-2.55）皆未見顯著關聯。作者結論：兩者均與 90 天 kidney recovery 無關聯。",
+      "tags": [
+        "Multiple myeloma",
+        "Cast nephropathy",
+        "Plasma exchange",
+        "Daratumumab",
+        "Target trial emulation"
+      ],
+      "key_findings": [
+        "Kidney recovery 定義為 90 天時存活、未接受 kidney replacement therapy，且 AKI severity 改善至少 1 個 stage；以 propensity score overlap weights 的 logistic regression 校正 confounders。",
+        "PLEX target trial：549 位 eligible 病人中 158 位（28.8%）接受 PLEX，與 90 天 kidney recovery 未見顯著關聯（OR 1.48，95% CI 0.96-2.30）。",
+        "PLEX 的 subgroup analysis：newly diagnosed multiple myeloma 病人相較於 relapsed disease 病人，PLEX 與較高的 90 天 kidney recovery odds 相關。",
+        "PLEX 的另一項 subgroup analysis：LCCN 診斷時為 Stage 3 AKI 者相較於 Stage 1 或 2 AKI 者，PLEX 與較高的 kidney recovery odds 相關。",
+        "Daratumumab target trial：474 位 eligible 病人中 136 位（28.7%）接受 daratumumab，與 90 天 kidney recovery 未見顯著關聯（OR 1.46，95% CI 0.84-2.55）。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Oral Azacitidine Maintenance After CPX -351 in Transplant-Ineligible Patients With Therapy-Related or Myelodysplasia-Related Acute Myeloid Leukemia",
+      "authors": [
+        "Caroline Fileni",
+        "Edmond Chiche",
+        "David Swoboda",
+        "Alexander Coltoff",
+        "Rami Komrokji",
+        "Geoffrey Uy",
+        "Sarah Bertoli",
+        "Lenaig Le Clech",
+        "Mael Heiblig",
+        "Ludovic Gabellier",
+        "Patrick Lawrence",
+        "Lydia Kretschmer",
+        "Christoph Röllig",
+        "A. H. Wei",
+        "Fabio Guolo",
+        "Roberto Massimo Lemoli",
+        "Jeffrey Lancet",
+        "David Sallman",
+        "Thomas Cluzeau"
+      ],
+      "authors_struct": [
+        {
+          "family": "Fileni",
+          "given": "Caroline"
+        },
+        {
+          "family": "Chiche",
+          "given": "Edmond"
+        },
+        {
+          "family": "Swoboda",
+          "given": "David"
+        },
+        {
+          "family": "Coltoff",
+          "given": "Alexander"
+        },
+        {
+          "family": "Komrokji",
+          "given": "Rami"
+        },
+        {
+          "family": "Uy",
+          "given": "Geoffrey"
+        },
+        {
+          "family": "Bertoli",
+          "given": "Sarah"
+        },
+        {
+          "family": "Le Clech",
+          "given": "Lenaig"
+        },
+        {
+          "family": "Heiblig",
+          "given": "Mael"
+        },
+        {
+          "family": "Gabellier",
+          "given": "Ludovic"
+        },
+        {
+          "family": "Lawrence",
+          "given": "Patrick"
+        },
+        {
+          "family": "Kretschmer",
+          "given": "Lydia"
+        },
+        {
+          "family": "Röllig",
+          "given": "Christoph"
+        },
+        {
+          "family": "Wei",
+          "given": "A. H."
+        },
+        {
+          "family": "Guolo",
+          "given": "Fabio"
+        },
+        {
+          "family": "Lemoli",
+          "given": "Roberto Massimo"
+        },
+        {
+          "family": "Lancet",
+          "given": "Jeffrey"
+        },
+        {
+          "family": "Sallman",
+          "given": "David"
+        },
+        {
+          "family": "Cluzeau",
+          "given": "Thomas"
+        }
+      ],
+      "doi": "10.1002/ajh.70521",
+      "pmid": "42855426",
+      "url": "https://doi.org/10.1002/ajh.70521",
+      "page": "102-107",
+      "published": "2026-10-9",
+      "date": "2026-10-09",
+      "publication_types": [
+        "Letter"
+      ],
+      "article_type": "Letter / Commentary",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "A Pooled CRISPR Screen Reveals Genes Critical for Erythroblast Enucleation",
+      "authors": [
+        "Marilou Tetard",
+        "Tianjian Lin",
+        "Nana A. Peterson",
+        "Rebekah C. Gullberg",
+        "Yann Le Guen",
+        "Jasmine Moshiri",
+        "John G. Doench",
+        "Elizabeth S. Egan"
+      ],
+      "authors_struct": [
+        {
+          "family": "Tetard",
+          "given": "Marilou"
+        },
+        {
+          "family": "Lin",
+          "given": "Tianjian"
+        },
+        {
+          "family": "Peterson",
+          "given": "Nana A."
+        },
+        {
+          "family": "Gullberg",
+          "given": "Rebekah C."
+        },
+        {
+          "family": "Le Guen",
+          "given": "Yann"
+        },
+        {
+          "family": "Moshiri",
+          "given": "Jasmine"
+        },
+        {
+          "family": "Doench",
+          "given": "John G."
+        },
+        {
+          "family": "Egan",
+          "given": "Elizabeth S."
+        }
+      ],
+      "doi": "10.1002/ajh.70520",
+      "pmid": "42838720",
+      "url": "https://doi.org/10.1002/ajh.70520",
+      "page": "24-39",
+      "published": "2026-10-6",
+      "date": "2026-10-06",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Basic / translational",
+      "tldr": "以 primary human HSPC 分化出的 enucleated RBC 做 pooled forward-genetic CRISPR-Cas9 screen，找出 CLIC3 與 VAMP8 為 terminal erythroid differentiation 所需基因，但兩者機制可能不同。CLIC3 knockdown 造成 erythroblast 分化延遲、enucleation 受損；VAMP8 缺失則細胞堆積於 orthochromatic erythroblast 階段，呈現特定的 enucleation 缺陷。作者認為此方法可用於 enucleated cells 的 functional genomics。",
+      "tags": [
+        "Erythropoiesis",
+        "Enucleation",
+        "CRISPR screen",
+        "CLIC3",
+        "VAMP8"
+      ],
+      "key_findings": [
+        "Pooled CRISPR-Cas9 screen 直接在 primary human HSPC 來源的 enucleated RBC 中進行，鑑定出 CLIC3 與 VAMP8 為 terminal erythroid differentiation 所需基因。",
+        "CLIC3 knockdown 細胞的 p53 與 p21 增加並出現 cell cycle 改變，作者認為 CLIC3 在 erythropoiesis 中協調 cell cycle progression 可能扮演關鍵角色。",
+        "VAMP8 knockdown 細胞的 transcriptional analysis 顯示 vesicle trafficking 與 actin binding 相關 pathway 可能失調。",
+        "VAMP8 knockdown 的 late-stage erythroblast 影像顯示 nuclear polarization 受損、actin 排列紊亂。",
+        "作者結論：本研究提供在 enucleated cells 做 functional genomics 的新方法，並揭示對 terminal erythroid differentiation 與 enucleation 重要的新因子。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Chromosomal Abnormalities, Drug Sensitivity and Resistance in Hematological Malignancies: A Comprehensive Overview by the Francophone Group of Hematological Cytogenetics ( GFCH )",
+      "authors": [
+        "Florence Nguyen‐Khac",
+        "Audrey Bidet",
+        "Elise Chapiro",
+        "Nathalie Douet‐Guilbert",
+        "Jean‐Baptiste Gaillard",
+        "Nada Assaf",
+        "Nathalie Auger",
+        "Hend Chaker",
+        "Jasmine Chauzeix",
+        "Inge Govaerts",
+        "Hippolyte Guérineau",
+        "Christine Lefebvre",
+        "Pauline Roynard",
+        "Hélène Guermouche",
+        "Lucienne Michaux",
+        "Marie‐Bérengère Troadec",
+        "Lauren Véronèse"
+      ],
+      "authors_struct": [
+        {
+          "family": "Nguyen‐Khac",
+          "given": "Florence"
+        },
+        {
+          "family": "Bidet",
+          "given": "Audrey"
+        },
+        {
+          "family": "Chapiro",
+          "given": "Elise"
+        },
+        {
+          "family": "Douet‐Guilbert",
+          "given": "Nathalie"
+        },
+        {
+          "family": "Gaillard",
+          "given": "Jean‐Baptiste"
+        },
+        {
+          "family": "Assaf",
+          "given": "Nada"
+        },
+        {
+          "family": "Auger",
+          "given": "Nathalie"
+        },
+        {
+          "family": "Chaker",
+          "given": "Hend"
+        },
+        {
+          "family": "Chauzeix",
+          "given": "Jasmine"
+        },
+        {
+          "family": "Govaerts",
+          "given": "Inge"
+        },
+        {
+          "family": "Guérineau",
+          "given": "Hippolyte"
+        },
+        {
+          "family": "Lefebvre",
+          "given": "Christine"
+        },
+        {
+          "family": "Roynard",
+          "given": "Pauline"
+        },
+        {
+          "family": "Guermouche",
+          "given": "Hélène"
+        },
+        {
+          "family": "Michaux",
+          "given": "Lucienne"
+        },
+        {
+          "family": "Troadec",
+          "given": "Marie‐Bérengère"
+        },
+        {
+          "family": "Véronèse",
+          "given": "Lauren"
+        }
+      ],
+      "doi": "10.1002/ajh.70499",
+      "pmid": "42830228",
+      "url": "https://doi.org/10.1002/ajh.70499",
+      "page": "67-90",
+      "published": "2026-10-4",
+      "date": "2026-10-04",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "article_type": "Review / Guideline",
+      "tldr": "Francophone Group of Hematological Cytogenetics（GFCH）針對血液惡性疾病中與 drug sensitivity 及 resistance 相關的 chromosomal abnormalities 做 comprehensive review。重點是 alteration-driven therapy 興起：TKI、menin inhibitor、venetoclax 等藥物用於帶有共同 molecular lesion 的不同疾病，其他治療則仍屬 disease-specific。",
+      "tags": [
+        "Cytogenetics",
+        "Drug resistance",
+        "Targeted therapy",
+        "Hematologic malignancies"
+      ],
+      "key_findings": [
+        "Chromosomal abnormalities 對血液惡性疾病有重大臨床影響，尤其在治療策略上。",
+        "GFCH 進行此 review，目的是在快速演變的領域中保存並鞏固基礎知識。",
+        "Alteration-driven therapy 興起：部分藥物（如 tyrosine kinase inhibitors、menin inhibitors、venetoclax）用於具有共同 molecular lesions 的不同疾病。",
+        "另有治療仍屬 disease-specific，例如 Helicobacter pylori-associated lymphomas。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Pulmonary Alveolar Proteinosis After Allogeneic Stem Cell Transplant in a Patient Undergoing Multiagent Chronic Graft-Versus-Host-Disease Treatment Including Axatilimab",
+      "authors": [
+        "Cydney Nichols",
+        "Noelle Frey",
+        "Saar Gill",
+        "Elizabeth Hexner",
+        "Rebecca L. Hirsh",
+        "Nasheed M. Hossain",
+        "Alison Loren",
+        "Mary Ellen Martin",
+        "Shannon R. McCurdy",
+        "Pashna Munshi",
+        "Linda Perry",
+        "Jacqueline Smith",
+        "Leslie Litzky",
+        "Sujani Madabhushi",
+        "Emily Baumrin",
+        "Vivek N. Ahya",
+        "David L. Porter"
+      ],
+      "authors_struct": [
+        {
+          "family": "Nichols",
+          "given": "Cydney"
+        },
+        {
+          "family": "Frey",
+          "given": "Noelle"
+        },
+        {
+          "family": "Gill",
+          "given": "Saar"
+        },
+        {
+          "family": "Hexner",
+          "given": "Elizabeth"
+        },
+        {
+          "family": "Hirsh",
+          "given": "Rebecca L."
+        },
+        {
+          "family": "Hossain",
+          "given": "Nasheed M."
+        },
+        {
+          "family": "Loren",
+          "given": "Alison"
+        },
+        {
+          "family": "Martin",
+          "given": "Mary Ellen"
+        },
+        {
+          "family": "McCurdy",
+          "given": "Shannon R."
+        },
+        {
+          "family": "Munshi",
+          "given": "Pashna"
+        },
+        {
+          "family": "Perry",
+          "given": "Linda"
+        },
+        {
+          "family": "Smith",
+          "given": "Jacqueline"
+        },
+        {
+          "family": "Litzky",
+          "given": "Leslie"
+        },
+        {
+          "family": "Madabhushi",
+          "given": "Sujani"
+        },
+        {
+          "family": "Baumrin",
+          "given": "Emily"
+        },
+        {
+          "family": "Ahya",
+          "given": "Vivek N."
+        },
+        {
+          "family": "Porter",
+          "given": "David L."
+        }
+      ],
+      "doi": "10.1002/ajh.70517",
+      "pmid": "42829932",
+      "url": "https://doi.org/10.1002/ajh.70517",
+      "page": "97-101",
+      "published": "2026-10-4",
+      "date": "2026-10-04",
+      "publication_types": [
+        "Letter"
+      ],
+      "article_type": "Letter / Commentary",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Exploring the Patient Perspective of Gene Therapy for Sickle Cell Disease",
+      "authors": [
+        "Clare Nimura",
+        "Lisbel Gonzalez",
+        "Sharl Azar",
+        "Alexander Boucher",
+        "Seethal A. Jacob",
+        "Kristine Karkoska",
+        "Layla Van Doren",
+        "Maayan Leroy‐Melamed",
+        "Patrick T. McGann"
+      ],
+      "authors_struct": [
+        {
+          "family": "Nimura",
+          "given": "Clare"
+        },
+        {
+          "family": "Gonzalez",
+          "given": "Lisbel"
+        },
+        {
+          "family": "Azar",
+          "given": "Sharl"
+        },
+        {
+          "family": "Boucher",
+          "given": "Alexander"
+        },
+        {
+          "family": "Jacob",
+          "given": "Seethal A."
+        },
+        {
+          "family": "Karkoska",
+          "given": "Kristine"
+        },
+        {
+          "family": "Doren",
+          "given": "Layla Van"
+        },
+        {
+          "family": "Leroy‐Melamed",
+          "given": "Maayan"
+        },
+        {
+          "family": "McGann",
+          "given": "Patrick T."
+        }
+      ],
+      "doi": "10.1002/ajh.70518",
+      "pmid": "42827028",
+      "url": "https://doi.org/10.1002/ajh.70518",
+      "page": "93-96",
+      "published": "2026-10-2",
+      "date": "2026-10-02",
+      "publication_types": [
+        "Letter"
+      ],
+      "article_type": "Letter / Commentary",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    },
+    {
+      "title": "Proteomic Profiling of Nodal T-Follicular Helper Cell Lymphoma Reveals Distinct Biological Signatures and Improves Prognostic Stratification Beyond the IPI",
+      "authors": [
+        "David Beauvais",
+        "Yanis Zirem",
+        "Tristan Cardon",
+        "Soulaimane Aboulouard",
+        "Romain Dubois",
+        "Isabelle Fournier",
+        "Franck Morschhauser",
+        "Michel Salzet",
+        "Ibrahim Yakoub‐Agha",
+        "Marie Duhamel"
+      ],
+      "authors_struct": [
+        {
+          "family": "Beauvais",
+          "given": "David"
+        },
+        {
+          "family": "Zirem",
+          "given": "Yanis"
+        },
+        {
+          "family": "Cardon",
+          "given": "Tristan"
+        },
+        {
+          "family": "Aboulouard",
+          "given": "Soulaimane"
+        },
+        {
+          "family": "Dubois",
+          "given": "Romain"
+        },
+        {
+          "family": "Fournier",
+          "given": "Isabelle"
+        },
+        {
+          "family": "Morschhauser",
+          "given": "Franck"
+        },
+        {
+          "family": "Salzet",
+          "given": "Michel"
+        },
+        {
+          "family": "Yakoub‐Agha",
+          "given": "Ibrahim"
+        },
+        {
+          "family": "Duhamel",
+          "given": "Marie"
+        }
+      ],
+      "doi": "10.1002/ajh.70502",
+      "pmid": "42820458",
+      "url": "https://doi.org/10.1002/ajh.70502",
+      "page": "11-23",
+      "published": "2026-10-1",
+      "date": "2026-10-01",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Observational study",
+      "tldr": "針對 nTFHL 診斷時檢體做 mass spectrometry proteomics（discovery cohort 63 人，validation cohort 31 人），分出 nTFHL-stromal 與 nTFHL-translational 兩種 profile，OS 有顯著差異（p = 0.02）。multivariable Cox 中 translational profile 獨立於 IPI 預後較差（HR = 1.92，p = 0.01）。作者認為此架構可供臨床做 proteome-based prognostic stratification。",
+      "tags": [
+        "nTFHL",
+        "Proteomics",
+        "Prognostic stratification",
+        "IPI",
+        "Biomarker panel"
+      ],
+      "key_findings": [
+        "discovery cohort 63 位 nTFHL 病人以 unsupervised k-means clustering 分析 classical 與 alternative proteome，得出兩種 pathway enrichment 不同的 profile：nTFHL-stromal 以複雜 microenvironment 為特徵，nTFHL-translational 富集 protein biosynthesis 與 cell proliferation pathways。",
+        "多種 supervised learning algorithms 確認 profile 區分，並篩出 10-protein biomarker panel，以 immunofluorescence 驗證。",
+        "在 31 位 nTFHL 病人的 independent validation cohort 中，10-protein panel 準確預測 proteomic profile，並重現兩組 OS 差異。",
+        "multivariable Cox regression 顯示 nTFHL-translational profile 與較差 OS 相關（HR = 1.92，p = 0.01），獨立於 IPI。",
+        "proteomic profile 結合 IPI 建立 IPI-P score，可細化風險分層，分出 OS 顯著不同的三組（p < 0.001）。"
+      ],
+      "has_abstract": true
+    },
+    {
+      "title": "Schistocytes Are a Clue, Not a Gatekeeper in Thrombotic Microangiopathy",
+      "authors": [
+        "Akiyoshi Takami",
+        "Shingo Sugawara"
+      ],
+      "authors_struct": [
+        {
+          "family": "Takami",
+          "given": "Akiyoshi"
+        },
+        {
+          "family": "Sugawara",
+          "given": "Shingo"
+        }
+      ],
+      "doi": "10.1002/ajh.70519",
+      "pmid": "42823622",
+      "url": "https://doi.org/10.1002/ajh.70519",
+      "page": "3-6",
+      "published": "2026-10-1",
+      "date": "2026-10-01",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "article_type": "Other",
+      "tldr": "",
+      "tags": [],
+      "key_findings": [],
+      "has_abstract": false
+    }
+  ]
+}
