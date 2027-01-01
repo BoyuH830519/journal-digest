@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:53:31+08:00",
+  "generated_at": "2027-01-02T04:12:02+08:00",
   "issues": [
     {
       "key": "ajh",
@@ -1780,7 +1780,8 @@
           "published": "2027-1",
           "date": "2027-01",
           "publication_types": [
-            "Journal Article"
+            "Journal Article",
+            "Clinical Trial, Phase II"
           ],
           "article_type": "Clinical trial",
           "tldr": "Open-label、single-centre phase 2 trial：33 位因鼻出血和／或 GI bleeding 而依賴 RBC transfusion 或 IV iron 的 definite／suspected HHT 成人接受 IV bevacizumab。Primary endpoint HSS median 由 pretreatment 8.2 降至 maintenance 2.0（mean difference -6.3，95% CI -7.6 to -5.1，p<0.0001）。作者結論：出血與貧血顯著改善。",
@@ -1887,17 +1888,31 @@
             }
           ],
           "doi": "10.1016/s2352-3026(26)00217-6",
-          "pmid": "",
+          "pmid": "43263160",
           "url": "https://doi.org/10.1016/s2352-3026(26)00217-6",
           "page": "e52-e62",
           "published": "2027-1",
           "date": "2027-01",
-          "publication_types": [],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
-          "has_abstract": false
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "article_type": "Review / Guideline",
+          "tldr": "國際專家共識（steering committee 6 位血液科醫師加 9 位國際專家），經 targeted literature review 與 modified two-round Delphi，重新定義 sickle cell disease trial endpoints：VOPCs 專指急性疼痛危象，非疼痛併發症改稱 VOEps；eligibility 標準化為每年 ≥2 至 ≤12 次 VOPCs 或 VOEps。作者認為有助強化 trial design 與跨試驗可比性。",
+          "tags": [
+            "Sickle cell disease",
+            "Clinical trial endpoints",
+            "Delphi consensus",
+            "Vaso-occlusive crisis"
+          ],
+          "key_findings": [
+            "用語定義：vaso-occlusive pain crises（VOPCs）僅指急性疼痛危象；vaso-occlusive episodes（VOEps）指非疼痛併發症，如 acute chest syndrome、hepatic 與 splenic sequestration、priapism。",
+            "試驗設計建議：eligibility 標準化為每年 ≥2 至 ≤12 次 VOPCs 或 VOEps，pain endpoints 納入 VOPCs 或 VOEps 發生頻率與 functional ability。",
+            "Haemolysis endpoints 以實驗室指標重新定義，即 bilirubin、lactate dehydrogenase 與 aspartate aminotransferase。",
+            "方法：依 Accurate Consensus Reporting Document guidelines，文獻回顧範圍為 2019-01-01 至 2025-04-30，Delphi 於 2025-07-21 至 09-12 遠距進行，專家均有超過 10 年 sickle cell disease 臨床經驗。",
+            "作者認為這些建議旨在提升偵測療效的能力、加速 sickle cell disease 治療開發，並支持主管機關評估與接受 clinical trial 結果。"
+          ],
+          "has_abstract": true
         },
         {
           "title": "Geographical and socioeconomic differences in incidence and survival in primary CNS lymphoma: an England-wide, retrospective, population-based study",
@@ -2085,7 +2100,11 @@
           "published": "2027-1",
           "date": "2027-01",
           "publication_types": [
-            "Journal Article"
+            "Journal Article",
+            "Randomized Controlled Trial",
+            "Clinical Trial, Phase II",
+            "Clinical Trial, Phase III",
+            "Multicenter Study"
           ],
           "article_type": "Clinical trial",
           "tldr": "HIBISCUS phase 2（randomised, double-blind, placebo-controlled）納入 60 位 sickle cell disease 青少年與成人。52 週 annualised VOC rate：etavopivat 200 mg 組 1.07、400 mg 組 1.06、placebo 組 1.97；week 24 Hb response rate 依序為 200 mg 組 38%、400 mg 組 25%、placebo 組 11%，未達顯著差異。作者認為可能有益，需 phase 3 確認。",
@@ -2137,12 +2156,14 @@
             }
           ],
           "doi": "10.1016/s2352-3026(26)00328-5",
-          "pmid": "",
+          "pmid": "43263159",
           "url": "https://doi.org/10.1016/s2352-3026(26)00328-5",
           "page": "e5-e7",
           "published": "2027-1",
           "date": "2027-01",
-          "publication_types": [],
+          "publication_types": [
+            "Journal Article"
+          ],
           "article_type": "Other",
           "tldr": "",
           "tags": [],
@@ -2197,19 +2218,34 @@
             }
           ],
           "doi": "10.1016/s2352-3026(26)00229-2",
-          "pmid": "",
+          "pmid": "43263161",
           "url": "https://doi.org/10.1016/s2352-3026(26)00229-2",
           "page": "e63-e68",
           "published": "2027-1",
           "date": "2027-01",
-          "publication_types": [],
-          "article_type": "Other",
-          "tldr": "",
-          "tags": [],
-          "key_findings": [],
-          "has_abstract": false
+          "publication_types": [
+            "Journal Article",
+            "Review"
+          ],
+          "article_type": "Review / Guideline",
+          "tldr": "針對預定接受 HCT 的 AML 或 high-risk MDS 病人，本文檢視常規移植前 chemotherapy 的效益。大型 retrospective studies、observational databases 與一項 prospective randomised controlled trial 的資料，未能令人信服地顯示此做法可降低移植後 cumulative incidence of relapse。作者呼籲重新考慮此策略。",
+          "tags": [
+            "AML",
+            "High-risk MDS",
+            "HCT",
+            "Pretransplantation chemotherapy",
+            "Relapse"
+          ],
+          "key_findings": [
+            "現行常規做移植前 chemotherapy，依據是已有報告指出移植時達 histological CR（尤其無 MRD）者，移植後 cumulative incidence of relapse 較低。",
+            "此策略伴隨嚴重 adverse events，包括死亡、住院與高費用；未達上述目標的病人還可能永遠無法進到移植。",
+            "作者認為 conceptual、experimental 與 clinical data 似乎都不支持這個移植前治療策略。",
+            "大型 retrospective studies、observational databases 與一項 prospective randomised controlled trial，未能令人信服地顯示常規移植前 chemotherapy 可降低預定移植的 AML 或 high-risk MDS 病人移植後 relapse，作者呼籲重新考慮此做法。"
+          ],
+          "has_abstract": true
         }
-      ]
+      ],
+      "issue_year": "2027"
     },
     {
       "key": "nejm",
